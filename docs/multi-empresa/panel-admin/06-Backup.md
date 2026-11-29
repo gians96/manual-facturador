@@ -137,3 +137,111 @@ deja su clave recién generada, los volcados se importan bien pero el sistema no
 ninguna base de cliente. El script de restauración lo comprueba y se niega a seguir si no
 coincide.
 :::
+
+## Mudanza a otro servidor
+
+Para cambiar de proveedor sin bajar ni subir copias a mano, el servidor **nuevo** trae todo
+del viejo en vivo: las bases de datos, los archivos (XML firmados, CDR, certificados, logos) y la
+configuración. Se hace en la pestaña **Mudanza**, que solo ve el administrador principal, y se
+abre en el servidor **nuevo**.
+
+Antes de empezar:
+
+- Instala el servidor nuevo con el **mismo dominio** que el viejo. No hace falta copiar su
+  configuración: la mudanza la adopta.
+- El viejo tiene que estar encendido y responder por SSH. No se instala nada en él. Si su
+  firewall limita el SSH por IP, permite la IP del servidor nuevo.
+
+### Dos servidores con el mismo dominio
+
+No hay conflicto. Los servidores se conectan entre sí **por IP**, con SSH. El dominio no
+interviene en la mudanza: sigue apuntando al viejo, y tus clientes siguen trabajando allí hasta
+que tú cambies el DNS.
+
+Para abrir el panel del servidor nuevo mientras el dominio apunta al viejo, haz que **solo tu
+computadora** resuelva el dominio a la IP nueva. Agrega esta línea al archivo `hosts` y quítala
+al terminar:
+
+```text
+IP-DEL-NUEVO   tu-dominio.com
+```
+
+En Windows, el archivo es `C:\Windows\System32\drivers\etc\hosts` (ábrelo con el Bloc de notas
+como administrador). En Linux o macOS, `/etc/hosts`. Si quieres probar una empresa, agrega
+también su subdominio (`empresa.tu-dominio.com`) en otra línea: el archivo `hosts` no admite
+comodines.
+
+### Lo que viaja además de los datos
+
+- **Los usuarios de base de datos de cada empresa.** Cada empresa tiene su propio usuario en
+  MariaDB, con una contraseña que se calcula a partir de la clave de la aplicación. La mudanza
+  adopta esa clave y crea los mismos usuarios en el servidor nuevo, uno por empresa.
+- **Los subdominios de las empresas.** Están en la base del panel, que viaja entera.
+- **Los certificados SSL.** «Copiar archivos» trae también los certificados del proxy del viejo,
+  sin pisar uno más nuevo, y reinicia el proxy del nuevo para que los cargue. Así, al cambiar el
+  DNS, el nuevo ya responde por HTTPS. Si el nuevo no tiene proxy, la copia te avisa y los
+  certificados se emiten allí aparte.
+
+:::note Captura pendiente
+Pantalla: Administrador → Backup, pestaña «Mudanza».
+Debe verse: los seis pasos (llave, conectar, copiar archivos, ensayo, corte, verificar), con el
+resultado de «Conectar» (bases, tamaño, espacio libre y el enlace para seguirla desde el viejo).
+También la página de estado del viejo (`mudanza-<código>.html`) durante un ensayo.
+:::
+
+Los pasos, en orden:
+
+1. **Llave.** Pulsa **Generar llave** y pega la línea que aparece en el servidor viejo, como el
+   usuario con el que vas a entrar (normalmente `root`). Si no tienes SSH, usa la consola web de
+   tu proveedor.
+2. **Conectar.** Escribe la IP del viejo y pulsa **Conectar y medir**. Solo lee: dice cuántas
+   bases tiene, cuánto ocupan, cuántos archivos hay y si caben aquí. Si en el viejo hay más de una
+   instalación, te pedirá el prefijo (lo que va detrás de `fpm_` en sus contenedores).
+3. **Copiar archivos.** Con el viejo atendiendo con normalidad. La primera vez tarda; después
+   puedes repetirla tantas veces como quieras y solo trae lo que cambió. Puedes poner un límite de
+   velocidad para no saturar la red del viejo.
+4. **Ensayo.** Trae e importa todas las bases sin cerrar el viejo. Sirve para comprobar que
+   todo entra y para saber cuánto durará el corte.
+5. **Corte.** Escribe el dominio para confirmar. El viejo pasa a mantenimiento, se espera a que
+   termine lo que tenía en cola, se trae lo último y se importa. **El viejo se queda en
+   mantenimiento**, para que nadie siga facturando en él.
+6. **Verificar y cambiar el DNS.** **Verificar** compara, base por base, el viejo con el nuevo,
+   y revisa una muestra de archivos. Si todo coincide, cambia el registro A de tu dominio (y el
+   comodín `*` de los subdominios) a la IP del servidor nuevo.
+
+:::warning Después del ensayo, vuelve a entrar
+El ensayo reemplaza las bases de este servidor por las del viejo, incluida la del panel. Al
+terminar, el panel te pedirá entrar de nuevo, y lo harás con tu usuario y contraseña **del
+servidor viejo**.
+:::
+
+:::tip Marcha atrás
+Si algo no cuadra **antes** de cambiar el DNS, **Reabrir el viejo** lo devuelve al servicio. Un
+corte posterior vuelve a traer todo.
+:::
+
+### Seguirla en vivo, desde los dos servidores
+
+- **En el nuevo**, la pestaña Backup muestra el paso en curso, el detalle (por ejemplo, «base 12
+  de 61») y la consola completa. Si algo falla, aparece el motivo en rojo.
+- **En el viejo**, «Conectar» te da un enlace (`https://tu-dominio.com/mudanza-<código>.html`)
+  con una página que se recarga sola cada 5 segundos. Muestra el mismo paso, el detalle, los
+  errores y las últimas líneas de la consola, incluso durante el corte, con el viejo en
+  mantenimiento. El código es largo y aleatorio: solo lo conoce quien abre el panel. Los nombres
+  de las bases de datos aparecen tapados.
+- **En una terminal del viejo**, la consola completa: `tail -f <carpeta>/storage/logs/mudanza.log`.
+  La pestaña te da el comando exacto.
+
+La página del viejo funciona mientras el dominio apunte al viejo. Una mudanza nueva la reemplaza
+por otra con otro código.
+
+La mudanza no pone en riesgo al servidor viejo: allí todo corre con prioridad baja, una base a la
+vez y sin bloquear tablas. Si la conexión se corta a mitad, relanza el mismo paso: continúa con
+lo que faltaba.
+
+Lo que **no** viaja:
+
+- las sesiones abiertas, que tendrán que volver a entrar;
+- la sesión de WhatsApp, que puede pedir escanear el código QR otra vez;
+- las tareas programadas del sistema operativo del viejo, que las instala el servidor nuevo al
+  instalarse.
