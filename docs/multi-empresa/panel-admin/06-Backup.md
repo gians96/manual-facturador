@@ -152,6 +152,8 @@ Antes de empezar:
 - El viejo tiene que estar encendido y responder por SSH. No se instala nada en él. Si su
   firewall limita el SSH por IP, permite la IP del servidor nuevo.
 
+![Pestaña «Mudanza» con sus seis pasos, antes de generar la llave](img/backup-mudanza-1.png)
+
 ### Dos servidores con el mismo dominio
 
 No hay conflicto. Los servidores se conectan entre sí **por IP**, con SSH. El dominio no
@@ -183,10 +185,9 @@ comodines.
   certificados se emiten allí aparte.
 
 :::note Captura pendiente
-Pantalla: Administrador → Backup, pestaña «Mudanza».
-Debe verse: los seis pasos (llave, conectar, copiar archivos, ensayo, corte, verificar), con el
-resultado de «Conectar» (bases, tamaño, espacio libre y el enlace para seguirla desde el viejo).
-También la página de estado del viejo (`mudanza-<código>.html`) durante un ensayo.
+Pantalla: Administrador → Backup, pestaña «Mudanza», después de «Conectar».
+Debe verse: el resultado (bases, tamaño, espacio libre y el enlace para seguirla desde el viejo) y
+la página de estado del viejo (`mudanza-<código>.html`) durante un ensayo.
 :::
 
 Los pasos, en orden:
