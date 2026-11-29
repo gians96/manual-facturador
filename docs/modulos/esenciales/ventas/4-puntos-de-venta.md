@@ -35,6 +35,14 @@ Nos redirigirá a otra ventana:
 
 11. Para dividir el pago (por ejemplo, una parte en efectivo y otra con Yape), baja el monto de la primera fila y pulsa **+ Agregar pago**: la fila nueva ya trae lo que falta. Con el ícono de tacho **[ 🗑 ]** quitas una fila.
 
+:::info Ningún pago es negativo
+El monto de un pago no acepta el signo menos: lo que entrega el cliente siempre es 0 o más. Si los pagos suman más que el total, la diferencia es el **Vuelto**. Al guardar la venta, el vuelto se descuenta primero del efectivo y, si no alcanza o no hubo efectivo, de los demás pagos, sin dejar ninguno bajo 0. Así **Finanzas › Movimientos** nunca muestra un pago en negativo.
+:::
+
+:::caution Revisa el total antes de cobrar
+Un descuento mal escrito (por ejemplo, el monto de un pago tecleado en **Descuento**) baja el total del comprobante y lo que sobra se toma como vuelto. Si ya se emitió así, anula el comprobante y emite otro.
+:::
+
 12. Si el pago es en **Efectivo**, debajo de los pagos están los billetes (**S/ 10, 20, 50, 100 y 200**). Haz clic en cada billete que te entregue el cliente: se van sumando (por ejemplo, 50 + 50 + 10 = S/ 110) y el vuelto se calcula solo. **Exacto** deja justo lo que falta. Si escribes un monto a mano, los billetes que pulses después se suman a ese monto.
 
 13. **Descuento**: activa el interruptor, elige **Monto** o **Porcentaje** y escribe el valor. Si tu usuario es vendedor y la empresa restringe los descuentos, esta sección no aparece.
