@@ -221,6 +221,24 @@ Si algo no cuadra **antes** de cambiar el DNS, **Reabrir el viejo** lo devuelve 
 corte posterior vuelve a traer todo.
 :::
 
+### Tareas automáticas: nunca en los dos a la vez
+
+Después del ensayo, el servidor nuevo tiene todas las empresas del viejo. Si su planificador, sus
+colas y su WhatsApp siguieran encendidos, los dos servidores harían lo mismo a la vez: enviarían
+dos veces a SUNAT los resúmenes y las bajas, y repetirían correos y WhatsApp. Por eso:
+
+- **El ensayo pausa** las tareas automáticas del nuevo antes de importar.
+- **El corte las activa** al terminar, cuando el viejo ya está cerrado, y solo si la importación
+  salió completa.
+- **«Reabrir el viejo» las vuelve a pausar** en el nuevo.
+- **Actualizar el sistema** mientras están en pausa no las enciende.
+- **En el viejo, el corte también detiene WhatsApp**, para que la sesión no quede abierta en los
+  dos servidores.
+
+Arriba de los pasos, en la misma pestaña, ves si están **Activas** o **En pausa**, con un botón
+para cambiarlo a mano. Si las activas antes del corte, el panel te pide confirmarlo, porque
+duplicarías los envíos.
+
 ### Seguirla en vivo, desde los dos servidores
 
 - **En el nuevo**, la pestaña Backup muestra el paso en curso, el detalle (por ejemplo, «base 12
