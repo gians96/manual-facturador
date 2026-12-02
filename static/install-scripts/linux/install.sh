@@ -188,10 +188,18 @@ apt-get -y install git-core
 
 
 echo "Instalando docker"
+# Si el proveedor ya trae el repositorio de Docker (por ejemplo, con su llave en
+# docker.asc), agregar otro con docker.gpg deja dos «Signed-By» distintos para la
+# misma fuente y apt deja de funcionar entero («Conflicting values set for option
+# Signed-By»): ni update, ni upgrade, ni rclone. Solo se agrega si no esta.
+if ! grep -rqs "download.docker.com" /etc/apt/sources.list /etc/apt/sources.list.d/; then
 apt-get -y install apt-transport-https ca-certificates curl gnupg-agent software-properties-common gnupg lsb-release
 mkdir -p /etc/apt/keyrings
 curl -fsSL https://download.docker.com/linux/$(. /etc/os-release; echo "$ID")/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
 echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/$(. /etc/os-release; echo "$ID") $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+else
+echo "   El repositorio de Docker ya esta configurado: se usa el existente."
+fi
 apt-get -y update
 apt-get -y install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 systemctl start docker
@@ -884,6 +892,15 @@ if [ -f "$EDGE_LIB" ] && grep -q '^ensure_edge_proxy_runtime()' "$EDGE_LIB"; the
         || echo "ADVERTENCIA: el proxy de borde sigue con un nginx vulnerable (CVE-2026-123007/123633); revisa la salida de arriba y corre update.sh."
 else
     echo "ADVERTENCIA: el proyecto no trae ensure_edge_proxy_runtime; el proxy de borde queda con rash07/nginx-proxy:4.0 (nginx vulnerable a CVE-2026-123007/123633)."
+fi
+
+# El ejecutor del host: recoge las copias, las actualizaciones y la mudanza que
+# encarga el panel, e instala rclone. Sin el, el panel las deja «En cola» y la
+# lista de revision de Backup marca rclone y el ejecutor en rojo.
+if [ -f "$PATH_INSTALL/$DIR/scripts/host-runner-install.sh" ]; then
+    echo "Instalando el ejecutor del host (copias, actualizaciones y rclone)..."
+    ( cd "$PATH_INSTALL/$DIR" && bash scripts/host-runner-install.sh ) \
+        || echo "ADVERTENCIA: no se pudo instalar el ejecutor; hazlo con: cd $PATH_INSTALL/$DIR && bash scripts/host-runner-install.sh"
 fi
 
 if [ "$COMPOSER_OK" != "1" ]; then
