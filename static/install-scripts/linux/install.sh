@@ -824,6 +824,28 @@ docker compose exec -T supervisor_$SERVICE_NUMBER supervisorctl reread 2>/dev/nu
 docker compose exec -T supervisor_$SERVICE_NUMBER supervisorctl update 2>/dev/null || true
 docker compose exec -T supervisor_$SERVICE_NUMBER supervisorctl start all 2>/dev/null || true
 
+# Proxy de borde con nginx parcheado. rash07/nginx-proxy:4.0 trae nginx 1.29.0
+# con HTTP/2 en 443, vulnerable a CVE-2026-123007/123633 (RCE sin autenticar).
+# Lo cambia scripts/lib/update-common.sh del proyecto por la imagen del repo
+# (scripts/stack/nginx-proxy), el mismo paso que repite cada actualizacion; si ya
+# esta parcheado no lo toca. En subshell y sin set -e: un fallo aqui no corta la
+# instalacion, pero se avisa.
+#
+# Va ANTES de la pregunta del SSL: antes iba despues, y una
+# instalacion cortada en esa pregunta (certbot espera los TXT a mano) dejaba el
+# proxy con el nginx vulnerable. El bloque del SSL reinicia el proxy despues, y el
+# proxy parchado lo encuentra por la etiqueta pro8.role=edge-proxy.
+EDGE_LIB="$PATH_INSTALL/$DIR/scripts/lib/update-common.sh"
+if [ -f "$EDGE_LIB" ] && grep -q '^ensure_edge_proxy_runtime()' "$EDGE_LIB"; then
+    echo "Parchando el proxy de borde (nginx HTTP/2)..."
+    ( set +e +u +o pipefail; cd "$PATH_INSTALL/$DIR" && . "$EDGE_LIB" \
+        && ensure_edge_proxy_runtime "$PATH_INSTALL/$DIR/docker-compose.yml" "$PATH_INSTALL/$DIR" \
+        && [ "${_EDGE_PROXY_OK:-}" != "0" ] ) \
+        || echo "ADVERTENCIA: el proxy de borde sigue con un nginx vulnerable (CVE-2026-123007/123633); revisa la salida de arriba y corre update.sh."
+else
+    echo "ADVERTENCIA: el proyecto no trae ensure_edge_proxy_runtime; el proxy de borde queda con rash07/nginx-proxy:4.0 (nginx vulnerable a CVE-2026-123007/123633)."
+fi
+
 #SSL
 read -p "instalar SSL gratuito? si[s] no[n]: " ssl
 if [ "$ssl" = "s" ]; then
@@ -876,23 +898,6 @@ if [ "$ssl" = "s" ]; then
 
 fi
 
-
-# Proxy de borde con nginx parcheado. rash07/nginx-proxy:4.0 trae nginx 1.29.0
-# con HTTP/2 en 443, vulnerable a CVE-2026-123007/123633 (RCE sin autenticar).
-# Lo cambia scripts/lib/update-common.sh del proyecto por la imagen del repo
-# (scripts/stack/nginx-proxy), el mismo paso que repite cada actualizacion; si ya
-# esta parcheado no lo toca. En subshell y sin set -e: un fallo aqui no corta la
-# instalacion, pero se avisa.
-EDGE_LIB="$PATH_INSTALL/$DIR/scripts/lib/update-common.sh"
-if [ -f "$EDGE_LIB" ] && grep -q '^ensure_edge_proxy_runtime()' "$EDGE_LIB"; then
-    echo "Parchando el proxy de borde (nginx HTTP/2)..."
-    ( set +e +u +o pipefail; cd "$PATH_INSTALL/$DIR" && . "$EDGE_LIB" \
-        && ensure_edge_proxy_runtime "$PATH_INSTALL/$DIR/docker-compose.yml" "$PATH_INSTALL/$DIR" \
-        && [ "${_EDGE_PROXY_OK:-}" != "0" ] ) \
-        || echo "ADVERTENCIA: el proxy de borde sigue con un nginx vulnerable (CVE-2026-123007/123633); revisa la salida de arriba y corre update.sh."
-else
-    echo "ADVERTENCIA: el proyecto no trae ensure_edge_proxy_runtime; el proxy de borde queda con rash07/nginx-proxy:4.0 (nginx vulnerable a CVE-2026-123007/123633)."
-fi
 
 # El ejecutor del host: recoge las copias, las actualizaciones y la mudanza que
 # encarga el panel, e instala rclone. Sin el, el panel las deja «En cola» y la
