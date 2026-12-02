@@ -245,8 +245,10 @@ networks:
 
 EOF
 
-cd $PATH_INSTALL/proxy
-docker compose up -d
+# El proxy NO se levanta aqui: la receta del nginx parchado vive en el proyecto
+# (scripts/stack/nginx-proxy) y el proyecto aun no esta clonado. Se levanta justo
+# despues del clon, ya con la imagen parchada (ver «Proxy de borde nuevo»).
+NEW_PROXY=1
 
 mkdir -p $PATH_INSTALL/proxy/fpms
 fi
@@ -257,6 +259,29 @@ if ! [ -d $PATH_INSTALL/proxy/fpms/$DIR ]; then
 echo "Cloning the repository"
 rm -rf "$PATH_INSTALL/$DIR"
 git clone "$PROYECT" "$PATH_INSTALL/$DIR"
+
+# --- Proxy de borde nuevo: nace con el nginx parchado ----------------------------
+# rash07/nginx-proxy:4.0 trae nginx 1.29.0, vulnerable (CVE-2026-123007/123633).
+# En una instalacion nueva no tiene sentido levantarlo para parcharlo despues: se
+# construye la imagen del repo con el MISMO nombre y etiquetas que usa
+# ensure_edge_proxy_runtime (pro8-nginx-proxy:<version>-<huella del Dockerfile>,
+# pro8.proxy.rev), asi que cada actualizacion la encuentra al dia y no la toca. Si
+# la construccion falla, se levanta la imagen vieja y el paso de mas abajo (y cada
+# actualizacion) lo vuelve a intentar.
+if [ "${NEW_PROXY:-0}" = "1" ]; then
+    EDGE_DIR="$PATH_INSTALL/$DIR/scripts/stack/nginx-proxy"
+    EDGE_WANT="$(sed -n 's/^ARG NGINX_VERSION=\([0-9][0-9.]*\)[[:space:]]*$/\1/p' "$EDGE_DIR/Dockerfile" 2>/dev/null | head -1)"
+    EDGE_REV="$(cat "$EDGE_DIR/Dockerfile" 2>/dev/null | sha256sum | cut -c1-12)"
+    EDGE_TAG="pro8-nginx-proxy:${EDGE_WANT}-${EDGE_REV}"
+    if [ -n "$EDGE_WANT" ] && echo "Construyendo el proxy de borde con nginx ${EDGE_WANT} (parchado)..." \
+        && timeout 1200 docker build --pull --target edge --build-arg "PROXY_STACK_REV=${EDGE_REV}" -t "$EDGE_TAG" "$EDGE_DIR"; then
+        sed -i "s#image: rash07/nginx-proxy:4.0#image: ${EDGE_TAG}#" "$PATH_INSTALL/proxy/docker-compose.yml"
+        echo "OK proxy de borde con ${EDGE_TAG}"
+    else
+        echo "ADVERTENCIA: no se pudo construir el proxy parchado; se levanta rash07/nginx-proxy:4.0 y se reintenta mas abajo."
+    fi
+    ( cd "$PATH_INSTALL/proxy" && docker compose up -d )
+fi
 
 # Pool de PHP-FPM (15 workers, slowlog de 10 s) y crontab del scheduling (una sola
 # linea schedule:run) versionados en el proyecto: scripts/stack/. Los mismos que
