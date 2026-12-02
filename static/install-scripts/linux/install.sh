@@ -743,8 +743,22 @@ sleep 10
 
 docker compose exec -T fpm_$SERVICE_NUMBER rm -f composer.lock
 docker compose exec -T fpm_$SERVICE_NUMBER composer self-update
-docker compose exec -T fpm_$SERVICE_NUMBER composer install
 
+# Sin vendor/ fallan en cadena las migraciones, el usuario administrador, las caches
+# y los workers, y antes el script seguia igual y terminaba en «COMPLETADA» con una
+# contrasena de administrador que no existia. Un fallo de descarga (un paquete que
+# su autor retiro de GitHub, la red) se reintenta una vez desde cero; si sigue, se
+# saltan los pasos que dependen de vendor/ y el final dice como completarlos.
+COMPOSER_OK=1
+if ! docker compose exec -T fpm_$SERVICE_NUMBER composer install; then
+    echo ""
+    echo "composer install fallo: se reintenta una vez, sin cache ni composer.lock..."
+    docker compose exec -T fpm_$SERVICE_NUMBER rm -f composer.lock
+    docker compose exec -T fpm_$SERVICE_NUMBER composer clear-cache >/dev/null 2>&1 || true
+    docker compose exec -T fpm_$SERVICE_NUMBER composer install || COMPOSER_OK=0
+fi
+
+if [ "$COMPOSER_OK" = "1" ]; then
 echo "Ejecutando migraciones y seeds..."
 docker compose exec -T fpm_$SERVICE_NUMBER php artisan migrate:refresh --seed --force
 
@@ -752,12 +766,18 @@ docker compose exec -T fpm_$SERVICE_NUMBER php artisan migrate:refresh --seed --
 # cancela, dejando la APP_KEY publica del .env.example.
 docker compose exec -T fpm_$SERVICE_NUMBER php artisan key:generate --force
 docker compose exec -T fpm_$SERVICE_NUMBER php artisan storage:link
+else
+    echo ""
+    echo "ATENCION: composer install fallo dos veces (el motivo esta arriba). Se saltan las"
+    echo "migraciones, el administrador y las caches; al final se indica como completarlos."
+fi
 docker compose exec -T fpm_$SERVICE_NUMBER git checkout .
 docker compose exec -T fpm_$SERVICE_NUMBER git config --global core.fileMode false
 
 rm $PATH_INSTALL/$DIR/database/$DB_FOLDER/DatabaseSeeder.php
 mv $PATH_INSTALL/$DIR/database/$DB_FOLDER/DatabaseSeeder.php.bk $PATH_INSTALL/$DIR/database/$DB_FOLDER/DatabaseSeeder.php
 
+if [ "$COMPOSER_OK" = "1" ]; then
 echo "Optimizando Laravel (caches + autoload)..."
 docker compose exec -T fpm_$SERVICE_NUMBER php artisan config:cache
 # IMPORTANTE: NO usar route:cache  hyn/multi-tenant necesita evaluar rutas
@@ -765,6 +785,7 @@ docker compose exec -T fpm_$SERVICE_NUMBER php artisan config:cache
 docker compose exec -T fpm_$SERVICE_NUMBER php artisan route:clear
 docker compose exec -T fpm_$SERVICE_NUMBER php artisan event:cache
 docker compose exec -T fpm_$SERVICE_NUMBER sh -c "cd /var/www/html && composer dump-autoload --classmap-authoritative 2>&1" | tail -1
+fi
 
 echo "configurando permisos"
 # Antes era chmod -R 777 sobre storage/, bootstrap/ y vendor/. composer corre como
@@ -865,9 +886,40 @@ else
     echo "ADVERTENCIA: el proyecto no trae ensure_edge_proxy_runtime; el proxy de borde queda con rash07/nginx-proxy:4.0 (nginx vulnerable a CVE-2026-123007/123633)."
 fi
 
+if [ "$COMPOSER_OK" != "1" ]; then
+    # El seeder que crea admin@$HOST ya se restauro: el original crea admin@gmail.com,
+    # y el ultimo comando le pone el correo y la contrasena de esta instalacion.
+    echo ""
+    echo "=============================================="
+    echo "ATENCION: INSTALACION INCOMPLETA"
+    echo "=============================================="
+    echo "composer install fallo, asi que no hay tablas, ni administrador, ni workers."
+    echo "El proxy, los contenedores y el SSL si quedaron. Cuando se resuelva la causa"
+    echo "(el error esta mas arriba; si es un paquete retirado de GitHub, suele bastar"
+    echo "un git pull con el arreglo), completa la instalacion con:"
+    echo ""
+    echo "  cd $PATH_INSTALL/$DIR && git pull"
+    echo "  docker compose exec -T fpm_$SERVICE_NUMBER rm -f composer.lock"
+    echo "  docker compose exec -T fpm_$SERVICE_NUMBER composer install"
+    echo "  docker compose exec -T fpm_$SERVICE_NUMBER php artisan migrate:refresh --seed --force"
+    echo "  docker compose exec -T fpm_$SERVICE_NUMBER php artisan key:generate --force"
+    echo "  docker compose exec -T fpm_$SERVICE_NUMBER php artisan storage:link"
+    echo "  docker compose exec -T fpm_$SERVICE_NUMBER php artisan config:cache"
+    echo "  docker compose exec -T fpm_$SERVICE_NUMBER php artisan event:cache"
+    echo "  docker compose exec -T fpm_$SERVICE_NUMBER sh -c \"cd /var/www/html && composer dump-autoload --classmap-authoritative\""
+    echo "  docker compose exec -T -u root fpm_$SERVICE_NUMBER sh -c \"chmod -R go-w /var/www/html/vendor; mkdir -p /var/www/html/vendor/mpdf/mpdf/tmp /var/www/html/vendor/mpdf/mpdf/ttfontdata; chown -R www-data:www-data /var/www/html/vendor/mpdf/mpdf/tmp /var/www/html/vendor/mpdf/mpdf/ttfontdata /var/www/html/vendor/dompdf/dompdf/lib/fonts; true\""
+    echo "  docker compose exec -T supervisor_$SERVICE_NUMBER supervisorctl restart all"
+    echo "  docker compose exec -T fpm_$SERVICE_NUMBER php artisan tinker --execute=\"DB::table('users')->where('email','admin@gmail.com')->update(['email'=>'admin@$HOST','password'=>bcrypt('$ADMIN_PASSWORD')]);\""
+    echo "=============================================="
+fi
+
 echo ""
 echo "=============================================="
+if [ "$COMPOSER_OK" = "1" ]; then
 echo "OK INSTALACION COMPLETADA EXITOSAMENTE"
+else
+echo "DATOS DE LA INSTALACION (INCOMPLETA: ver arriba)"
+fi
 echo "=============================================="
 echo "Ruta del proyecto: $PATH_INSTALL/$DIR"
 echo "URL: http://$HOST"
