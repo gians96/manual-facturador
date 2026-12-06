@@ -26,7 +26,7 @@ Ingresar al **Dashboard**, ubicar en **Listado de clientes** y veremos los sigui
 13. **Consultas API Perú (mes):** Número de consultas (RUC y DNI) realizadas por el API.
 14. **Cant. Notas de venta:** Total mensual de documentos internos.
 15. **Total (Comprobantes y notas de venta):** El total mensual del punto 7 y 14.
-16. **Bloquear cuenta:** bloquea el sistema del cliente **entero**: no puede entrar ni emitir, ni desde el panel ni desde la app. Es el único bloqueo; no hay bloqueos parciales. Al encenderlo se elige el **motivo** («Falta de pago», «Pedido del cliente» u otro que se escribe), que es lo que el cliente lee al entrar. Debajo del interruptor se ve el motivo y quién bloqueó: **a mano** o **por la plataforma** de cobro.
+16. **Bloquear cuenta:** bloquea el sistema del cliente **entero**: no puede entrar ni emitir, ni desde el panel ni desde la app. Es el único bloqueo; no hay bloqueos parciales. Al encenderlo se elige el **motivo** («Falta de pago», «Pedido del cliente» u otro que se escribe), que es lo que el cliente lee al entrar. Al lado del interruptor, un icono dice quién bloqueó: el de **persona** si fue a mano desde este panel, el de **conexión** si fue la plataforma de cobro u otro sistema por API. Pasa el mouse por el icono para ver el motivo y desde cuándo.
 
     ![Diálogo «Bloquear cuenta» con las opciones de motivo](img/01-dashboard-bloquear-motivo.png)
 
@@ -37,9 +37,11 @@ Ingresar al **Dashboard**, ubicar en **Listado de clientes** y veremos los sigui
     Cómo lo ve el cliente, y el aviso que recibe antes de llegar a esto, están en [Aviso de cobro, próximo pago y servicio suspendido](../../guias-adicionales/Otros/aviso-de-cobro-y-mis-pagos.md).
 
     Si la plataforma de cobro bloqueó la cuenta, la vuelve a desbloquear sola cuando se registra el pago. Si la bloqueaste tú con «Falta de pago», también se desbloquea sola cuando la plataforma avisa que ya pagó. Con cualquier otro motivo, solo se desbloquea apagando el interruptor.
-17. **Pago:** si el cliente pagó o no, según la plataforma de cobro: **Pagó** (al día hasta…), **No pagó** (cuántos días lleva vencido y cuánto debe) o **En prueba**. Un guion (—) significa que a esa empresa no la cobra la plataforma. En **Filtros** puedes listar solo los que pagaron o los que no.
+17. **Pago:** si el cliente pagó o no, según la plataforma de cobro: **Pagó**, **No pagó** o **En prueba**. «No pagó» lleva el tiempo vencido abreviado: **3d** son tres días, **2m3d** dos meses y tres días. Pasa el mouse por la etiqueta para ver el detalle: hasta cuándo está al día, desde cuándo venció y cuánto debe. Un guion (—) significa que a esa empresa no la cobra la plataforma. En **Filtros** puedes listar solo los que pagaron o los que no.
 
-    ![Columnas «Bloquear cuenta» y «Pago» en la lista de clientes, con el motivo bajo el interruptor](img/01-dashboard-pago.png)
+    :::note Captura pendiente
+    Columnas «Bloquear cuenta» y «Pago» de la lista de clientes en una sola línea: una fila bloqueada a mano (icono de persona), otra bloqueada por la plataforma (icono de conexión), y etiquetas «No pagó 3d» y «Pagó».
+    :::
 18. **Limitar Doc.:** Limitar Documentos, si el plan asignado al cliente tiene un límite de documentos, este será aplicado si la opción está activa. De desactivarse la opción esta cuenta podrá emitir documentos ilimitadamente. No es un bloqueo por falta de pago: con cupo libre, el cliente emite.
 19. **Limitar Usuarios:** Si el plan asignado al cliente tiene un límite de usuarios, este será aplicado si la opción está activa. De desactivarse la opción esta cuenta podrá crear usuarios ilimitadamente.
 20. **Acciones: Resetear clave:** se resetea la clave que eligió y se actualiza con el número de RUC.
