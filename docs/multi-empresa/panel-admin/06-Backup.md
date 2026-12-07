@@ -263,4 +263,8 @@ Lo que **no** viaja:
 - las sesiones abiertas, que tendrán que volver a entrar;
 - la sesión de WhatsApp, que puede pedir escanear el código QR otra vez;
 - las tareas programadas del sistema operativo del viejo, que las instala el servidor nuevo al
-  instalarse.
+  instalarse;
+- los ajustes de capacidad hechos a mano en el viejo (más workers de PHP-FPM, más memoria para
+  MariaDB): el nuevo arranca con los valores de fábrica de su instalador. Si el viejo estaba
+  afinado, hay que repetirlo en el nuevo, a la medida de su RAM:
+  [Servidor grande](../../devs/operacion/servicios-operativos.md#servidor-grande-más-workers-y-más-memoria).

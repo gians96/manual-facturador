@@ -168,7 +168,7 @@ dentro del paso *Reiniciando contenedores PHP y nginx*:
 
 | Pieza | Qué queda | Cómo verificar |
 |---|---|---|
-| PHP-FPM | Pool versionado `scripts/stack/php-fpm/zz-pool.conf`, montado en `/usr/local/etc/php-fpm.d/zz-pool.conf`: 15 workers (`pm = dynamic`), `pm.max_requests = 500`, `request_terminate_timeout = 3600s` y slowlog de peticiones de más de 10 s. Sube el tope de subida de PHP a 12 MB por archivo y 16 MB por petición (`upload_max_filesize`, `post_max_size`; la imagen trae 2 MB y 8 MB, y una foto de celular no pasaba). El contenedor lleva `cap_add: [SYS_PTRACE]` para poder sacar la traza | `docker exec fpm_… php-fpm -tt 2>&1 \| grep -E 'max_children\|slowlog\|upload_max'` → `pm.max_children = 15` y `upload_max_filesize = 12M`. Ojo: `php -i` muestra el valor de la línea de comandos (2M), no el del pool |
+| PHP-FPM | Pool versionado `scripts/stack/php-fpm/zz-pool.conf`, montado en `/usr/local/etc/php-fpm.d/zz-pool.conf`: 15 workers (`pm = dynamic`), `pm.max_requests = 500`, `request_terminate_timeout = 3600s` y slowlog de peticiones de más de 10 s. Sube el tope de subida de PHP a 12 MB por archivo y 16 MB por petición (`upload_max_filesize`, `post_max_size`; la imagen trae 2 MB y 8 MB, y una foto de celular no pasaba). El contenedor lleva `cap_add: [SYS_PTRACE]` para poder sacar la traza | `docker exec fpm_… php-fpm -tt 2>&1 \| grep -E 'max_children\|slowlog\|upload_max'` → `pm.max_children = 15` (o más, si el servidor los sube con un archivo propio: [ver abajo](#servidor-grande-más-workers-y-más-memoria)) y `upload_max_filesize = 12M`. Ojo: `php -i` muestra el valor de la línea de comandos (2M), no el del pool |
 | OPcache | Solo en servidores cuya imagen de PHP no lo trae activo (esquema de instalación viejo): la actualización monta `scripts/stack/php-fpm/zz-opcache.ini` en fpm (512 MB, revalida cada 60 s). Sin OPcache, PHP recompila todo el código en cada petición; con él, una página típica responde unas 2,5–3 veces más rápido. Las instalaciones nuevas ya lo traen en su imagen | `docker exec fpm_… php -m \| grep -i opcache` → `Zend OPcache` |
 | Slowlog de PHP-FPM | Cada petición que pasa de 10 s deja su traza (qué función PHP estaba corriendo) en `storage/logs/php-fpm-slow.log` | `tail -50 storage/logs/php-fpm-slow.log` |
 | Log de acceso de nginx | `storage/logs/nginx-access.log`, con formato `timed`: el **último campo es `$request_time`** (segundos) y el penúltimo, `$upstream_response_time` | `tail -3 storage/logs/nginx-access.log` |
@@ -201,6 +201,74 @@ qué cambiaría, sin aplicar nada ni actualizar el código, desde la carpeta del
 ```bash
 bash -c '. scripts/lib/update-common.sh; ENSURE_DRY_RUN=1 ensure_stack_capacity "$PWD/docker-compose.yml" "$PWD"'
 ```
+
+### Servidor grande: más workers y más memoria
+
+Los valores del repositorio son un piso que cabe en un servidor chico: 15 workers de PHP-FPM y, en
+MariaDB, un `innodb_buffer_pool_size` de 2 GB que pone el instalador y que ninguna actualización
+toca. Con más núcleos y más RAM, lo que sobra se aprovecha **en ese servidor**, con archivos que
+no están en el repositorio. Las actualizaciones **suben, nunca bajan**: un valor mayor puesto a
+mano se respeta, y no hace falta `STACK_CAPACITY_ENSURE=false`.
+
+**PHP-FPM.** No edites `zz-pool.conf`: es del repositorio. PHP-FPM lee `php-fpm.d/*.conf` en orden
+alfabético y gana lo último, así que basta un archivo propio que ordene después. Se crea
+`docker/php-fpm/zzz-server.conf` en la carpeta del proyecto:
+
+```ini
+; Ajuste propio de este servidor. Se lee despues de zz-pool.conf.
+[www]
+pm.max_children = 32
+```
+
+Se monta en `docker-compose.yml`, en los `volumes` de `fpm_1`, debajo de la línea de
+`zz-pool.conf`:
+
+```yaml
+            - ./docker/php-fpm/zzz-server.conf:/usr/local/etc/php-fpm.d/zzz-server.conf:ro
+```
+
+Y se recrea PHP-FPM en una hora tranquila (unos segundos sin PHP). nginx se reinicia después
+porque fija la IP de PHP-FPM al arrancar:
+
+```bash
+docker compose config >/dev/null && echo compose-ok
+docker compose up -d --no-deps fpm_1 && docker restart nginx_…
+docker exec fpm_… php-fpm -tt 2>&1 | grep -E 'max_children|slowlog'
+```
+
+- El archivo tiene que existir **antes** de recrear: si falta, Docker crea un directorio en su
+  lugar y PHP-FPM no arranca.
+- Un worker ocupa entre 60 y 150 MB (`docker top fpm_… -o pid,rss,cmd`, columna RSS en KB). Los
+  workers por ese tamaño, más el buffer pool de MariaDB, más unos GB para el sistema, tienen que
+  caber en la RAM.
+- La actualización no toca el archivo ni su línea del compose. Comprueba que PHP-FPM corra con
+  **al menos** los workers del repositorio y escribe el valor real:
+  `✓ PHP-FPM: pm.max_children = 32 (ajuste propio del servidor; el repo pide 15 …)`. Solo avisa si
+  corre con menos: `⚠️ PHP-FPM corre con pm.max_children = 8, menos que los 15 del repo`.
+
+**MariaDB.** En `docker/mariadb/my.cnf`, **arriba** del bloque `# >>> pro8-stack` (ese bloque se
+regenera en cada actualización):
+
+```ini
+innodb_buffer_pool_size = 12G
+innodb_flush_method     = O_DIRECT
+table_open_cache        = 20000
+```
+
+Como referencia, 12 GB en un servidor de 32 GB que corre todo el stack. Se aplica al recrear
+MariaDB (`docker compose up -d --no-deps mariadb_1`, 10-20 s de corte). Una clave que también está
+en el bloque, como `table_open_cache`, sale de él en la siguiente actualización al ver arriba un
+valor mayor; hasta entonces gana la del bloque, que va al final.
+
+:::warning Estos ajustes no viajan en una mudanza
+`docker/` y `docker-compose.yml` están fuera del repositorio y la
+[mudanza a otro servidor](../../multi-empresa/panel-admin/06-Backup.md#mudanza-a-otro-servidor) no
+los copia: trae las bases, los archivos y la configuración de la aplicación, y la infraestructura
+del servidor nuevo la crea su instalador con los valores de fábrica (15 workers, buffer pool de
+2 GB). Después de una mudanza, o de reinstalar, hay que **repetir esta sección en el servidor
+nuevo**, dimensionada para su RAM. Antes de apagar el viejo, guarda su `docker/mariadb/my.cnf`,
+su `docker/php-fpm/zzz-*.conf` y su `docker-compose.yml` como referencia.
+:::
 
 ### Leer los logs
 
