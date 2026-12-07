@@ -46,6 +46,6 @@ Las empresas nuevas ya traen estas dos tareas. Si a la tuya le faltan, en *Tarea
 El resumen queda **Rechazado** con el motivo de SUNAT, y sus boletas vuelven a **Registrado**: la noche siguiente la tarea las declara otra vez en un resumen nuevo. Dos casos no vuelven con las demás:
 
 - **La boleta que SUNAT señala como causa del rechazo** (por ejemplo, una boleta emitida con una serie de nota de venta, `NV01`, que SUNAT nunca acepta) queda **Rechazada** con el motivo, y las demás se declaran sin ella. Esa venta hay que emitirla otra vez con una serie de boleta. Desde esta versión el sistema ya no deja emitir una boleta con una serie que no empiece con **B**.
-- **La boleta que SUNAT dice que ya tiene** (*Existe documento ya informado anteriormente*) queda **Aceptada** cuando el sistema puede confirmarlo: porque un resumen anterior suyo fue aceptado, o con la consulta integrada de SUNAT si la empresa la tiene configurada.
+- **La boleta que SUNAT dice que ya tiene** (*Existe documento ya informado anteriormente*) queda **Aceptada**, o **Anulada** si la consulta integrada de SUNAT (cuando la empresa la tiene configurada) dice que está de baja. Así no se vuelve a declarar.
 
 Antes, un resumen rechazado por una sola boleta se volvía a armar igual cada noche y SUNAT lo rechazaba otra vez.
