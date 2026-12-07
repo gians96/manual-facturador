@@ -919,10 +919,14 @@ Afecta a los scripts **versionados dentro del repositorio que actualizan**:
 `prod-update.sh`, `local-update.sh` y `onprem-update.sh`. Los instaladores del manual se
 descargan aparte, así que el `git pull` no los toca.
 
-Además, si el `pull` trae una versión nueva del propio script, se relanza con ella una sola
-vez (sin repetir la descarga), para que un arreglo del proceso de actualización surta efecto
-en **esa** actualización y no en la siguiente. Lo compartido vive en
-`scripts/lib/update-common.sh`.
+Además, si el `pull` trae una versión nueva del propio script o de
+`scripts/lib/update-common.sh` (lo compartido, que el script carga en memoria antes de
+descargar), se relanza con ella una sola vez, sin repetir la descarga ni el respaldo previo,
+para que un arreglo del proceso de actualización surta efecto en **esa** actualización y no en
+la siguiente. En la salida se lee «Continuando con la version nueva» y se repiten la cabecera
+y los pasos previos a la descarga; en el panel, la barra de progreso vuelve un momento al
+paso 1. Es lo esperado. Si lo que trajo el `pull` tiene un error de sintaxis no se relanza:
+avisa con ⚠️ y la actualización termina con la versión anterior.
 
 ## Qué NO está automatizado (y debería revisarse a mano)
 
