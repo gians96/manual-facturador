@@ -67,7 +67,8 @@ reconoce:
   tampoco responde a la consulta):
   - con **1033**, la factura queda **Aceptada**, sin constancia; se puede pedir después con
     **Consultar CDR**;
-  - con **1032**, queda **Registrada** con el aviso rojo, para revisarla.
+  - con **1032**, queda **Rechazada** si la respuesta dice que SUNAT la rechazó y con qué código
+    (salvo con OSE); si no lo dice, queda **Registrada** con el aviso rojo, para revisarla.
 
 Nunca queda duplicada ni se pierde: SUNAT identifica la factura por su serie y número.
 
