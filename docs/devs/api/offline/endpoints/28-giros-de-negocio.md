@@ -90,6 +90,7 @@ Authorization: Bearer {token}
 | `configuration_taps` | object | Configuración específica de grifos |
 | `configuration_taps.save_plates_client` | bool | Si se deben guardar placas asociadas a cada cliente |
 | `hotel_tables` | object | Catálogos para el formulario de hotel |
+| `detraction` | object | Detracciones que se pueden elegir al emitir una factura: `types[]` (`id`, `description`, `percentage`) y `rounded` (monto en soles enteros). Nunca se aplica sola: la decide quien vende |
 | `pharmacy.cod_digemid` | string | Código DIGEMID de la empresa (para exportes) |
 
 > **Nota:** Los `hotel_tables` se envían aunque `hotel` no esté activo — Flutter los cachea para no tener que pedirlos después.
