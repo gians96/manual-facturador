@@ -27,7 +27,7 @@ Nos redirigirá a otra ventana:
 
 ![Pantalla de pago con dos pagos en línea, Efectivo y Yape, y los botones de billetes](img/puntos-de-venta-pago.png)
 
-8. Arriba eliges el comprobante (**Factura / Boleta / N. Venta**) y su serie. La tecla **F2** cambia de comprobante sin usar el mouse. **Regresar** vuelve al carrito sin perder lo que ya llenaste.
+8. Arriba eliges el comprobante (**Factura / Boleta / N. Venta**) y su serie. Mientras la empresa esté en modo interno, sin conectar a SUNAT, sale marcada **N. Venta**. La tecla **F2** cambia de comprobante sin usar el mouse. **Regresar** vuelve al carrito sin perder lo que ya llenaste.
 
 9. La tarjeta **Total a cobrar** muestra el monto de la venta, lo **Recibido** y el **Vuelto** (en verde) o lo que **Falta** (en rojo).
 

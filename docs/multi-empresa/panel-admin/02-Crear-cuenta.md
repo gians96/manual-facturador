@@ -22,7 +22,17 @@ Posteriormente aparecerá un formulario a llenar con los siguientes campos:
 
 ## Módulos
 
-1. **En la sección módulos:** Tenemos diferentes opciones, para poder crear diferentes vistas dentro de nuestra cuenta.
+1. **Giro de negocio:** elija el negocio de su cliente. El sistema marca los módulos que le tocan y deja la cuenta lista: no hace falta entrar a activar nada. Todos traen ventas, compras, inventario, finanzas, contabilidad, reportes y configuración; además:
+
+   | Giro | Qué trae de más |
+   |---|---|
+   | **Punto de venta** y **Market** | Solo lo común |
+   | **Restaurante** | El módulo Restaurante y un ambiente con 10 mesas |
+   | **Farmacia** | El módulo Farmacia y los [nombres de farmacia](../../modulos/rubros/farmacia/Configuración-Previa.md) en los productos |
+   | **Grifo** | Placas en la venta, la categoría **Combustibles** y la unidad Galón |
+   | **Hotel** | El módulo Hoteles |
+
+   **Completo** marca todos los módulos y **NRUS**, los de ese régimen; ninguno de los dos activa un giro. Después puede marcar o quitar módulos sueltos: el giro se mantiene. Para cambiarlo más adelante, edite al cliente y elija otro.
 
 2. **Habilitar listas de precios:** Si desea que su cliente pueda usar listas de precios, habilite esta opción.
 
