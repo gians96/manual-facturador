@@ -33,6 +33,9 @@ dicen los títulos de esta pantalla y el listado de clientes.
 - **Emitir credencial**: se le pone un nombre y se marcan solo los permisos que la plataforma vaya a
   usar (los que pueden bloquear o cambiar planes y precios llevan el aviso *Disruptivo*). El valor se
   muestra **una sola vez**: se copia y se pega en la plataforma.
+- **Eliminar empresas** es el permiso más delicado y viene apagado: deja que la plataforma borre una
+  empresa que ella misma creó, que esté **bloqueada** y que **nunca haya vendido**. En cualquier otro
+  caso el sistema se niega, y antes de borrar guarda un respaldo de su base.
 - **Quitar permisos** retira casillas al instante. Para añadir una hay que emitir otra credencial y
   revocar la anterior.
 - **Revocar** corta el acceso de inmediato.

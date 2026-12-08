@@ -1,0 +1,9 @@
+{
+  "label": "Punto de venta",
+  "position": 7,
+  "link": {
+    "type": "generated-index",
+    "slug": "rubro-punto-de-venta",
+    "description": "Encuentra ayuda sobre el giro Punto de venta."
+  }
+}

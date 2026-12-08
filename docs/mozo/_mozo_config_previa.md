@@ -9,6 +9,10 @@ unlisted: true
 
 ### Paso 1: Configurar Giro de Negocio
 
+:::info Si elegiste Restaurante al crear tu cuenta
+El giro ya está encendido: pasa al paso 2.
+:::
+
 Para comenzar con la **configuración previa de Mozo**, siga estos pasos:
 
 1. En el menú lateral izquierdo, dirígete a la sección **Configuración y más**

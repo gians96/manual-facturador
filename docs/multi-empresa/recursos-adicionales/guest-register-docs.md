@@ -12,6 +12,10 @@ La función **Guest Register** es una nueva característica del sistema PRO 7.1 
 - **Validación de datos**: Requiere información empresarial válida para el registro
 - **Sistema de verificación**: Incluye proceso de verificación por correo electrónico
 
+:::info Si el servidor está conectado a una plataforma
+Cuando en **Integración › Plataforma** hay una dirección web guardada y la integración está activa, el registro de invitados **se cierra solo**: quien entra a `/guest-register` es llevado al registro de la plataforma, y este interruptor ya no cuenta. Así las cuentas nuevas pasan siempre por un solo lugar.
+:::
+
 ---
 
 ## Configuración del Administrador

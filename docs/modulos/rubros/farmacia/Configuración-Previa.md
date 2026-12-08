@@ -1,5 +1,9 @@
 # Configuración Previa
 
+:::info Si elegiste Farmacia al crear tu cuenta
+Ya está todo encendido: lotes, vencimientos, DIGEMID y los nombres de farmacia. Solo completa el **código de observación DIGEMID** (más abajo, en **Importante**). El resto es para cuentas creadas con otro giro.
+:::
+
 En este artículo te enseñaremos a realizar la configuración previa para empezar a utilizar el módulo Farmacia. Sigue estos pasos para realizarlo:
 
 Ingresa al módulo de **Configuración**, y luego en la subcategoría **Empresa**, selecciona **Avanzado**.
@@ -37,7 +41,7 @@ Asegúrate de completar todos los campos solicitados para evitar inconvenientes 
 
 ## Nombres de farmacia en los productos
 
-En las versiones actuales, los elementos de farmacia se activan con el giro **Farmacia**, en **Configuración › Empresa › [Giro de negocio](../../configuracion-y-mas/configuracion-globales/Empresa/giro-de-negocio.md)**.
+En las versiones actuales, los elementos de farmacia vienen encendidos con el giro **Farmacia**. Si tu cuenta se creó con otro, actívalo en **Configuración › Empresa › [Giro de negocio](../../configuracion-y-mas/configuracion-globales/Empresa/giro-de-negocio.md)**.
 
 Con el giro activo, algunos campos del producto toman su nombre de farmacia. Los ves así en el formulario de producto, el listado, la ficha, Compras, el menú y la plantilla de importación:
 

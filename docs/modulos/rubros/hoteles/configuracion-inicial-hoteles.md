@@ -9,6 +9,8 @@ Bienvenido al proceso de configuración del módulo de hoteles. Para asegurar un
 
 ---
 
+Si elegiste **Hotel** al crear tu cuenta, el módulo ya está encendido: empieza por las ubicaciones.
+
 ## 🚀 Flujo de Configuración
 Siga estos pasos de manera secuencial para preparar su inventario:
 

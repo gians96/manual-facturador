@@ -6,6 +6,8 @@ Ingresa al módulo de **Restaurante** y luego selecciona **Configuración.**
 
 ![Alt text](img/mesas_01.jpg)  
 
+Si elegiste **Restaurante** al crear tu cuenta, el giro ya está encendido y tienes **1 ambiente con 10 mesas**: ajusta la cantidad o activa más ambientes aquí.
+
 ## Ambientes  
 
 Configura hasta **4 ambientes** y un máximo de **50 mesas por ambiente**.  
