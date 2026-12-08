@@ -19,24 +19,26 @@ Con muchos productos conviene [importarlos desde Excel](../../esenciales/product
 
 ## Vender por peso con balanza
 
-Sirve con balanzas que **imprimen una etiqueta con código de barras de 16 dígitos**.
+Sirve con balanzas que **imprimen una etiqueta con código de barras**. Con el giro **Market** encendido se leen solas, en el punto de venta web y en la aplicación.
 
-1. Activa **Buscar con escáner** y marca **Balanza**.
-2. Pasa la etiqueta por el lector: entran el producto, el peso y el precio.
+### Etiquetas de 13 dígitos que empiezan en 2
 
-La etiqueta debe tener esta forma. Ejemplo: `1000314964299280`
+Son las más comunes.
+
+1. Guarda en cada producto el mismo código que tiene en la balanza, como **código interno** o **código de barras**.
+2. Pasa la etiqueta por el lector: entra el producto con su peso.
+
+Si el peso sale mal, entra a **Configuración › Empresa › [Giro de negocio](../../configuracion-y-mas/configuracion-globales/Empresa/giro-de-negocio.md)** y, en **Market**, ajusta **Etiquetas de la balanza**: cuántos dígitos tiene el código y si la etiqueta trae el peso o el importe. Ahí mismo puedes probar una etiqueta antes de guardar.
+
+### Etiquetas de 16 dígitos
+
+Solo en el punto de venta web: activa **Buscar con escáner** y marca **Balanza**. Ejemplo: `1000314964299280`
 
 | Dígitos | En el ejemplo | Qué es |
 |---|---|---|
 | 5 primeros | `10003` | El código de barras del producto en el sistema |
 | 5 siguientes | `14964` | El peso: 14.964 |
 | 6 últimos | `299280` | El importe: S/ 2992.80 |
-
-El producto debe tener ese código de 5 dígitos en su **código de barras**.
-
-:::note Solo en la web
-La lectura de etiquetas de balanza está en el punto de venta web. En la aplicación, escribe el peso como cantidad.
-:::
 
 ## Que no te falte stock
 

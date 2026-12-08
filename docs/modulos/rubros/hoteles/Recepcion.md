@@ -16,6 +16,8 @@ Seleccionamos una habitación disponible y hacemos clic en **Disponible** para i
 
 ![alt text](img/recepcion_new_2.png)
 
+Si el huésped tenía una reserva, es más rápido empezar desde [Reservas](./Reservas.md): sus datos ya vienen puestos.
+
 ## 2️⃣ Configurar la estadía
 
 Seleccionamos:

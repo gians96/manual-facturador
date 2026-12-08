@@ -39,6 +39,16 @@ href="/modulos/rubros/hoteles/Recepcion"
   </DocsCard>
 
 <DocsCard
+header="Reservas"
+href="/modulos/rubros/hoteles/Reservas"
+
+>
+
+    <p>Anota las reservas en un calendario y evita vender dos veces la misma noche.</p>
+
+  </DocsCard>
+
+<DocsCard
 header="Tarifas"
 href="/modulos/rubros/hoteles/Tarifas"
 

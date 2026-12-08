@@ -55,3 +55,5 @@ Con el giro activo, algunos campos del producto toman su nombre de farmacia. Los
 Los datos son los mismos: solo cambia el nombre que se muestra. Si desactivas el giro, vuelven los nombres de siempre.
 
 Para crear medicamentos con varios lotes y con presentaciones en blíster o caja, sigue la guía [Productos: presentaciones y lotes](./Productos-Presentaciones-y-Lotes.md).
+
+Para los medicamentos que piden receta, sigue la guía [Vender con receta médica](./Vender-con-receta-medica.md).
