@@ -8,10 +8,7 @@ En la ficha del producto, activa **Se vende con receta médica** y guarda.
 
 ## Registra la receta al cobrar
 
-Al cobrar en el **Punto de venta** aparece la sección **Receta médica**:
-
-- **Obligatoria** si la venta lleva algún producto marcado. La sección dice cuáles la piden.
-- **Si la hay** en las demás ventas: puedes dejarla vacía.
+Si la venta lleva algún producto marcado, al cobrar en el **Punto de venta** aparece la sección **Receta médica** y dice qué productos la piden. Sin productos marcados no aparece: es una venta normal.
 
 Completa **Médico**, **Colegiatura** y **Paciente**. El **DNI del paciente** es opcional.
 
