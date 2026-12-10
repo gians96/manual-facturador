@@ -20,20 +20,32 @@ Posteriormente aparecerá un formulario a llenar con los siguientes campos:
 
 ![Alt text](img/crear-cuenta-1.png)
 
+## Giro de negocio
+
+Debajo de la información de contacto, elija el negocio de su cliente con una de las tarjetas. El sistema marca los módulos que le tocan y deja la cuenta lista: no hace falta entrar a activar nada.
+
+![Tarjetas de giro de negocio con Hotel elegido, «Incluye restaurante» y «Sujeto al IGV - Ley 31556» marcados](img/crear-cuenta-giro.png)
+
+Todos traen ventas, compras, inventario, finanzas, contabilidad, reportes y configuración; además:
+
+| Giro | Qué trae de más |
+|---|---|
+| **Punto de venta** y **Market** | Solo lo común |
+| **Restaurante** | El módulo Restaurante, un ambiente con 10 mesas y el usuario del **correo de acceso** como **Administrador** del restaurante |
+| **Farmacia** | El módulo Farmacia y los [nombres de farmacia](../../modulos/rubros/farmacia/Configuración-Previa.md) en los productos |
+| **Grifo** | Placas en la venta, la categoría **Combustibles** y la unidad Galón |
+| **Hotel** | El módulo Hoteles |
+
+Con **Restaurante** u **Hotel** aparece además:
+
+- **Incluye restaurante** (solo con Hotel): para el hotel que tiene restaurante propio. Suma el módulo Restaurante, sus mesas y el administrador del restaurante, igual que el giro Restaurante.
+- **Sujeto al IGV - Ley 31556**: la sucursal nace con el [IGV reducido](../../guias-adicionales/Facturacion/Activar-el-IGV-para-turisticos.md). Márquelo solo si la empresa cumple los requisitos de SUNAT; se puede cambiar después en la sucursal.
+
+**Completo** marca todos los módulos y **NRUS**, los de ese régimen; ninguno de los dos activa un giro. Para cambiar el giro más adelante, edite al cliente y elija otro (o marque o desmarque **Incluye restaurante**): se enciende lo nuevo y se apaga lo que ya no usa.
+
 ## Módulos
 
-1. **Giro de negocio:** elija el negocio de su cliente. El sistema marca los módulos que le tocan y deja la cuenta lista: no hace falta entrar a activar nada. Todos traen ventas, compras, inventario, finanzas, contabilidad, reportes y configuración; además:
-
-   | Giro | Qué trae de más |
-   |---|---|
-   | **Punto de venta** y **Market** | Solo lo común |
-   | **Restaurante** | El módulo Restaurante y un ambiente con 10 mesas |
-   | **Farmacia** | El módulo Farmacia y los [nombres de farmacia](../../modulos/rubros/farmacia/Configuración-Previa.md) en los productos |
-   | **Grifo** | Placas en la venta, la categoría **Combustibles** y la unidad Galón |
-   | **Hotel** | El módulo Hoteles |
-
-   **Completo** marca todos los módulos y **NRUS**, los de ese régimen; ninguno de los dos activa un giro. Después puede marcar o quitar módulos sueltos: el giro se mantiene. Para cambiarlo más adelante, edite al cliente y elija otro.
-
+1. **Módulos y apps:** la lista ya viene marcada según el giro. Puede marcar o quitar módulos sueltos: el giro se mantiene.
 2. **Habilitar listas de precios:** Si desea que su cliente pueda usar listas de precios, habilite esta opción.
 
 :::info IMPORTANTE

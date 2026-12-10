@@ -33,6 +33,10 @@ Habilita permisos adicionales para mozos:
 
 Gestiona roles y accesos de cada usuario.  
 
+:::tip Ya viene asignado
+Si la empresa se creó con el giro **Restaurante** (o **Hotel** con restaurante), el usuario administrador ya aparece con el rol **Administrador**. Lo mismo al elegir ese giro después en la ficha de la empresa, para los administradores que no tenían rol. Solo hace falta asignar el rol a los usuarios que crees después.
+:::
+
 ![Alt text](img/mesas_03.jpg)  
 
 ### Asignar un Rol  
