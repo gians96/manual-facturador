@@ -1,8 +1,10 @@
-# ¿Cómo activar el IGV del 10%?
+# ¿Cómo activar el IGV reducido de la Ley 31556?
 
-En este artículo te enseñaremos a cambiar el IGV al 10%. Sigue estos pasos para realizarlo:
+Las micro y pequeñas empresas de **restaurantes, hoteles y alojamientos turísticos** pagan una tasa de IGV reducida (Ley 31556, ampliada por la Ley 32219). SUNAT exige que esa actividad sea la principal y represente al menos el 70% de los ingresos, y que la empresa no esté vinculada a otras empresas o grupos económicos. Revisa los requisitos con tu contador antes de activarla.
 
-Ingresa al módulo de **Configuraciones y más** selecciona el submodulo de **Sucursales & Serie**. Seguido selecciona **Editar** en el establecimiento que desea activar el 10%.
+## Activarla en el establecimiento
+
+Ingresa al módulo de **Configuraciones y más** selecciona el submodulo de **Sucursales & Serie**. Seguido selecciona **Editar** en el establecimiento al que le corresponde la tasa reducida.
 
 ![Alt text](../img/Igv102.jpg)
 
@@ -10,4 +12,19 @@ Seguido aparecerá la siguiente ventana emergente y tendrá que activar la casil
 
 ![Alt text](../img/Igv103.jpg)
 
-Con esa opción activará el **IGV del 10%**.
+## Qué tasa aplica cada año
+
+La tasa cambia cada año. El sistema aplica sola la que corresponde, sin que cambies nada:
+
+| Año | IGV | IPM | Tasa del comprobante |
+|---|---|---|---|
+| Hasta 2025 | 8% | 2% | **10%** |
+| 2026 | 8% | 2.5% | **10.5%** |
+| 2027 | 12% | 3% | **15%** |
+| Desde 2028 | — | — | **18%** (la tasa general) |
+
+Manda la **fecha de emisión** del comprobante, no el día en que lo registras: una boleta con fecha 31 de diciembre de 2026 sale al 10.5% aunque la hagas el 2 de enero, y una con fecha de 2027 sale al 15%.
+
+:::tip En la app
+La app toma la tasa al iniciar sesión. Si la tenías abierta antes del cambio de año, actualiza los datos de la empresa desde **Ajustes** o cierra sesión y vuelve a entrar para que tome la tasa nueva.
+:::

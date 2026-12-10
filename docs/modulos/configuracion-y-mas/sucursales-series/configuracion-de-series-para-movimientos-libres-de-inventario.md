@@ -18,6 +18,8 @@ El correlativo de la serie , ejemplo en NTA1 (Correlativo es 1), varia por cada 
 
 :::
 
-:::tip Se crean solas
-Las guías internas de almacén (ingreso, salida y traslado) no se envían a SUNAT. Si un establecimiento no tiene su serie, el primer movimiento de inventario la crea sola con el siguiente código libre (por ejemplo AI01 para ingresos, AS01 para salidas y AT01 para traslados) y queda visible en **Series**. Funciona en cualquier régimen, también en el Nuevo RUS: ahí los comprobantes siguen siendo solo boleta y nota de venta.
+:::tip Ya vienen creadas
+Las guías internas de almacén (ingreso, salida y traslado) no se envían a SUNAT. Desde diciembre de 2026 toda empresa nueva nace con sus series (**AI01** para ingresos, **AS01** para salidas y **AT01** para traslados), y las empresas que ya existían las recibieron con la actualización en cada establecimiento que no tenía alguna. Las que ya tenías (por ejemplo NIA1, NSA1, NTA1) se quedan igual.
+
+Si aun así a un establecimiento le falta, el primer movimiento de inventario la crea sola con el siguiente código libre y queda visible en **Series**. Funciona en cualquier régimen, también en el Nuevo RUS: ahí los comprobantes siguen siendo solo boleta y nota de venta.
 :::

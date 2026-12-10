@@ -36,7 +36,7 @@ Aparecerá el formulario para llenar los datos del **Nuevo Establecimiento**.
 - **13. Cliente por defecto:** Agrega si hubiera algún cliente específico para el establecimiento.
 - **14. Cambiar logo del establecimiento:** Selecciona para poder cambiar el logo de tu establecimiento.
 - **15. Casilla de verificación:**
-  - **Sujeto al IGV - Ley 31556:** Si perteneces al sector de restaurantes, hoteles y agencias de turismo, selecciona esta casilla para aplicar el IGV que te corresponde.
+  - **Sujeto al IGV - Ley 31556:** Si perteneces al sector de restaurantes, hoteles y alojamientos turísticos, selecciona esta casilla para aplicar el IGV reducido. La tasa cambia cada año (10.5% en 2026 y 15% en 2027) y el sistema aplica la que corresponde: [¿Cómo activar el IGV reducido de la Ley 31556?](../../../guias-adicionales/Facturacion/Activar-el-IGV-para-turisticos.md)
 ## Dirección secundaria (anexos del RUC)
 
 En la pestaña **Dirección secundaria** se registran los otros locales de la empresa: los
@@ -77,6 +77,20 @@ No se puede eliminar un establecimiento cuando hay ventas o compras relacionadas
 :::
 
 - **Series:** Se pueden editar las series de cada establecimiento.
+
+## Series con las que nace una empresa
+
+Al crear una empresa, su primer establecimiento ya trae estas series:
+
+| Comprobante | Serie |
+|---|---|
+| Factura y boleta | `FF01`, `BB01` |
+| Notas de crédito y débito | `FC01`, `BC01`, `FD01`, `BD01` |
+| Nota de venta | `NV01` |
+| Guía de remisión remitente y transportista | `TT01`, `VV01` (no en el Nuevo RUS) |
+| Guías de almacén: ingreso, salida y traslado | `AI01`, `AS01`, `AT01` |
+
+Antes la guía de remisión no traía serie y no se podía emitir hasta registrarla a mano. Las empresas que ya existían recibieron con la actualización las series de guía que les faltaban, en cada establecimiento que no tenía ninguna de ese tipo (con el siguiente código libre: `TT02` para el segundo establecimiento, por ejemplo). Las que ya tenías no cambian. Retención, percepción y liquidación de compra se crean desde **Series** cuando las necesites.
 
 ## Series que acepta SUNAT
 
