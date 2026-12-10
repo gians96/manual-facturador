@@ -12,6 +12,23 @@ Si usted posee algún convenio con una **PSE**, para poder brindarle servicio a 
 
 ![Alt text](img/3_config.png)
 
+## IGV Ley 31556 (restaurantes y hoteles)
+
+Aquí se fija la tasa que llevan los comprobantes de las sucursales marcadas como **Sujeto al IGV - Ley 31556**, para todas las empresas del sistema. Cada fila es un periodo (**Desde**, **Hasta**) con su **Tasa %**, que es IGV + IPM: lo que va en el comprobante.
+
+![Tarjeta IGV Ley 31556 con los periodos 2022-2025 al 10%, 2026 al 10.5% y 2027 al 15%](img/igv-ley-31556-tasas.png)
+
+- **Agregar año** suma el año siguiente al último, con la misma tasa: cámbiala por la que fije la ley y pulsa **Guardar**.
+- **Fuera de todo periodo** se cobra el IGV general (18%). Por eso, cuando la ley deje de dar tasa reducida, basta con no agregar ese año.
+- **Las empresas no hacen nada:** cada comprobante toma la tasa del periodo de su fecha de emisión. Una boleta con fecha 31/12/2026 sale al 10.5% aunque se registre el 2 de enero.
+- No se pueden guardar periodos que se crucen, una fecha «hasta» anterior a «desde» ni una tasa mayor que 18%.
+
+### Aviso a las empresas
+
+**Avisar a las empresas … días antes de cada cambio de tasa** decide desde cuándo se avisa. Al administrador de cada empresa que tiene la ley marcada le sale una ventana al entrar y el aviso queda en la campana. El día del cambio le sale otra para confirmarlo, que sigue en la campana un mes. Los vendedores no la ven. Cada ventana sale una vez por usuario: se cierra con **Entendido**.
+
+El recuadro naranja de la tarjeta muestra el aviso que están viendo hoy las empresas, si hay alguno. Cómo lo ve la empresa: [¿Cómo activar el IGV reducido de la Ley 31556?](../../guias-adicionales/Facturacion/Activar-el-IGV-para-turisticos.md#el-aviso-del-cambio-de-tasa).
+
 ## Culqi
 
 Para integrar Culqi, es necesario colocar su usuario y contraseña para que los clientes hagan los pagos respectivos con tarjeta de crédito.

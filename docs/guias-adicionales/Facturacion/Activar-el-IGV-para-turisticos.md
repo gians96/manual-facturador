@@ -12,9 +12,13 @@ Seguido aparecerá la siguiente ventana emergente y tendrá que activar la casil
 
 ![Alt text](../img/Igv103.jpg)
 
+Con la casilla marcada, debajo se lee la tasa que llevan hoy los comprobantes y la del próximo cambio:
+
+![Editar Sucursal con la casilla Sujeto al IGV - Ley 31556 marcada y el texto: Hoy los comprobantes llevan 10.5%. Desde el 1 de enero de 2027, 15%](../img/igv-31556-sucursal.png)
+
 ## Qué tasa aplica cada año
 
-La tasa cambia cada año. El sistema aplica sola la que corresponde, sin que cambies nada:
+La tasa cambia cada año. El sistema aplica sola la que corresponde, sin que cambies nada. La empresa no la puede editar: la fija el administrador del sistema, por año, según lo que diga la ley. Hoy está así:
 
 | Año | IGV | IPM | Tasa del comprobante |
 |---|---|---|---|
@@ -28,3 +32,14 @@ Manda la **fecha de emisión** del comprobante, no el día en que lo registras: 
 :::tip En la app
 La app toma la tasa al iniciar sesión. Si la tenías abierta antes del cambio de año, actualiza los datos de la empresa desde **Ajustes** o cierra sesión y vuelve a entrar para que tome la tasa nueva.
 :::
+
+## El aviso del cambio de tasa
+
+Si alguna sucursal de tu empresa tiene la casilla marcada, el sistema te avisa unos días antes de cada cambio de tasa. Al entrar te sale una ventana como esta, y el aviso queda en la campana de arriba:
+
+![Ventana al entrar: Desde el 1 de enero de 2027 el IGV de la Ley 31556 será 15%, con las tasas hasta el 31 de diciembre de 2026 y desde el 1 de enero de 2027](../img/igv-31556-aviso.png)
+
+- Solo la ve el **administrador** de la empresa, no los vendedores.
+- Sale una vez: con **Entendido** no vuelve a aparecer, pero sigue en la campana.
+- El día del cambio te sale otra ventana para confirmarlo.
+- No tienes que activar nada: el cambio es automático.
