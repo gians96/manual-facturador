@@ -61,7 +61,7 @@ El botón está deshabilitado si el WhatsApp no está conectado. Si hay un probl
 ## Cuándo se envían
 
 - **Todos los días a las 09:00**, hora de Lima.
-- A cada membresía se le avisa **una sola vez** por momento: una vez los **días antes** que usted indicó y una vez **el día que vence**. Nunca se repite el mismo aviso.
+- A cada membresía se le avisa **una sola vez** por momento: una vez los **días antes** que usted indicó y una vez **el día que vence**. Nunca se repite el mismo aviso. Si el día que tocaba el aviso de los días antes el WhatsApp no estaba conectado, sale al día siguiente, mientras la membresía no haya vencido.
 - **No se avisa** a quien ya renovó.
 - Si el socio **no tiene celular válido**, se salta.
 - Entre un mensaje y otro hay una pausa de 1,5 segundos, para que no parezca un envío masivo.
