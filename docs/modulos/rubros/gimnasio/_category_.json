@@ -1,0 +1,9 @@
+{
+  "label": "Gimnasio",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "slug": "gimnasio",
+    "description": "Socios, membresías, ingresos y avisos de vencimiento por WhatsApp para gimnasios."
+  }
+}

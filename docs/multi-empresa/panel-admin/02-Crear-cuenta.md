@@ -35,6 +35,7 @@ Todos traen ventas, compras, inventario, finanzas, contabilidad, reportes y conf
 | **Farmacia** | El módulo Farmacia y los [nombres de farmacia](../../modulos/rubros/farmacia/Configuración-Previa.md) en los productos |
 | **Grifo** | Placas en la venta, la categoría **Combustibles** y la unidad Galón |
 | **Hotel** | El módulo Hoteles |
+| **Gimnasio** | La categoría **Membresías** y el menú [Gimnasio](../../modulos/rubros/gimnasio/01-empezar.md): socios, ingresos, planes y avisos por WhatsApp |
 
 Con **Restaurante** u **Hotel** aparece además:
 

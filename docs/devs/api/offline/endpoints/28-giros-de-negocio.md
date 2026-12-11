@@ -20,6 +20,7 @@ Facturador soporta 5 giros de negocio que modifican el comportamiento del POS, l
 | 3 | `restaurant` | Restaurantes | Campo propina (`worker_full_name_tips`, `total_tips`) |
 | 4 | `tap` | Grifos | Campo `plate_number`, atributo `7000` en items |
 | 5 | `pharmacy` | Farmacia | Lotes, vencimiento, DIGEMID, registro sanitario |
+| 8 | `gym` | Gimnasio | Bloque `membresia{}` en la venta y `features.gym_memberships`. Ver [42-gimnasio.md](42-gimnasio.md) |
 
 > **Un tenant puede tener VARIOS giros activos simultáneamente** (ej: un minimarket que es grifo y farmacia a la vez).
 
@@ -125,6 +126,7 @@ bool isRestaurante = turns['data']['turns'].firstWhere((t) => t['value'] == 'res
 | `hotel` | Botón "Datos de reserva" en detalle de factura. Ver [31-hotel-transporte-restaurante.md](31-hotel-transporte-restaurante.md) |
 | `transport` | Botón "Datos de transporte". Ver [31-hotel-transporte-restaurante.md](31-hotel-transporte-restaurante.md) |
 | `restaurant` | Campo "Propina" al cobrar (con `restaurant_tip_factor`% sugerido) |
+| `gym` | Pantallas de socios, ingresos en la puerta y planes; la venta lleva `membresia{}`. Ver [42-gimnasio.md](42-gimnasio.md) |
 
 ---
 
