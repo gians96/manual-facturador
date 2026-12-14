@@ -92,6 +92,32 @@ const config: Config = {
   plugins: [
     "plugin-image-zoom",
 
+    // Apartados propios, cada uno con su pestaña y su barra lateral, en el mismo sitio y con
+    // el mismo buscador: Loble (el punto de venta) y Pagos y planes (la plataforma de cobro).
+    // El contenido vive en las carpetas `loble/` y `pagos/`, no dentro de `docs/`.
+    [
+      "@docusaurus/plugin-content-docs",
+      {
+        id: "loble",
+        path: "loble",
+        routeBasePath: "loble",
+        sidebarPath: "./sidebars-loble.ts",
+        showLastUpdateTime: true,
+        editUrl: "https://github.com/gians96/manual-facturador/tree/main/",
+      },
+    ],
+    [
+      "@docusaurus/plugin-content-docs",
+      {
+        id: "pagos",
+        path: "pagos",
+        routeBasePath: "pagos",
+        sidebarPath: "./sidebars-pagos.ts",
+        showLastUpdateTime: true,
+        editUrl: "https://github.com/gians96/manual-facturador/tree/main/",
+      },
+    ],
+
     // "./src/plugins/api-navbar-plugin.js",
 
     [
@@ -247,6 +273,8 @@ const config: Config = {
         indexDocs: true,
         indexPages: true,
         docsRouteBasePath: '/', // Asegura que el buscador indexe correctamente
+        // Los tres apartados (facturador, Loble, pagos) comparten el buscador.
+        docsDir: ['docs', 'loble', 'pagos'],
       }),
     ]
 
@@ -314,6 +342,18 @@ const config: Config = {
           label: "App",
           position: "left",
           className: "navbar-item-custom-btn navbar-item-app",
+        },
+        {
+          to: "/loble",
+          label: "Loble",
+          position: "left",
+          className: "navbar-item-custom-btn navbar-item-loble",
+        },
+        {
+          to: "/pagos",
+          label: "Pagos",
+          position: "left",
+          className: "navbar-item-custom-btn navbar-item-pagos",
         },
       ],
     },

@@ -406,6 +406,53 @@ header.Card-header:before {
   background-color: #339af0;
 }
 
+.navbar-item-loble {
+  background-color: #e8590c;
+}
+
+.navbar-item-pagos {
+  background-color: #7048e8;
+}
+
+/* Componente <VideoTutorial>: video incrustado o aviso «Video próximamente». */
+.video-tutorial {
+  margin: 0 0 1.5rem;
+}
+
+.video-tutorial__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+}
+
+.video-tutorial__frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-tutorial__pending {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px dashed var(--ifm-color-emphasis-400);
+  border-radius: 12px;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9rem;
+}
+
+.video-tutorial__caption {
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
 /* ========================================
    MOBILE SIDEBAR - MODO CLARO
    ======================================== */
