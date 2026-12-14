@@ -32,7 +32,7 @@ plan nuevo.
 No. Sigues con tu plan actual hasta tu próxima fecha de pago y desde ahí pagas el plan nuevo.
 
 ### ¿Puedo pagar el año completo?
-Si tu plan lo ofrece, aparece **¿Cómo quieres pagar?** con la opción anual y cuánto ahorras.
+Sí: pagas 10 meses y usas 12. Aparece en **¿Cómo quieres pagar?** con la opción anual y cuánto ahorras.
 
 ### ¿Mi precio puede subir sin aviso?
 No. Un aumento se anuncia con anticipación y tu estado de cuenta te dice desde qué fecha y cuánto pagarás.

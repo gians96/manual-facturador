@@ -23,6 +23,7 @@ Ten a mano la **dirección de tu sistema**, tu **usuario** y tu **contraseña**:
 1. Entra a la página **Descargas** desde la computadora y pulsa **Descargar para Windows**.
 2. Abre el archivo `.exe` que se descargó.
 3. Si Windows muestra **«Windows protegió su PC»**, pulsa **Más información** y luego **Ejecutar de todas formas**.
+   Es normal: Windows lo muestra con programas que aún no conoce. El instalador es el de la página de Descargas.
 4. Sigue el instalador. No pide permisos de administrador: se instala solo para el usuario de Windows
    que lo está instalando.
 5. Abre **Loble** desde el menú Inicio.
@@ -30,6 +31,11 @@ Ten a mano la **dirección de tu sistema**, tu **usuario** y tu **contraseña**:
 :::note Captura pendiente
 Pantalla: instalador de Loble en Windows, primer paso.
 Debe verse: el asistente de instalación con el botón para continuar.
+:::
+
+:::note Captura pendiente
+Pantalla: aviso azul de Windows «Windows protegió su PC» al abrir el instalador de Loble.
+Debe verse: el enlace «Más información» y, después, el botón «Ejecutar de todas formas».
 :::
 
 ## En un celular o tablet Android
@@ -51,8 +57,7 @@ Debe verse: el interruptor «Permitir de esta fuente».
 
 ## ¿Y en iPhone o en el navegador?
 
-La página de descargas solo ofrece Windows y Android. Si necesitas Loble en otro equipo, escríbenos por
-WhatsApp.
+Por ahora Loble está disponible solo para **Windows** y **Android**.
 
 ## Lo que sigue
 

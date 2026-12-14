@@ -16,7 +16,8 @@ tu fecha de pago es el 16, el día 16 empieza tu nuevo periodo y ese día toca p
 
 ## Antes de la fecha
 
-- Te escribimos por **correo** a 7, 3 y 1 día de tu fecha de pago.
+- Te escribimos por **correo** a 7, 3 y 1 día de tu fecha de pago. Llega al correo de tu cuenta de NubeTec: si
+  tienes varias empresas, recibes el aviso de cada una.
 - Tu sistema y Loble muestran el **aviso de pago** una vez al día, con el monto y el botón para pagar.
 - Puedes pagar en cualquier momento antes: tu fecha de pago no cambia.
 

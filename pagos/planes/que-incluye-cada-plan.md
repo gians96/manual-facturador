@@ -21,9 +21,13 @@ Cada plan muestra:
 | **Comprobantes al mes** | «1000 comprobantes al mes» o «Comprobantes ilimitados» |
 | Días de prueba | «Los primeros 7 días son de prueba, sin pagar nada.» |
 
-{/* PREGUNTA PARA EL DUEÑO: ¿qué pasa exactamente cuando una empresa llega al tope de comprobantes del mes
-(se bloquea la emisión, se cobra el exceso)? El código del sistema lo aplica, pero el texto para el cliente no
-está decidido. */}
+## Si llegas al límite de comprobantes
+
+Si tu negocio emite más comprobantes de los que incluye tu plan, **puedes ampliar solo el límite de comprobantes**
+sin cambiar de plan. Pídelo a soporte por WhatsApp: te diremos el costo según tu plan.
+
+{/* PREGUNTA PARA EL DUEÑO: precio de la ampliación pendiente (propuesta en el borrador de precios:
++1,000 comprobantes por S/ 15 al mes). No se publica hasta decidirlo. */}
 
 ## Tu precio no cambia sin aviso
 

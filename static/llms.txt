@@ -343,7 +343,7 @@ Cómo pagar el plan en NubeTec, estado de cuenta, vencimiento, suspensión, reac
 
 - [Pagos y planes](https://manual-facturador.nube-tec.com/pagos/): Cómo funcionan los pagos de tu sistema en NubeTec — tu cuenta, tus empresas, cómo pagar con Yape, Plin, tarjeta, depósito o efectivo, el estado de cuenta, qué pasa si vence y cómo cambiar de plan.
 - [Pagar por depósito o transferencia](https://manual-facturador.nube-tec.com/pagos/como-pagar/deposito): Paso a paso para pagar tu plan con depósito o transferencia bancaria, con la cuenta o el CCI, y cómo enviar el voucher y el número de operación.
-- [Pagar en efectivo](https://manual-facturador.nube-tec.com/pagos/como-pagar/efectivo): Cómo se registra un pago en efectivo de tu plan y cuándo queda al día tu sistema.
+- [Pagar en efectivo](https://manual-facturador.nube-tec.com/pagos/como-pagar/efectivo): A quién se paga en efectivo el plan (a tu proveedor), cómo se registra y cuándo queda al día tu sistema.
 - [Elegir cómo pagar](https://manual-facturador.nube-tec.com/pagos/como-pagar/elegir-medio-de-pago): Dónde se abre la página de pago, qué medios de pago hay (Yape, Plin, tarjeta, depósito, efectivo, pago automático), cuáles se aprueban al instante y cuáles se revisan, y qué pasa después de pagar.
 - [Pago automático con tarjeta](https://manual-facturador.nube-tec.com/pagos/como-pagar/pago-automatico): Cómo activar, cambiar o quitar el pago automático con tarjeta en NubeTec, cuándo se cobra y qué pasa si cambias de plan.
 - [Pagar con Plin](https://manual-facturador.nube-tec.com/pagos/como-pagar/plin): Paso a paso para pagar tu plan con Plin escaneando el QR o pagando al número, y cómo avisar que ya pagaste.

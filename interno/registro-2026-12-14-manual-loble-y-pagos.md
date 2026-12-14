@@ -74,3 +74,30 @@ pantalla se copiaron del código. Lo que el código no deja claro va marcado com
 7. Si Loble estará en iPhone o en el navegador.
 8. Si Windows todavía muestra la advertencia de SmartScreen al instalar.
 9. Si los recordatorios por correo llegan solo a empresas con avisos activos.
+
+## Respuestas del dueño aplicadas (2026-12-14, tarde)
+
+- **Efectivo:** se paga a tu proveedor (quien vendió el servicio); si no lo ubica, a soporte.
+- **Límite de comprobantes:** se amplía solo el límite, pidiéndolo a soporte; el precio no se publica (propuesta
+  de +1,000 por S/ 15 al mes solo en el borrador de precios).
+- **Pago anual:** 10 meses pagados, 12 de uso; publicado.
+- **Planes:** Inicio emite solo notas de venta. Queda abierto S/ 70 frente a S/ 75 del plan con facturación: el
+  borrador sigue en `draft`.
+- **Comprobante por el pago:** función futura (casilla con RUC, razón social y dirección). La página solo dice que
+  se pide a soporte.
+- **iPhone:** no disponible; la página lo dice así.
+- **SmartScreen:** sigue saliendo; instalar.md lo explica y lleva captura pendiente del aviso.
+
+### Lo que hace el código hoy (nubetec-api `1b1b0b4`), informado al dueño
+
+- **Días antes de suspender:** ajuste global `billing.graceDaysSuspend` (Ajustes del panel; 30 de fábrica, 11 en
+  producción) que solo actúa con el bloqueo automático encendido y con los avisos de la empresa activos. Se cuenta
+  desde el vencimiento, o desde el día en que se activaron los avisos si fue después. Con 11: puede pagar hasta 9
+  días después del vencimiento y se suspende el 10.º. La prueba gratis usa otro ajuste (`billing.trialGraceDays`,
+  3 de fábrica: se bloquea 2 días después de terminar la prueba). El manual no publica el número: el aviso y el
+  estado de cuenta dan la fecha exacta.
+- **Correos:** los recordatorios, vencimiento y suspensión van al correo del usuario dueño de la empresa en NubeTec
+  app (uno por empresa), pero **solo si la empresa tiene los avisos activos** (`noticesOn`). Las empresas creadas
+  desde la web nacen con avisos; las importadas, sin avisos salvo que se encienda `billing.noticesOnImport`. Los
+  comunicados también saltan a las empresas sin avisos, salvo que el comunicado marque «incluir a las silenciosas».
+  Difiere de lo que quiere el dueño (que llegue a todas): cambiarlo es trabajo en nubetec-api, no en el manual.

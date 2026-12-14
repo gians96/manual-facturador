@@ -31,7 +31,7 @@ En **¿Cómo vas a pagar?** aparecen los medios disponibles para tu pago:
 | **Plin** | Lo revisamos | [Pagar con Plin](./plin.md) |
 | **Tarjeta** | Al instante | [Pagar con tarjeta](./tarjeta.md) |
 | **Depósito** o transferencia | Lo revisamos | [Pagar por depósito](./deposito.md) |
-| **Efectivo** | Lo registra quien lo recibe | [Pagar en efectivo](./efectivo.md) |
+| **Efectivo** | Lo pagas a tu proveedor y él lo registra | [Pagar en efectivo](./efectivo.md) |
 | **Pago automático** con tarjeta | Se cobra solo cada periodo | [Pago automático](./pago-automatico.md) |
 
 Solo aparecen los medios que están activos. Si ves **«Aún no hay medios de pago configurados. Escríbenos para

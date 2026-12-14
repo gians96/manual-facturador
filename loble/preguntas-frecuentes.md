@@ -12,7 +12,7 @@ En la página **Descargas** de NubeTec, [app.nube-tec.com/descargas](https://app
 versión para **Windows** y para **Android**. Ver [Instalar Loble](./primeros-pasos/instalar.md).
 
 ### ¿Loble funciona en iPhone?
-La página de descargas ofrece Windows y Android. Para otro equipo, escríbenos.
+Por ahora no. Loble está disponible para **Windows** y **Android**.
 
 ### ¿Qué datos necesito para entrar?
 El **dominio** de tu sistema (sin `http://`), tu **usuario** y tu **contraseña**. Ver [Ingresar a Loble](./primeros-pasos/ingresar.md).

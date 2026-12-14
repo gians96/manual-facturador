@@ -25,12 +25,10 @@ Mientras un cambio está programado, **Mis empresas** dice **«Desde el … pasa
 
 ## Pagar mensual o anual
 
-Cuando tu plan ofrece el pago anual, en **Mis empresas**, en tu estado de cuenta y en la página de pago aparece
-**¿Cómo quieres pagar?** con las dos opciones, su monto y cuánto **ahorras** con el anual.
+Con el **pago anual pagas 10 meses y usas 12**: dos meses gratis. En **Mis empresas**, en tu estado de cuenta y en
+la página de pago aparece **¿Cómo quieres pagar?** con las dos opciones, su monto y cuánto **ahorras** con el anual.
+El pago anual lo ofrecen los planes mensuales, sobre tu precio.
 
 - Elegirlo cambia el monto de tu **próximo** pago.
 - **No se puede cambiar** mientras revisamos un pago tuyo, ni con el [pago automático](../como-pagar/pago-automatico.md)
   activo (quítalo primero).
-
-{/* PREGUNTA PARA EL DUEÑO: el pago anual se activa con el ajuste «meses por año» (hoy apagado de fábrica).
-¿Está encendido en producción y con cuántos meses? La lista nueva aprobada dice «anual = 10 meses». */}

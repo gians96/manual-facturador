@@ -63,13 +63,11 @@ No. Tu nuevo periodo empieza el día que pagas.
 Sí, con un [convenio en cuotas](./tu-cuenta/convenio-en-cuotas.md). Escríbenos por WhatsApp.
 
 ### ¿Puedo pagar en efectivo?
-Escríbenos por WhatsApp antes de pagar en efectivo. Ver [Pagar en efectivo](./como-pagar/efectivo.md).
+Sí, directamente a tu proveedor (quien te vendió el servicio). Si no sabes quién es, escríbenos por WhatsApp. Ver [Pagar en efectivo](./como-pagar/efectivo.md).
 
 ### ¿Puedo programar el pago para que se cobre solo?
 Sí, con el [pago automático con tarjeta](./como-pagar/pago-automatico.md).
 
 ### ¿Me dan comprobante por mi pago?
-Te llega la confirmación por correo y el pago queda en tu historial.
-
-{/* PREGUNTA PARA EL DUEÑO: ¿se emite boleta o factura por el pago del plan? Si sí, ¿cómo la recibe el cliente?
-El código de pagos no emite comprobante: solo manda el correo de «pago recibido». */}
+Te llega la confirmación por correo y el pago queda en tu historial. Si necesitas factura por tu pago, pídela a
+soporte por WhatsApp con tu RUC, razón social y dirección.

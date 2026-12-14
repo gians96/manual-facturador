@@ -19402,7 +19402,7 @@ En la página **Descargas** de NubeTec, [app.nube-tec.com/descargas](https://app
 versión para **Windows** y para **Android**. Ver [Instalar Loble](https://manual-facturador.nube-tec.com/loble/primeros-pasos/instalar).
 
 ### ¿Loble funciona en iPhone?
-La página de descargas ofrece Windows y Android. Para otro equipo, escríbenos.
+Por ahora no. Loble está disponible para **Windows** y **Android**.
 
 ### ¿Qué datos necesito para entrar?
 El **dominio** de tu sistema (sin `http://`), tu **usuario** y tu **contraseña**. Ver [Ingresar a Loble](https://manual-facturador.nube-tec.com/loble/primeros-pasos/ingresar).
@@ -19587,6 +19587,7 @@ Ten a mano la **dirección de tu sistema**, tu **usuario** y tu **contraseña**:
 1. Entra a la página **Descargas** desde la computadora y pulsa **Descargar para Windows**.
 2. Abre el archivo `.exe` que se descargó.
 3. Si Windows muestra **«Windows protegió su PC»**, pulsa **Más información** y luego **Ejecutar de todas formas**.
+   Es normal: Windows lo muestra con programas que aún no conoce. El instalador es el de la página de Descargas.
 4. Sigue el instalador. No pide permisos de administrador: se instala solo para el usuario de Windows
    que lo está instalando.
 5. Abre **Loble** desde el menú Inicio.
@@ -19604,8 +19605,7 @@ Con wifi estable tarda de uno a cinco minutos. Con datos móviles lentos puede t
 
 ## ¿Y en iPhone o en el navegador?
 
-La página de descargas solo ofrece Windows y Android. Si necesitas Loble en otro equipo, escríbenos por
-WhatsApp.
+Por ahora Loble está disponible solo para **Windows** y **Android**.
 
 ## Lo que sigue
 
@@ -19967,15 +19967,16 @@ tardar en llegar; envíanos el voucher igual.
 # Pagar en efectivo
 URL: https://manual-facturador.nube-tec.com/pagos/como-pagar/efectivo
 
-El efectivo **no se paga desde la página de pago**: se entrega en persona a quien te atiende de parte de
-NubeTec. Esa persona registra tu pago en el momento, con una nota y, si quieres, la foto del recibo.
+El efectivo **no se paga desde la página de pago**: se entrega en persona a **tu proveedor**, la persona o empresa
+que te vendió el servicio. Tu proveedor registra tu pago, con una nota y, si quieres, la foto del recibo.
+
+Si no sabes quién es tu proveedor o no puedes ubicarlo, escríbenos por WhatsApp a soporte antes de pagar.
 
 Al registrarse, tu sistema queda al día igual que con cualquier otro medio y el pago aparece en tu
 **Historial** y en tu [estado de cuenta](https://manual-facturador.nube-tec.com/pagos/tu-cuenta/estado-de-cuenta).
 
 Pide siempre tu recibo:
-Entrega el efectivo solo a una persona autorizada y pide tu recibo. Si tienes dudas, escríbenos por WhatsApp
-antes de pagar.
+Entrega el efectivo solo a tu proveedor y pide tu recibo. Si tienes dudas, escríbenos por WhatsApp antes de pagar.
 
 ---
 
@@ -20004,7 +20005,7 @@ En **¿Cómo vas a pagar?** aparecen los medios disponibles para tu pago:
 | **Plin** | Lo revisamos | [Pagar con Plin](https://manual-facturador.nube-tec.com/pagos/como-pagar/plin) |
 | **Tarjeta** | Al instante | [Pagar con tarjeta](https://manual-facturador.nube-tec.com/pagos/como-pagar/tarjeta) |
 | **Depósito** o transferencia | Lo revisamos | [Pagar por depósito](https://manual-facturador.nube-tec.com/pagos/como-pagar/deposito) |
-| **Efectivo** | Lo registra quien lo recibe | [Pagar en efectivo](https://manual-facturador.nube-tec.com/pagos/como-pagar/efectivo) |
+| **Efectivo** | Lo pagas a tu proveedor y él lo registra | [Pagar en efectivo](https://manual-facturador.nube-tec.com/pagos/como-pagar/efectivo) |
 | **Pago automático** con tarjeta | Se cobra solo cada periodo | [Pago automático](https://manual-facturador.nube-tec.com/pagos/como-pagar/pago-automatico) |
 
 Solo aparecen los medios que están activos. Si ves **«Aún no hay medios de pago configurados. Escríbenos para
@@ -20266,8 +20267,9 @@ Mientras un cambio está programado, **Mis empresas** dice **«Desde el … pasa
 
 ## Pagar mensual o anual
 
-Cuando tu plan ofrece el pago anual, en **Mis empresas**, en tu estado de cuenta y en la página de pago aparece
-**¿Cómo quieres pagar?** con las dos opciones, su monto y cuánto **ahorras** con el anual.
+Con el **pago anual pagas 10 meses y usas 12**: dos meses gratis. En **Mis empresas**, en tu estado de cuenta y en
+la página de pago aparece **¿Cómo quieres pagar?** con las dos opciones, su monto y cuánto **ahorras** con el anual.
+El pago anual lo ofrecen los planes mensuales, sobre tu precio.
 
 - Elegirlo cambia el monto de tu **próximo** pago.
 - **No se puede cambiar** mientras revisamos un pago tuyo, ni con el [pago automático](https://manual-facturador.nube-tec.com/pagos/como-pagar/pago-automatico)
@@ -20303,7 +20305,7 @@ plan nuevo.
 No. Sigues con tu plan actual hasta tu próxima fecha de pago y desde ahí pagas el plan nuevo.
 
 ### ¿Puedo pagar el año completo?
-Si tu plan lo ofrece, aparece **¿Cómo quieres pagar?** con la opción anual y cuánto ahorras.
+Sí: pagas 10 meses y usas 12. Aparece en **¿Cómo quieres pagar?** con la opción anual y cuánto ahorras.
 
 ### ¿Mi precio puede subir sin aviso?
 No. Un aumento se anuncia con anticipación y tu estado de cuenta te dice desde qué fecha y cuánto pagarás.
@@ -20338,6 +20340,11 @@ Cada plan muestra:
 | **Usuarios** | «3 usuarios» o «Usuarios ilimitados» |
 | **Comprobantes al mes** | «1000 comprobantes al mes» o «Comprobantes ilimitados» |
 | Días de prueba | «Los primeros 7 días son de prueba, sin pagar nada.» |
+
+## Si llegas al límite de comprobantes
+
+Si tu negocio emite más comprobantes de los que incluye tu plan, **puedes ampliar solo el límite de comprobantes**
+sin cambiar de plan. Pídelo a soporte por WhatsApp: te diremos el costo según tu plan.
 
 ## Tu precio no cambia sin aviso
 
@@ -20412,13 +20419,14 @@ No. Tu nuevo periodo empieza el día que pagas.
 Sí, con un [convenio en cuotas](https://manual-facturador.nube-tec.com/pagos/tu-cuenta/convenio-en-cuotas). Escríbenos por WhatsApp.
 
 ### ¿Puedo pagar en efectivo?
-Escríbenos por WhatsApp antes de pagar en efectivo. Ver [Pagar en efectivo](https://manual-facturador.nube-tec.com/pagos/como-pagar/efectivo).
+Sí, directamente a tu proveedor (quien te vendió el servicio). Si no sabes quién es, escríbenos por WhatsApp. Ver [Pagar en efectivo](https://manual-facturador.nube-tec.com/pagos/como-pagar/efectivo).
 
 ### ¿Puedo programar el pago para que se cobre solo?
 Sí, con el [pago automático con tarjeta](https://manual-facturador.nube-tec.com/pagos/como-pagar/pago-automatico).
 
 ### ¿Me dan comprobante por mi pago?
-Te llega la confirmación por correo y el pago queda en tu historial.
+Te llega la confirmación por correo y el pago queda en tu historial. Si necesitas factura por tu pago, pídela a
+soporte por WhatsApp con tu RUC, razón social y dirección.
 
 ---
 
@@ -20508,7 +20516,8 @@ tu fecha de pago es el 16, el día 16 empieza tu nuevo periodo y ese día toca p
 
 ## Antes de la fecha
 
-- Te escribimos por **correo** a 7, 3 y 1 día de tu fecha de pago.
+- Te escribimos por **correo** a 7, 3 y 1 día de tu fecha de pago. Llega al correo de tu cuenta de NubeTec: si
+  tienes varias empresas, recibes el aviso de cada una.
 - Tu sistema y Loble muestran el **aviso de pago** una vez al día, con el monto y el botón para pagar.
 - Puedes pagar en cualquier momento antes: tu fecha de pago no cambia.
 
