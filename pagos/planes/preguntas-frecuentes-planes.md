@@ -7,6 +7,17 @@ keywords: [preguntas frecuentes, planes, precios, prueba gratis, cambiar de plan
 
 # Preguntas frecuentes de planes
 
+### ¿Qué planes hay?
+**Básico** (S/ 50 al mes, solo notas de venta, 1 sucursal), **Estándar** (S/ 75 al mes, con SUNAT, 1 sucursal,
+3 usuarios y hasta 1,000 comprobantes electrónicos al mes; el más popular) y **Personalizado** (a cotizar). Ver
+[Planes y precios para clientes nuevos](./precios-clientes-nuevos.md).
+
+### Ya soy cliente, ¿me cambia el precio?
+No. Mantienes tu plan y tu precio.
+
+### Necesito más comprobantes, ¿tengo que cambiar de plan?
+No. Puedes ampliar solo el límite de comprobantes: pídelo a soporte por WhatsApp.
+
 ### ¿Dónde veo los planes y sus precios?
 Al crear una empresa (paso **Elige tu plan**) y en **Mis empresas › Cambiar plan**. Ver
 [Qué incluye cada plan](./que-incluye-cada-plan.md).

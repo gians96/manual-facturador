@@ -20277,8 +20277,55 @@ El pago anual lo ofrecen los planes mensuales, sobre tu precio.
 
 ---
 
+# Planes y precios para clientes nuevos
+URL: https://manual-facturador.nube-tec.com/pagos/planes/precios-clientes-nuevos
+
+Si ya eres cliente:
+**Mantienes tu plan y tu precio.** Estos planes son para empresas que se crean desde ahora.
+
+| | **Básico** | **Estándar** · Más popular | **Personalizado** |
+|---|---|---|---|
+| Precio | **S/ 50** al mes | **S/ 75** al mes | A cotizar |
+| Comprobantes | Solo **notas de venta** | Facturas, boletas y demás comprobantes electrónicos, con conexión a **SUNAT** | Según lo que necesites |
+| Comprobantes electrónicos al mes | — | Hasta **1,000** | Según lo que necesites |
+| Sucursales | 1 | 1 | Las que necesites |
+| Usuarios | 1 | 3 | Los que necesites |
+
+- **Básico** es para empezar a vender y llevar tu caja sin emitir a SUNAT.
+- **Estándar** trae la facturación electrónica con todos sus servicios. Es el que elige la mayoría.
+- **Personalizado**: si necesitas más sucursales, más usuarios o más comprobantes, escríbenos por WhatsApp y te
+  armamos el plan.
+
+## Pago anual
+
+Con el pago anual **pagas 10 meses y usas 12**. Por ejemplo, el Estándar: S/ 75 × 10 = **S/ 750 al año**.
+Ver [Cambiar de plan y pago anual](https://manual-facturador.nube-tec.com/pagos/planes/cambiar-de-plan-y-pago-anual).
+
+## Si necesitas más comprobantes
+
+Puedes **ampliar solo el límite de comprobantes** sin cambiar de plan. Pídelo a soporte por WhatsApp y te diremos
+el costo.
+
+## El tipo de negocio no cambia el precio
+
+Restaurante, farmacia, hotel o cualquier otro pagan según su plan. Ver
+[Funciones por tipo de negocio](https://manual-facturador.nube-tec.com/loble/giros/funciones-por-giro).
+
+---
+
 # Preguntas frecuentes de planes
 URL: https://manual-facturador.nube-tec.com/pagos/planes/preguntas-frecuentes-planes
+
+### ¿Qué planes hay?
+**Básico** (S/ 50 al mes, solo notas de venta, 1 sucursal), **Estándar** (S/ 75 al mes, con SUNAT, 1 sucursal,
+3 usuarios y hasta 1,000 comprobantes electrónicos al mes; el más popular) y **Personalizado** (a cotizar). Ver
+[Planes y precios para clientes nuevos](https://manual-facturador.nube-tec.com/pagos/planes/precios-clientes-nuevos).
+
+### Ya soy cliente, ¿me cambia el precio?
+No. Mantienes tu plan y tu precio.
+
+### Necesito más comprobantes, ¿tengo que cambiar de plan?
+No. Puedes ampliar solo el límite de comprobantes: pídelo a soporte por WhatsApp.
 
 ### ¿Dónde veo los planes y sus precios?
 Al crear una empresa (paso **Elige tu plan**) y en **Mis empresas › Cambiar plan**. Ver
@@ -20326,6 +20373,9 @@ Sí. Cada empresa (cada RUC) tiene su plan y su fecha de pago. En **Mis empresas
 
 # Qué incluye cada plan
 URL: https://manual-facturador.nube-tec.com/pagos/planes/que-incluye-cada-plan
+
+Para empresas nuevas hay tres planes: **Básico** (S/ 50, solo notas de venta), **Estándar** (S/ 75, con SUNAT) y
+**Personalizado** (a cotizar). Ver [Planes y precios para clientes nuevos](https://manual-facturador.nube-tec.com/pagos/planes/precios-clientes-nuevos).
 
 Los planes y sus precios vigentes se ven en la web de NubeTec:
 

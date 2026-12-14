@@ -7,6 +7,9 @@ keywords: [planes, precios, qué incluye, usuarios, comprobantes al mes, límite
 
 # Qué incluye cada plan
 
+Para empresas nuevas hay tres planes: **Básico** (S/ 50, solo notas de venta), **Estándar** (S/ 75, con SUNAT) y
+**Personalizado** (a cotizar). Ver [Planes y precios para clientes nuevos](./precios-clientes-nuevos.md).
+
 Los planes y sus precios vigentes se ven en la web de NubeTec:
 
 - Al **crear una empresa**, en el paso **Elige tu plan**.
@@ -26,8 +29,6 @@ Cada plan muestra:
 Si tu negocio emite más comprobantes de los que incluye tu plan, **puedes ampliar solo el límite de comprobantes**
 sin cambiar de plan. Pídelo a soporte por WhatsApp: te diremos el costo según tu plan.
 
-{/* PREGUNTA PARA EL DUEÑO: precio de la ampliación pendiente (propuesta en el borrador de precios:
-+1,000 comprobantes por S/ 15 al mes). No se publica hasta decidirlo. */}
 
 ## Tu precio no cambia sin aviso
 

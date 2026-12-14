@@ -101,3 +101,18 @@ pantalla se copiaron del código. Lo que el código no deja claro va marcado com
   desde la web nacen con avisos; las importadas, sin avisos salvo que se encienda `billing.noticesOnImport`. Los
   comunicados también saltan a las empresas sin avisos, salvo que el comunicado marque «incluir a las silenciosas».
   Difiere de lo que quiere el dueño (que llegue a todas): cambiarlo es trabajo en nubetec-api, no en el manual.
+
+## Planes nuevos publicados (2026-12-14, noche)
+
+El dueño definió los planes para clientes nuevos y reemplazan la lista del 2026-12-09: **Básico** S/ 50 (solo
+notas de venta, 1 sucursal), **Estándar** S/ 75 «Más popular» (SUNAT, 1 sucursal, 3 usuarios, hasta 1,000
+comprobantes electrónicos al mes) y **Personalizado** a cotizar. `precios-clientes-nuevos.md` deja de ser borrador;
+«Qué incluye cada plan» y las preguntas frecuentes de planes los nombran. Siguen como pregunta el nombre «Estándar» y
+«1 usuario» en Básico (los propuso el asistente).
+
+**El sistema todavía no los tiene.** Los planes no están en el código: se importan de cada servidor de facturación
+y se muestran en la web desde la base de nubetec-api (tabla `plans`: nombre, precio, `limits` y `is_public`). En la
+base local hay «Básico» S/ 50 (2 usuarios, 500 comprobantes) y «Pro» S/ 100 sin límites; producción no se revisó. La
+web marca «Recomendado» al segundo plan público cuando hay tres o más (no dice «Más popular») y no tiene un plan «a
+cotizar»: un plan siempre lleva precio. Cargar los planes nuevos es trabajo en el servidor de facturación y en el
+panel de NubeTec, no en el manual.
