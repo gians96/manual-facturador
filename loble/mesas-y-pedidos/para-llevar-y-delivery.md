@@ -51,6 +51,6 @@ Si el pedido **no tiene productos**, ábrelo, pulsa **Quitar pedido** y confirma
 ![Pedido vacío con el botón «Quitar pedido»](img/llevar-6.png)
 
 :::info Necesita internet
-Los pedidos para llevar y delivery se crean en la nube. Si además usas una **caja principal**, un pedido nuevo puede no
-aparecer en los equipos hasta que **cierres y abras Loble en la PC**.
+Los pedidos para llevar y delivery se crean en la nube y aparecen solos en los demás equipos, también con la
+[caja principal](../caja-principal/como-funciona.md).
 :::

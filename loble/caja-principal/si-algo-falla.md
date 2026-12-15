@@ -28,18 +28,21 @@ No hagas nada. Todo sigue por el wifi del local, los comprobantes salen con su n
 
 Enciende la PC, abre Loble y revisa que arriba diga **Caja principal** en verde.
 
-:::warning Revisa las mesas abiertas cuando la PC vuelva
-Antes de cobrar, compara cada mesa abierta con su comanda. Si a una mesa le falta un producto, agrégalo de nuevo.
+:::info Si dos personas tocaron la misma mesa con la PC apagada
+Puede quedar solo lo último que se guardó. Compara esa mesa con su comanda antes de cobrar. También revísala si arriba sale
+**Revisa el pedido de una mesa**.
 :::
 
 ## Una mesa, un ambiente o un pedido nuevo no aparece
 
-Con la caja principal encendida, lo que se crea desde otro equipo o desde la nube puede no verse hasta reiniciar Loble en la
-PC. Pasa con los ambientes nuevos, los cambios del croquis, las mesas adicionales y los pedidos para llevar y delivery.
+Lo que creas en Loble aparece enseguida en todos los equipos. Lo que llega de la tienda en línea o del Panel de administración
+puede tardar un minuto.
 
-1. En la PC, cierra Loble y ábrelo otra vez.
-2. Espera a que arriba diga **Caja principal** en verde.
-3. Entra a **Mesas**: ya deben salir en la PC y en los demás equipos.
+Si pasa el minuto y no sale:
+
+1. Revisa que la PC tenga internet y que arriba diga **Caja principal** en verde.
+2. Revisa que la PC y los equipos tengan la **última versión de Loble**. Con la 1.0.1+33 hay que cerrar y abrir Loble en la
+   PC para ver lo nuevo.
 
 ## Un equipo no encuentra la caja principal
 

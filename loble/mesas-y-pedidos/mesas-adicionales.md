@@ -31,8 +31,4 @@ La mesa nueva se llama **2A** y sale junto a las demás con el aviso **Adicional
 - **No cambia tu croquis** ni la cantidad de mesas del ambiente. En la vista de croquis sale debajo del plano.
 - La puede agregar cualquiera que abra mesas.
 - Necesita **internet**. Sin conexión sale «Para agregar una mesa hace falta internet».
-
-:::info Si usas una caja principal
-Por ahora, una mesa adicional puede no aparecer en los equipos hasta que **cierres y abras Loble en la PC**. Si estás en plena
-atención, es más rápido usar una mesa libre.
-:::
+- Aparece sola en los demás equipos, también con la [caja principal](../caja-principal/como-funciona.md).

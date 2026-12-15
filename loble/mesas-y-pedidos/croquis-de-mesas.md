@@ -57,7 +57,7 @@ En el celular, el cambio es el ícono junto al buscador, y el plano se recorre c
 
 ![Croquis del salón en un celular](img/croquis-5.png)
 
-:::info Si usas una caja principal
-Después de crear ambientes o cambiar el croquis, **cierra y abre Loble en la PC** para que el cambio se vea en todos los
-equipos. Hazlo antes de abrir el local.
+:::info En los demás equipos
+Las mesas y los ambientes nuevos aparecen solos. El tamaño del salón y la caja, la cocina o la puerta se ven cuando ese equipo
+**vuelve a abrir Loble**.
 :::
