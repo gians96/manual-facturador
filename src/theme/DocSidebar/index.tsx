@@ -67,6 +67,10 @@ function getIconForItem(item) {
 
     if (item.label.includes('Errores Sunat')) return <CircleX size={18} />;
 
+    // Apartado Loble
+    if (item.label === 'Caja principal del local') return <Monitor size={18} />;
+    if (item.label === 'Mesas y pedidos') return <UtensilsCrossed size={18} />;
+
 
   }
   return null;

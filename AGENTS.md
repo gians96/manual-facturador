@@ -50,6 +50,7 @@ bun run docusaurus gen-api-docs   guia_remision --plugin-id facturador
   - Frontmatter por doc: `sidebar_position` (lo más usado), `title`, `description`, opcional `slug`/`sidebar_label`. También se ordena por **prefijo numérico** en el nombre (`01-…`, `04-…`).
   - Muchas páginas no tienen frontmatter y empiezan con `# Título` (orden por prefijo del archivo).
 - **Imágenes:** cada carpeta suele tener `img/` con capturas. Assets globales van a `static/img/`.
+- **`loble/`** — apartado de Loble (el punto de venta): otra instancia del plugin de docs, con su pestaña y su barra lateral (`sidebars-loble.ts`) y el mismo buscador. Textos para el cliente: «la nube», «Panel de administración» y «caja principal», nunca nombres internos.
 - **`apifacturador/`** — specs OpenAPI (YAML) fuente. El plugin `docusaurus-plugin-openapi-docs` (id `facturador`) los convierte en `docs/devs/api/{tenant,admin}/*.mdx`.
 
 ## 4. Reglas OBLIGATORIAS
@@ -70,6 +71,7 @@ bun run docusaurus gen-api-docs   guia_remision --plugin-id facturador
   | Pantalla o flujo del panel del tenant | `docs/modulos/` (o `docs/guias-adicionales/` si es una guía paso a paso), **con capturas reales** (§5) |
   | Configuración (Configuración → Avanzado, etc.) | `docs/modulos/configuracion-y-mas/` |
   | Panel system / administración | `docs/multi-empresa/panel-admin/` |
+  | Pantalla o flujo de Loble (PC, tablet, celular) | `loble/`, **con capturas reales** (§5) |
   | App de facturación (móvil) | `docs/app-facturacion/` y, si es contrato, `docs/devs/api/` |
   | Tarea programada, servicio, despliegue | `docs/devs/` y `servicios-operativos.md` |
 

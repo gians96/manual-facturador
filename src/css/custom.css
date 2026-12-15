@@ -406,6 +406,10 @@ header.Card-header:before {
   background-color: #339af0;
 }
 
+.navbar-item-loble {
+  background-color: #e8590c;
+}
+
 /* ========================================
    MOBILE SIDEBAR - MODO CLARO
    ======================================== */
