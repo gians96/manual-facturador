@@ -63,6 +63,10 @@ Por consiguiente, aparecerá una ventana de la orden de compra registrada, donde
 
 ![Alt text](img/5_ordenes.png)
 
+El PDF de la orden muestra, por cada producto, el **V.UNIT** (valor unitario sin IGV) y el **P.UNIT** (precio unitario con IGV). Abajo van los totales por tipo de operación (gravadas, exoneradas, inafectas), el **IGV** y el **TOTAL A PAGAR**. La forma de pago sale en **T. Pago**.
+
+![PDF de la orden de compra con las columnas V.UNIT sin IGV y P.UNIT con IGV, y los totales con OP. GRAVADAS e IGV](img/ordenes-de-compra-pdf.png)
+
 Finalmente para observar la **lista de órdenes de compra**, nos ubicamos nuevamente en listado.
 
 ![Alt text](img/6_ordenes.png)
