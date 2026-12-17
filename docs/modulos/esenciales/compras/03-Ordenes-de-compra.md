@@ -20,11 +20,17 @@ Se encontrará el formulario de la solicitud de orden compra y se completarán l
 
 - **Proveedor:** Ingresa el proveedor para la creación de la nueva compra. `[1]`  
 - **Fec Emisión:** Es la fecha en la que se expide un documento. `[2]`  
-- **Fec Vencimiento:** Es la fecha en la que se culmina un contrato. `[3]`  
-- **Forma de pago:** Selecciona la opción que más se amolde a sus requerimientos. `[4]`  
+- **Fec Vencimiento:** Es la fecha en la que vence el pago al proveedor. Se calcula sola a partir de la fecha de emisión y la forma de pago, y puedes cambiarla. `[3]`  
+- **Forma de pago:** Selecciona cómo le pagarás al proveedor. Si es a crédito («Factura a 30 días», «Factura a 60 días», «Factura a 90 días»), el vencimiento pasa a ser la fecha de emisión más esos días; la fecha de emisión no cambia. Sin días de crédito (por ejemplo «Efectivo»), el vencimiento queda a 15 días de la emisión. `[4]`  
 - **Moneda:** Selecciona el tipo de moneda en dólares americanos o Soles. `[5]`  
 - **Tipo de cambio:** Es el tipo de cambio del día, extraído de SUNAT. `[6]`  
 - **Seleccione un archivo (PDF/JPG):** Selecciona un archivo que se adjuntará con la orden de compra. `[7]`  
+
+![Forma de pago «Factura a 90 días» y la fecha de vencimiento 90 días después de la emisión](img/ordenes-de-compra-forma-de-pago.png)
+
+:::tip Otros plazos de crédito
+Si necesitas otro plazo (por ejemplo 45 días), créalo en **Configuración y más → Métodos de pago - ingreso / gastos** con el **Número de días** que corresponda. Aparecerá en **Forma de pago** y calculará el vencimiento de la misma manera.
+:::
 
 ### 2. Agregar producto  
 
@@ -36,9 +42,16 @@ Se deben añadir los siguientes campos:
 
 - **Producto/Servicio:** Selecciona el producto creado previamente,si no está creado, seleccione [+Nuevo].
 - **Cantidad:** Ingresa la cantidad de producto/servicio.
-- **Afectación Igv:** Por defecto se selecciona Gravado- Operación Onerosa en caso de que utilice un tipo de afectación de IGV distinto, puede seleccionarlo.
-- **Precio unitario:** Deberá colocar el valor de su producto/servicio.
+- **Afectación Igv:** Toma la afectación de compra del producto. Para cambiarla, marca **Editar**. Este campo solo aparece si la empresa tiene más de una afectación activa (**Configuración y más → Listado de afectación por producto**); con una sola, el diálogo no lo muestra y se usa esa.
+- **Precio unitario:** El precio de una unidad, tal como viene en la factura del proveedor.
+- **Precio incluye IGV:** Indica si el precio que escribiste ya trae el IGV. Arranca como está configurado el producto.
+  - **Marcado:** el precio ya incluye el IGV. Por ejemplo, 10.00 se registra como 8.47 + 1.53 de IGV = 10.00.
+  - **Desmarcado:** el precio es sin IGV y la orden se lo suma. Por ejemplo, 10.00 se registra como 10.00 + 1.80 de IGV = 11.80.
+
+  Debajo verás el desglose de una unidad (valor sin IGV, IGV y precio final) para comprobarlo antes de agregar. Si cambias la casilla, los siguientes productos de la misma orden arrancan igual, porque una factura suele venir toda con IGV o toda sin IGV. La casilla no aparece en productos exonerados o inafectos.
 - **Almacén destino:** Es la ubicación del producto/servicio.
+
+![Diálogo «Agregar Producto o Servicio» con «Precio incluye IGV» desmarcado: 10.00 sin IGV + 1.80 de IGV = 11.80](img/ordenes-de-compra-precio-sin-igv.png)
 
 Después selecciona el botón **Agregar**, donde visualizará la descripción de la orden de compra.
 
