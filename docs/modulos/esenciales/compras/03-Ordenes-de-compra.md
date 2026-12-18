@@ -40,10 +40,12 @@ Posteriormente, selecciona el botón **Agregar producto** para encontrar el form
 
 Se deben añadir los siguientes campos:
 
-- **Producto/Servicio:** Selecciona el producto creado previamente,si no está creado, seleccione [+Nuevo].
+- **Producto/Servicio:** Selecciona el producto creado previamente,si no está creado, seleccione [+Nuevo]. Al pasar el cursor por un producto de la lista verás su **Precio de compra** (y si incluye IGV) y su **Precio de venta**; la orden usa el de compra.
 - **Cantidad:** Ingresa la cantidad de producto/servicio.
 - **Afectación Igv:** Toma la afectación de compra del producto. Para cambiarla, marca **Editar**. Este campo solo aparece si la empresa tiene más de una afectación activa (**Configuración y más → Listado de afectación por producto**); con una sola, el diálogo no lo muestra y se usa esa.
-- **Precio unitario:** El precio de una unidad, tal como viene en la factura del proveedor.
+- **Precio unitario:** El precio de una unidad, tal como viene en la factura del proveedor. Se llena con el **precio de compra** del producto (no con el de venta). Si el producto no tiene precio de compra registrado, el campo queda vacío y no se puede agregar hasta escribirlo: una línea en 0.00 no suma nada a la orden.
+
+  ![Aviso «Escribe el precio unitario: este producto no tiene precio de compra registrado» bajo el campo Precio Unitario vacío](img/ordenes-de-compra-sin-precio.png)
 - **Precio incluye IGV:** Indica si el precio que escribiste ya trae el IGV. Arranca como está configurado el producto.
   - **Marcado:** el precio ya incluye el IGV. Por ejemplo, 10.00 se registra como 8.47 + 1.53 de IGV = 10.00.
   - **Desmarcado:** el precio es sin IGV y la orden se lo suma. Por ejemplo, 10.00 se registra como 10.00 + 1.80 de IGV = 11.80.
