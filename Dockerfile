@@ -30,8 +30,10 @@ RUN bun install --frozen-lockfile
 
 # 2) Resto del proyecto y build de producción
 #    (onBrokenLinks: "throw" hará fallar el build si hay enlaces rotos)
+#    y el archivo del agente de soporte (llms.txt y llms-full.txt), regenerado
+#    en cada despliegue desde las páginas públicas del build.
 COPY . .
-RUN npm run build
+RUN npm run build && node scripts/llms.mjs
 
 ##############################################
 # Etapa 2 — Servir con nginx (imagen final liviana; 1.30.7 corrige CVE-2026-123007/123633)
