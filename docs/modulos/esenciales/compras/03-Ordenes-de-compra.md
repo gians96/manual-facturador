@@ -24,9 +24,9 @@ Se encontrará el formulario de la solicitud de orden compra y se completarán l
 - **Forma de pago:** Selecciona cómo le pagarás al proveedor. Si es a crédito («Factura a 30 días», «Factura a 60 días», «Factura a 90 días»), el vencimiento pasa a ser la fecha de emisión más esos días; la fecha de emisión no cambia. Sin días de crédito (por ejemplo «Efectivo»), el vencimiento queda a 15 días de la emisión. `[4]`  
 - **Moneda:** Selecciona el tipo de moneda en dólares americanos o Soles. `[5]`  
 - **Tipo de cambio:** Es el tipo de cambio del día, extraído de SUNAT. `[6]`  
-- **Seleccione un archivo (PDF/JPG):** Selecciona un archivo que se adjuntará con la orden de compra. `[7]`  
+- **Adjunto (opcional):** Pulsa **Adjuntar archivo** para guardar junto con la orden la cotización o proforma del proveedor. Acepta un solo archivo, PDF o imagen (JPG, PNG, WEBP, GIF o SVG); el **?** al lado del título lo recuerda. Una vez subido, en su lugar aparece el nombre del archivo, y puedes quitarlo para elegir otro. `[7]`  
 
-![Forma de pago «Factura a 90 días» y la fecha de vencimiento 90 días después de la emisión](img/ordenes-de-compra-forma-de-pago.png)
+![Forma de pago «Factura a 90 días» con el vencimiento 90 días después de la emisión, y el campo «Adjunto (opcional)» con un PDF ya subido](img/ordenes-de-compra-forma-de-pago.png)
 
 :::tip Otros plazos de crédito
 Si necesitas otro plazo (por ejemplo 45 días), créalo en **Configuración y más → Métodos de pago - ingreso / gastos** con el **Número de días** que corresponda. Aparecerá en **Forma de pago** y calculará el vencimiento de la misma manera.
@@ -55,7 +55,9 @@ Se deben añadir los siguientes campos:
 
 Después selecciona el botón **Agregar**, donde visualizará la descripción de la orden de compra.
 
-![Alt text](img/4_ordenes.png)
+Cada línea de la tabla muestra el **V. unit.** (valor unitario sin IGV), el **P. unit.** (precio unitario con IGV), el **Subtotal** sin IGV, el **IGV** y el **Total** de la línea. Las columnas **Descuento** y **Cargo** aparecen solo si alguna línea los tiene. Debajo, el resumen suma las operaciones gravadas (y las exoneradas o inafectas, si hay), el **IGV** y el **Total compras**.
+
+![Tabla de productos de la orden con V. unit. sin IGV, P. unit. con IGV, Subtotal, IGV y Total por línea, y el resumen con Op. gravadas, IGV y Total compras](img/ordenes-de-compra-tabla.png)
 
 Asimismo, completados estos pasos, proceda a seleccionar el botón **Generar** y se creará la orden de compra.
 
