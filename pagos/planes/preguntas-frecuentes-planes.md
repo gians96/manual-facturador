@@ -8,15 +8,20 @@ keywords: [preguntas frecuentes, planes, precios, prueba gratis, cambiar de plan
 # Preguntas frecuentes de planes
 
 ### ¿Qué planes hay?
-**Básico** (S/ 50 al mes, solo notas de venta, 1 sucursal), **Estándar** (S/ 75 al mes, con SUNAT, 1 sucursal,
-3 usuarios y hasta 1,000 comprobantes electrónicos al mes; el más popular) y **Personalizado** (a cotizar). Ver
-[Planes y precios para clientes nuevos](./precios-clientes-nuevos.md).
+Depende de tu negocio: **Emprendedor** (S/ 50, Nuevo RUS: boletas y notas de venta, sin facturas), **Estándar**
+(S/ 75, 3 usuarios y 3,500 comprobantes al mes), **Restaurante pequeño** (S/ 75, 2 usuarios y 2,000 comprobantes) y
+**Restaurante y hotel** (S/ 100, 5 usuarios y 5,000 comprobantes). Todos con 1 sucursal y 7 días de prueba. Ver
+[Planes y precios](./precios-clientes-nuevos.md).
+
+### Soy del Nuevo RUS, ¿qué plan me toca?
+El **Emprendedor**: boletas electrónicas y notas de venta, para ventas de hasta S/ 8,000 al mes. No emite facturas.
 
 ### Ya soy cliente, ¿me cambia el precio?
 No. Mantienes tu plan y tu precio.
 
 ### Necesito más comprobantes, ¿tengo que cambiar de plan?
-No. Puedes ampliar solo el límite de comprobantes: pídelo a soporte por WhatsApp.
+No. Al elegir tu plan súmalos en **¿Necesitas más usuarios, sucursales o comprobantes?**; si ya tienes tu plan,
+pídelo a soporte por WhatsApp.
 
 ### ¿Dónde veo los planes y sus precios?
 Al crear una empresa (paso **Elige tu plan**) y en **Mis empresas › Cambiar plan**. Ver

@@ -7,12 +7,13 @@ keywords: [planes, precios, qué incluye, usuarios, comprobantes al mes, límite
 
 # Qué incluye cada plan
 
-Para empresas nuevas hay tres planes: **Básico** (S/ 50, solo notas de venta), **Estándar** (S/ 75, con SUNAT) y
-**Personalizado** (a cotizar). Ver [Planes y precios para clientes nuevos](./precios-clientes-nuevos.md).
+Para empresas nuevas hay cuatro planes según el tipo de negocio: **Emprendedor** (S/ 50, Nuevo RUS),
+**Estándar** (S/ 75), **Restaurante pequeño** (S/ 75) y **Restaurante y hotel** (S/ 100). Ver
+[Planes y precios](./precios-clientes-nuevos.md).
 
 Los planes y sus precios vigentes se ven en la web de NubeTec:
 
-- Al **crear una empresa**, en el paso **Elige tu plan**.
+- Al **crear una empresa**: eliges **¿Qué negocio tienes?** y ves los planes que te sirven.
 - En **Mis empresas › Cambiar plan**, con tu plan marcado como **Actual**.
 
 Cada plan muestra:
@@ -21,13 +22,15 @@ Cada plan muestra:
 |---|---|
 | Precio y cada cuánto se paga | S/ … mensual |
 | **Usuarios** | «3 usuarios» o «Usuarios ilimitados» |
-| **Comprobantes al mes** | «1000 comprobantes al mes» o «Comprobantes ilimitados» |
+| **Comprobantes al mes** | «3,500 comprobantes al mes» |
+| **Sucursales** | «1 sucursal» |
 | Días de prueba | «Los primeros 7 días son de prueba, sin pagar nada.» |
 
 ## Si llegas al límite de comprobantes
 
 Si tu negocio emite más comprobantes de los que incluye tu plan, **puedes ampliar solo el límite de comprobantes**
-sin cambiar de plan. Pídelo a soporte por WhatsApp: te diremos el costo según tu plan.
+sin cambiar de plan. Al elegir el plan lo sumas en **¿Necesitas más usuarios, sucursales o comprobantes?** y ves el
+precio al instante; si ya tienes tu plan, pídelo a soporte por WhatsApp.
 
 
 ## Tu precio no cambia sin aviso
