@@ -4,6 +4,10 @@ sidebar_position: 10
 
 # Validar cpe
 
+:::caution App antigua
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](/loble).
+:::
+
 En este artículo te ayudaremos a validar el estado de comprobantes electrónicos desde la **App Factúralo.** Sigue estos pasos para realizarlo:
 
 1. Ingresar al módulo **Validar cpe**.

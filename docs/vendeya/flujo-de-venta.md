@@ -4,6 +4,10 @@ sidebar_position: 3
 
 # Flujo de Venta
 
+:::caution Versión antigua
+Para vender desde el celular, la tablet o la computadora te recomendamos **Loble**, que trabaja también sin internet: [manual de Loble](/loble).
+:::
+
 El sistema VendeYa.pe está optimizado para realizar ventas de manera rápida y eficiente. A continuación, se detalla el proceso paso a paso con las instrucciones específicas para cada etapa del flujo de venta.
 
 ## Proceso de Selección de Productos

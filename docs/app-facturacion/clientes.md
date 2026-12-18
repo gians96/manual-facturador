@@ -4,6 +4,10 @@ sidebar_position: 13
 
 # Clientes
 
+:::caution App antigua
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](/loble).
+:::
+
 En este artículo te ayudaremos a crear clientes desde la **App Factúralo**. Sigue estos pasos para realizarlo:
 
 1. Ingresar al módulo **Clientes**.

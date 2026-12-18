@@ -4,6 +4,10 @@ sidebar_position: 1
 
 # Iniciar Sesión
 
+:::caution App antigua
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](/loble).
+:::
+
 En este artículo te guiaremos para ingresar a tu cuenta desde la App **Facturalo**. Sigue estos pasos para comenzar:
 
 ## 1. Descargar la App

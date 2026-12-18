@@ -2603,6 +2603,9 @@ Personalización UI:
 # Aperturar Caja
 URL: https://manual-facturador.nube-tec.com/app-facturacion/aperturar-caja
 
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
+
 En este artículo te ayudaremos a generar una cotización desde la App Facturalo. Sigue estos pasos para realizarlo:
 
 1. Ingresa al módulo **Caja**.
@@ -2644,6 +2647,9 @@ Una vez que el estado de la caja sea cerrada ya no podrá editar tampoco elimina
 # Clientes
 URL: https://manual-facturador.nube-tec.com/app-facturacion/clientes
 
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
+
 En este artículo te ayudaremos a crear clientes desde la **App Factúralo**. Sigue estos pasos para realizarlo:
 
 1. Ingresar al módulo **Clientes**.
@@ -2670,6 +2676,9 @@ Finalmente seleccione el botón **Guardar.** Y aparecerá la lista de clientes.
 
 # Boleta
 URL: https://manual-facturador.nube-tec.com/app-facturacion/emitir-boleta
+
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
 
 En este artículo te ayudaremos a emitir boleta desde la App. Sigue estos pasos para realizarlo:
 
@@ -2698,6 +2707,9 @@ Seguido, aparecerá un mensaje de comprobante registrado. Tendrá cuatro opcione
 
 # Factura
 URL: https://manual-facturador.nube-tec.com/app-facturacion/emitir-factura
+
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
 
 En este artículo te explicaremos cómo emitir una factura desde la **App Factúralo**. Sigue los pasos a continuación:
 
@@ -2753,6 +2765,9 @@ Con estos pasos, puedes gestionar la emisión de facturas de manera flexible seg
 # Nota de venta
 URL: https://manual-facturador.nube-tec.com/app-facturacion/emitir-nota-de-venta
 
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
+
 En este artículo te ayudaremos a emitir nota de venta desde la **App Factúralo.** Sigue estos pasos para realizarlo:
 
 1. Ingresar al módulo **Nota de venta**.
@@ -2780,6 +2795,9 @@ Seguido, aparecerá un mensaje de comprobante registrado. Tendrá tres opciones:
 # Cotización
 URL: https://manual-facturador.nube-tec.com/app-facturacion/generar-cotizacion
 
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
+
 En este artículo te ayudaremos a generar una cotización desde la App Facturalo. Sigue estos pasos para realizarlo:
 
 1. Ingresa al módulo **Cotización**.
@@ -2806,6 +2824,9 @@ Seguido, aparecerá un mensaje de comprobante registrado. Tendrá 3 opciones:
 
 # Pedidos
 URL: https://manual-facturador.nube-tec.com/app-facturacion/generar-pedidos
+
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
 
 En este artículo te ayudaremos a generar pedidos de venta desde la **App Factúralo**. Sigue estos pasos para realizarlo:
 
@@ -2837,6 +2858,9 @@ Seguido, aparecerá un mensaje de comprobante registrado. Tendrá 3 opciones:
 
 # GRE Remitente
 URL: https://manual-facturador.nube-tec.com/app-facturacion/gre-remitente
+
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
 
 En este artículo te explicaremos cómo generar una **Guía de Remisión Remitente** desde la **App Factúralo**. Sigue estos pasos:
 
@@ -2926,6 +2950,9 @@ Una vez registrada la guía de remisión, tendrás las siguientes opciones:
 
 # GRE Transportista
 URL: https://manual-facturador.nube-tec.com/app-facturacion/gre-trasportista
+
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
 
 En esta guía te mostraremos cómo completar la **Guía de Remisión Transportista** en la **App Factúralo**. Sigue los pasos a continuación:
 
@@ -3029,6 +3056,9 @@ IMPORTANTE::
 # Iniciar Sesión
 URL: https://manual-facturador.nube-tec.com/app-facturacion/iniciar-sesion
 
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
+
 En este artículo te guiaremos para ingresar a tu cuenta desde la App **Facturalo**. Sigue estos pasos para comenzar:
 
 ## 1. Descargar la App
@@ -3058,6 +3088,9 @@ IMPORTANTE::
 
 # Introducción
 URL: https://manual-facturador.nube-tec.com/app-facturacion/intro
+
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
 
 ## Introducción
 
@@ -3110,6 +3143,9 @@ La aplicación móvil está diseñada como una versión compacta del sistema web
 # Lista de comprobantes
 URL: https://manual-facturador.nube-tec.com/app-facturacion/listado-comprobantes
 
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
+
 En este artículo te ayudaremos a observar tu listado de comprobantes electrónicos desde la **App Factúralo.** Sigue estos pasos para realizarlo:
 
 1. Ingresar al módulo **Listado de comprobantes**.
@@ -3146,6 +3182,9 @@ Debajo de cada comprobante aparecen botones de acción:
 
 # Nueva compra
 URL: https://manual-facturador.nube-tec.com/app-facturacion/nueva-compra
+
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
 
 En este artículo te ayudaremos a ingresar las compra realizadas desde la **App Facturalo**. Sigue estos pasos para realizarlo:
 
@@ -3195,6 +3234,9 @@ Seguido, aparecerá un mensaje de comprobante registrado. Tendrá 3 opciones:
 # Productos
 URL: https://manual-facturador.nube-tec.com/app-facturacion/productos
 
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
+
 En este artículo te ayudaremos a crear productos desde la **App Factúralo.** Sigue estos pasos para realizarlo:
 
 1. Ingresa al módulo **Productos.**
@@ -3219,6 +3261,9 @@ Finalmente selecciona el botón **Guardar.** Y aparecerá en su lista de product
 # Reportes
 URL: https://manual-facturador.nube-tec.com/app-facturacion/reportes
 
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
+
 En este artículo te ayudaremos a observar tu listado de comprobantes electrónicos desde la **App Factúralo**. Sigue estos pasos para realizarlo:
 
 1. Ingresar al módulo **Reportes**.
@@ -3237,6 +3282,9 @@ El reporte es simplificado visual para revisar los totales de ventas.
 
 # Validar cpe
 URL: https://manual-facturador.nube-tec.com/app-facturacion/validar-cpe
+
+App antigua:
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
 
 En este artículo te ayudaremos a validar el estado de comprobantes electrónicos desde la **App Factúralo.** Sigue estos pasos para realizarlo:
 
@@ -9171,6 +9219,28 @@ Al crear una empresa, su primer establecimiento ya trae estas series:
 | Guías de almacén: ingreso, salida y traslado | `AI01`, `AS01`, `AT01` |
 
 Antes la guía de remisión no traía serie y no se podía emitir hasta registrarla a mano. Las empresas que ya existían recibieron con la actualización las series de guía que les faltaban, en cada establecimiento que no tenía ninguna de ese tipo (con el siguiente código libre: `TT02` para el segundo establecimiento, por ejemplo). Las que ya tenías no cambian. Retención, percepción y liquidación de compra se crean desde **Series** cuando las necesites.
+
+## Serie propia de cada usuario
+
+Si tu empresa trabaja con varias cajas o vende sin internet desde Loble, soporte puede encenderte la **serie propia
+de cada usuario**. Con ella:
+
+- **Cada usuario tiene su propia serie** para cada comprobante (por ejemplo `FF02`, `BB02` y `NV02` para un usuario y
+  `FF03`, `BB03` y `NV03` para otro). El sistema la crea solo la primera vez que ese usuario entra desde Loble.
+- **Solo su dueño emite con ella**, en Loble y también en la web. Las series que ya tenías siguen compartidas.
+- **Un usuario, un equipo.** Si el usuario entra en otro equipo, el anterior se cierra y la numeración sigue donde
+  iba.
+- **Con internet el número lo pone el sistema; sin internet lo pone Loble y es el definitivo.** Al volver la conexión
+  el sistema lo respeta y no lo cambia, por eso el ticket impreso sin internet ya es el comprobante real.
+- Las **guías de remisión** y las **retenciones** se emiten solo con internet.
+
+Para ver las series de un usuario entra a **Configuración y más › Usuarios**, pulsa **Editar** en el usuario y abre
+**Config. Documentos**. Arriba verás el **Equipo activo en Loble** (el último equipo donde entró) y sus **Series
+propias**.
+
+*Datos de ejemplo.*
+
+Más detalle en el manual de Loble: [Numeración y series sin internet](https://manual-facturador.nube-tec.com/loble/sin-internet/numeracion-y-series).
 
 ## Series que acepta SUNAT
 
@@ -18735,6 +18805,9 @@ Las observaciones:
 # Flujo de Venta
 URL: https://manual-facturador.nube-tec.com/vendeya/flujo-de-venta
 
+Versión antigua:
+Para vender desde el celular, la tablet o la computadora te recomendamos **Loble**, que trabaja también sin internet: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
+
 El sistema VendeYa.pe está optimizado para realizar ventas de manera rápida y eficiente. A continuación, se detalla el proceso paso a paso con las instrucciones específicas para cada etapa del flujo de venta.
 
 ## Proceso de Selección de Productos
@@ -18822,6 +18895,9 @@ Recuerde que VendeYa.pe no valida stock automáticamente. Es responsabilidad del
 # Iniciar Sesión
 URL: https://manual-facturador.nube-tec.com/vendeya/iniciar-sesion
 
+Versión antigua:
+Para vender desde el celular, la tablet o la computadora te recomendamos **Loble**, que trabaja también sin internet: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
+
 El **Sistema VendeYa.pe** es una plataforma de venta rápida diseñada específicamente para negocios que requieren un flujo de caja ágil y continuo. Esta solución está orientada a rubros con flujo de caja rápida, permitiendo que las ventas se realicen de manera eficiente y sin interrupciones, mientras cumple con los requisitos de facturación electrónica de SUNAT en Perú.
 
 Con VendeYa.pe, los usuarios pueden acceder rápidamente al catálogo de productos, seleccionar artículos con facilidad y completar el proceso de venta en menos de un minuto.
@@ -18836,6 +18912,9 @@ Es importante mencionar que VendeYa.pe está diseñado para operaciones rápidas
 
 # VendeYA en cPanel
 URL: https://manual-facturador.nube-tec.com/vendeya/Instalacion-VendeYA-cPanel
+
+Versión antigua:
+Para vender desde el celular, la tablet o la computadora te recomendamos **Loble**, que trabaja también sin internet: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
 
 ## Requisitos Previos
 
@@ -18984,6 +19063,9 @@ Una vez completada la instalación exitosamente, podrá acceder al sistema Vende
 # Introducción
 URL: https://manual-facturador.nube-tec.com/vendeya/introduccion
 
+Versión antigua:
+Para vender desde el celular, la tablet o la computadora te recomendamos **Loble**, que trabaja también sin internet: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
+
 ## Introducción
 
 VendeYa.pe es una plataforma de venta rápida diseñada específicamente para negocios que requieren un flujo de caja ágil y continuo. Integrada con el Facturador y Pro X, permite realizar ventas de manera eficiente mientras cumple con los requisitos de facturación electrónica de SUNAT en Perú.
@@ -19060,6 +19142,9 @@ Para obtener más información sobre VendeYa.pe y cómo puede optimizar las oper
 
 # Navegación por la Interfaz
 URL: https://manual-facturador.nube-tec.com/vendeya/navegacion
+
+Versión antigua:
+Para vender desde el celular, la tablet o la computadora te recomendamos **Loble**, que trabaja también sin internet: [manual de Loble](https://manual-facturador.nube-tec.com/loble).
 
 La interfaz de VendeYa.pe está diseñada para ser intuitiva y fácil de usar, especialmente en entornos de venta rápida. A continuación, se describen los principales elementos de la interfaz:
 
