@@ -2,6 +2,8 @@
 
 En esta área te ayudaremos a crear usuarios para que puedan ingresar al sistema. Sigue estos pasos para realizarlo:
 
+<VideoTutorial src="/videos/usuarios-y-series.mp4" poster="/videos/usuarios-y-series.jpg" titulo="Usuarios y la serie de cada uno" />
+
 Ingresa al módulo de **Configuración y más** luego selecciona la subcategoría **Usuarios**. En la parte superior derecha selecciona el botón **Nuevo**.
 
 ![alt text](img/usuario1.jpg)

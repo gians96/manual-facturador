@@ -155,3 +155,16 @@ computadora y en 390 px.
 
 **Datos de prueba que se cambiaron en local** (y cómo quedan): ver `.workspace/hub-pruebas-local.md`,
 sección «Cuenta de prueba del manual en nubetec-app local (2026-12-18)».
+
+## Separación, chat y videos del panel (2026-12-18)
+
+- Loble y Pagos se mudaron a `gians96/manual-nubetec`; aquí queda el Panel de administración y la barra enlaza allá.
+  Las carpetas `loble/` y `pagos/` siguen en el árbol pero ya no se compilan: se borran al fusionar.
+- Botón «Pregúntale al manual», igual que en el otro manual (solo aparece si se compila con `DOCS_CHAT_URL`).
+- `VideoTutorial` acepta `src` (MP4 en `static/videos/`). Cuatro videos grabados con datos de prueba en local, sin
+  voz y con texto en pantalla: crear un producto (Creación básica), nota de crédito (sección nueva en Lista de
+  comprobantes), reporte de ventas (Ventas: Documentos) y usuarios con su serie propia (Agregar usuarios).
+- Verificado: `bun run build` sin enlaces rotos; cada video revisado cuadro por cuadro contra su página. La nota de
+  crédito y el reporte se grabaron en una empresa local en SUNAT demo (las de giro están en modo interno y no emiten).
+- Sin verificar: el despliegue, y que la pantalla de la nota de crédito sea igual en producción (se grabó con el
+  servidor local).

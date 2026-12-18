@@ -719,3 +719,12 @@ html.embed-mode article img {
   max-width: 860px;
 }
 .capturas-pago p { margin: 0; }
+
+/* Video propio (MP4 en static/videos/), mismo marco que el de YouTube. */
+.video-tutorial__video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  background: #000;
+}

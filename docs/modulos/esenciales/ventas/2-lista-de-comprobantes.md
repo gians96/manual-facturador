@@ -129,6 +129,15 @@ Tu cliente también puede descargarlo él mismo, junto con el XML y el PDF, desd
 - **Eliminar:** borra una boleta o una factura que todavía no salió a SUNAT. Solo aparece a los
   usuarios con el permiso de ese tipo; ver [Eliminar una boleta o factura registrada](#eliminar-una-boleta-o-factura-registrada).
 
+## Emitir una nota de crédito
+
+<VideoTutorial src="/videos/nota-de-credito.mp4" poster="/videos/nota-de-credito.jpg" titulo="Cómo emitir una nota de crédito" />
+
+1. En la lista, abre las opciones (**⋯**) del comprobante y elige **Nota**.
+2. La nota ya trae el comprobante afectado, el cliente y los productos.
+3. Elige el **Tipo nota de crédito** (por ejemplo, **Anulación de la operación**) y escribe el **Motivo o sustento**.
+4. Revisa los productos y el total, y pulsa **Generar nota de crédito**.
+
 ## Eliminar una boleta o factura registrada
 
 La opción **Eliminar** aparece en:

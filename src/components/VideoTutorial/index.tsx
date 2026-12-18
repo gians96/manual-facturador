@@ -1,24 +1,41 @@
 import React, {type ReactNode} from 'react';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import {PlayCircle} from 'lucide-react';
 
 /**
  * Video tutorial de una página de tarea.
  *
- * - Con `id` (el id de YouTube, por ejemplo `dQw4w9WgXcQ`) incrusta el video.
- * - Sin `id` muestra el aviso «Video próximamente», para que la página ya tenga su lugar y
- *   solo falte pegar el id cuando el video exista.
+ * - Con `src` (un MP4 en `static/videos/`, por ejemplo `/videos/pagar-con-yape.mp4`) lo muestra con
+ *   el reproductor del navegador; `poster` es la imagen de portada (opcional, en la misma carpeta).
+ * - Con `id` (el id de YouTube) incrusta el video de YouTube.
+ * - Sin ninguno muestra «Video próximamente», para que la página ya tenga su lugar.
  *
- * Está registrado en `src/theme/MDXComponents.tsx`: en cualquier página `.md`/`.mdx` se usa
- * sin importarlo, así: `<VideoTutorial id="" titulo="Cómo abrir la caja en Loble" />`.
- * La lista de videos que faltan y su guion está en `interno/videos-pendientes.md`.
+ * Está registrado en `src/theme/MDXComponents.tsx`: se usa sin importarlo, así:
+ * `<VideoTutorial src="/videos/abrir-caja.mp4" titulo="Cómo abrir la caja en Loble" />`.
+ * La lista de videos y su guion está en `interno/videos-pendientes.md`.
  */
 type Props = {
   id?: string;
+  src?: string;
+  poster?: string;
   titulo: string;
 };
 
-export default function VideoTutorial({id, titulo}: Props): ReactNode {
+export default function VideoTutorial({id, src, poster, titulo}: Props): ReactNode {
   const videoId = (id ?? '').trim();
+  const file = useBaseUrl((src ?? '').trim());
+  const cover = useBaseUrl((poster ?? '').trim());
+  if ((src ?? '').trim()) {
+    return (
+      <figure className="video-tutorial">
+        <video className="video-tutorial__video" controls preload="metadata" playsInline poster={poster ? cover : undefined}>
+          <source src={file} type="video/mp4" />
+          Tu navegador no puede mostrar este video. <a href={file}>Descárgalo aquí</a>.
+        </video>
+        <figcaption className="video-tutorial__caption">{titulo}</figcaption>
+      </figure>
+    );
+  }
   if (!videoId) {
     return (
       <div className="video-tutorial video-tutorial__pending" role="note">
