@@ -18,7 +18,13 @@ Se encontrará el formulario de la solicitud de orden compra y se completarán l
 
 ### 1. Datos del proveedor  
 
-- **Proveedor:** Ingresa el proveedor para la creación de la nueva compra. `[1]`  
+- **Proveedor:** Escribe el **RUC**, el **DNI** o parte del **nombre** del proveedor. `[1]`
+  - Con un nombre o parte del número, busca entre tus proveedores.
+  - Con un RUC (11 dígitos) o DNI (8) que todavía no es tu proveedor, lo consulta en SUNAT o RENIEC y ofrece **Registrar proveedor** con su razón social, estado y condición. Al elegirlo queda registrado (con dirección y ubigeo) y seleccionado en la orden. Si el contribuyente no está ACTIVO, no se puede registrar.
+  - Si el RUC no es válido (los dígitos no cuadran) o la consulta no responde, aparece **Registrar proveedor a mano**, que abre el formulario de nuevo proveedor.
+
+  ![Campo Proveedor con el RUC 20131312955 (SUNAT) escrito y la opción «Registrar proveedor · SUNAT» con la razón social, ACTIVO y HABIDO](img/ordenes-de-compra-proveedor-ruc.png)
+
 - **Fec Emisión:** Es la fecha en la que se expide un documento. `[2]`  
 - **Fec Vencimiento:** Es la fecha en la que vence el pago al proveedor. Se calcula sola a partir de la fecha de emisión y la forma de pago, y puedes cambiarla. `[3]`  
 - **Forma de pago:** Selecciona cómo le pagarás al proveedor. Si es a crédito («Factura a 30 días», «Factura a 60 días», «Factura a 90 días»), el vencimiento pasa a ser la fecha de emisión más esos días; la fecha de emisión no cambia. Sin días de crédito (por ejemplo «Efectivo»), el vencimiento queda a 15 días de la emisión. `[4]`  
