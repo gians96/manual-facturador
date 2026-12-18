@@ -252,6 +252,11 @@ const config: Config = {
 
   ],
 
+  // Pregúntale al manual: API de NubeTec (con /api). Sin DOCS_CHAT_URL al compilar, el botón no aparece.
+  customFields: {
+    docsChatUrl: process.env.DOCS_CHAT_URL ?? "",
+  },
+
   themeConfig: {
     // Replace with your project's social card
     image: "img/pro8-social-card.jpg",

@@ -33,6 +33,9 @@ RUN bun install --frozen-lockfile
 #    y el archivo del agente de soporte (llms.txt y llms-full.txt), regenerado
 #    en cada despliegue desde las páginas públicas del build.
 COPY . .
+# Pregúntale al manual: dirección de la API de NubeTec con /api (en Dokploy, «Build Args»). Vacía = sin botón.
+ARG DOCS_CHAT_URL=""
+ENV DOCS_CHAT_URL=$DOCS_CHAT_URL
 RUN npm run build && node scripts/llms.mjs
 
 ##############################################
