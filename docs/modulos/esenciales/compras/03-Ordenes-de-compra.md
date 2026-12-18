@@ -48,7 +48,7 @@ Se deben añadir los siguientes campos:
   - **Marcado:** el precio ya incluye el IGV. Por ejemplo, 10.00 se registra como 8.47 + 1.53 de IGV = 10.00.
   - **Desmarcado:** el precio es sin IGV y la orden se lo suma. Por ejemplo, 10.00 se registra como 10.00 + 1.80 de IGV = 11.80.
 
-  Debajo verás el desglose de una unidad (valor sin IGV, IGV y precio final) para comprobarlo antes de agregar. Si cambias la casilla, los siguientes productos de la misma orden arrancan igual, porque una factura suele venir toda con IGV o toda sin IGV. La casilla no aparece en productos exonerados o inafectos.
+  En la misma franja verás el desglose de una unidad (valor sin IGV, IGV y precio con IGV) para comprobarlo antes de agregar. Si cambias la casilla, los siguientes productos de la misma orden arrancan igual, porque una factura suele venir toda con IGV o toda sin IGV. La casilla no aparece en productos exonerados o inafectos.
 - **Almacén destino:** Es la ubicación del producto/servicio.
 
 ![Diálogo «Agregar Producto o Servicio» con «Precio incluye IGV» desmarcado: 10.00 sin IGV + 1.80 de IGV = 11.80](img/ordenes-de-compra-precio-sin-igv.png)
