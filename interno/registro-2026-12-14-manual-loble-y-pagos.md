@@ -116,3 +116,42 @@ base local hay «Básico» S/ 50 (2 usuarios, 500 comprobantes) y «Pro» S/ 100
 web marca «Recomendado» al segundo plan público cuando hay tres o más (no dice «Más popular») y no tiene un plan «a
 cotizar»: un plan siempre lleva precio. Cargar los planes nuevos es trabajo en el servidor de facturación y en el
 panel de NubeTec, no en el manual.
+
+## Capturas reales, planes de producción y despliegue (2026-12-18)
+
+**Qué cambió**
+
+- Se juntó la rama `docs/loble-caja-principal` (11 páginas de caja principal y mesas).
+- `pagos/planes/*`: los cuatro planes que devuelve hoy la API pública de producción (Emprendedor S/ 50,
+  Restaurante pequeño S/ 75, Estándar S/ 75, Restaurante y hotel S/ 100). Reemplaza la lista
+  Básico/Estándar/Personalizado del 2026-12-14.
+- `Dockerfile`, `nginx.conf` y `.dockerignore`: la imagen vuelve a generar `llms.txt` y `llms-full.txt` en cada
+  despliegue, sirve texto en UTF-8 y deja `/videos/` en caché.
+- Capturas reales en Pagos (Mis empresas, crear cuenta, estado de cuenta, la ventana Pagar con Yape, Plin y
+  depósito, planes por negocio) y la página Descargas en Instalar Loble.
+- pro-8: sección «Serie propia de cada usuario» en Sucursales y series, con captura. App Android y VendeYA con
+  aviso de «antigua» que lleva a `/loble`.
+
+**De dónde salen las capturas**
+
+- Web y API de pagos de `main` corriendo en local (`:3031` y `:3021`, base `nubetec_compra`), con un pro-8
+  falso, una cuenta de prueba y dos empresas de ejemplo. Los medios de pago son valores de ejemplo
+  («999 999 999», «Banco de ejemplo»).
+- pro-8 local (Docker de WSL), empresa de prueba `g1restaurant`. El nombre del equipo se cambió en la captura
+  por «CAJA-1».
+- Edge sin ventana manejado por CDP (sin instalar nada).
+
+**Cómo se verificó:** `bun run build:llms` sin errores (354 páginas) y las páginas servidas, revisadas a ojo en
+computadora y en 390 px.
+
+**Qué quedó sin verificar o pendiente**
+
+- Orden de compra: el pro-8 local no tiene la versión nueva (IGV por línea, «Precio incluye IGV», proveedor
+  por RUC); se capturará cuando esté desplegada. Tienda Virtual: sin capturas todavía.
+- Loble: capturas pendientes (se compila la app de Windows de `estable/1.0.1`).
+- Las preguntas de pago sobre la factura del plan: la función existe en la API pero está apagada en producción;
+  la página sigue diciendo «pídela a soporte».
+- Videos: sin grabar hasta que el dueño apruebe instalar ffmpeg y Playwright.
+
+**Datos de prueba que se cambiaron en local** (y cómo quedan): ver `.workspace/hub-pruebas-local.md`,
+sección «Cuenta de prueba del manual en nubetec-app local (2026-12-18)».
