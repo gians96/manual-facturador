@@ -79,6 +79,9 @@ function getIconForItem(item) {
     if (item.label === 'Cómo pagar') return <CreditCard size={18} />;
     if (item.label.includes('Tu cuenta')) return <ClipboardPen size={18} />;
     if (item.label === 'Planes') return <Tags size={18} />;
+    // Apartado Loble
+    if (item.label === 'Caja principal del local') return <Monitor size={18} />;
+    if (item.label === 'Mesas y pedidos') return <UtensilsCrossed size={18} />;
 
 
   }

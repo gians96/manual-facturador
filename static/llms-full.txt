@@ -1,6 +1,6 @@
 # Manual de NubeTec — texto completo
 
-Generado el 2026-12-14 desde https://manual-facturador.nube-tec.com. Cada página empieza con «# Título» y su URL.
+Generado el 2026-12-18 desde https://manual-facturador.nube-tec.com. Cada página empieza con «# Título» y su URL.
 
 === Facturador ===
 
@@ -19186,6 +19186,475 @@ vuelve la conexión.
 
 ---
 
+# Cómo funciona la caja principal
+URL: https://manual-facturador.nube-tec.com/loble/caja-principal/como-funciona
+
+Lo normal es que cada equipo con Loble trabaje **directo con la nube**. Si se cae el internet, cada uno
+sigue por su cuenta y sube lo pendiente al volver.
+
+Con una **caja principal**, una PC con Windows del local queda encendida y atiende a las tablets y celulares
+por el **wifi**. Las mesas, la cocina, los productos y el stock se comparten entre todos **aunque no haya
+internet**.
+
+| | Directo con la nube | Con caja principal |
+|---|---|---|
+| **Se cae el internet** | Cada equipo sigue solo; los demás no ven sus pedidos | Todos siguen viendo las mismas mesas y pedidos por el wifi |
+| **Qué necesitas** | Solo los equipos | Una PC con Windows encendida mientras atiendes |
+| **Para quién** | Un solo equipo, o venta en la calle | Restaurantes con mozos, y negocios con varias cajas: farmacias, markets, ferreterías |
+
+## Antes de empezar
+
+- Una **PC con Windows** que quede encendida en el horario de atención.
+- El **wifi del local**, con todos los equipos en la misma red.
+- Un **usuario administrador** para la PC.
+- **Loble 1.0.1 (33)** o una versión más nueva en todos los equipos.
+- Si varias cajas van a cobrar, la **serie propia por usuario** activa en el Panel de administración.
+
+Una cuenta de administrador para la PC y otra para el dueño:
+Cada cuenta se usa en **un solo equipo a la vez**. Si entras en tu celular con la misma cuenta de la PC, la PC te
+pedirá entrar de nuevo. Crea en el Panel de administración un usuario administrador solo para la PC.
+
+## Los pasos
+
+1. [Prepara la PC](https://manual-facturador.nube-tec.com/loble/caja-principal/preparar-la-pc): lo haces una sola vez.
+2. [Conecta las tablets y los celulares](https://manual-facturador.nube-tec.com/loble/caja-principal/conectar-tablets-y-celulares) con un código de 6 dígitos.
+3. Elige qué pasa si la PC se apaga: [«Mixto» o «Solo en el local»](https://manual-facturador.nube-tec.com/loble/caja-principal/mixto-o-solo-en-el-local).
+4. Pon un [PIN a cada persona](https://manual-facturador.nube-tec.com/loble/caja-principal/entrar-con-pin) para que entre rápido.
+
+## Lo que cada equipo hace
+
+| Equipo | Qué hace |
+|---|---|
+| **PC (caja principal)** | Atiende a los demás equipos, cobra las mesas y guarda los respaldos |
+| **Mozo** | Abre mesas y envía la comanda. No cobra |
+| **Cocina** | Ve los pedidos de todas las mesas. Su pantalla no se bloquea sola |
+| **Caja** | Cobra en mostrador con la serie propia de quien entra |
+| **Recepción** y **Farmacia** | Lo propio de cada negocio |
+
+Lo que siempre necesita internet:
+Las **guías de remisión**, las **retenciones** y las **reservas y habitaciones del hotel** van por la nube, también con
+caja principal. Las **mesas del restaurante** se cobran en la PC.
+
+---
+
+# Conectar tablets y celulares
+URL: https://manual-facturador.nube-tec.com/loble/caja-principal/conectar-tablets-y-celulares
+
+Cada equipo se conecta **una sola vez**, con un código que muestra la PC. La PC y el equipo tienen que estar en el
+**mismo wifi**.
+
+## 1. Pide un código en la PC
+
+En la PC, ve a **Ajustes › Red** y pulsa **Ver estado y conectar tablets**.
+
+Sale un **código de 6 dígitos** y un **QR**. Valen unos **5 minutos** y sirven para **un solo equipo**. Para el siguiente,
+pulsa **Generar otro código**.
+
+## 2. Entra en la tablet o el celular
+
+1. Abre Loble. Si la PC está encendida, sale **Se encontró la caja principal en esta red**. Pulsa **Conectar a la caja
+   principal** y luego **Entendido**.
+2. Entra con **el usuario de la persona que va a usar el equipo**, no con el del dueño.
+
+Si ese usuario estaba abierto en otro equipo, Loble pregunta si quieres usar este. Al pulsar **Usar este equipo** se cierra la
+sesión del otro.
+
+## 3. Escribe el código y elige cómo se usa
+
+1. Escribe el **código de 6 dígitos**, o pulsa **Escanear código QR**.
+2. En **¿Qué hará este equipo?** elige **Mozo**, **Cocina**, **Caja**, **Recepción** o **Farmacia**.
+3. En **¿Quién usa este equipo?** elige:
+   - **Una sola persona**: la sesión sigue abierta aunque se reinicie el equipo.
+   - **Varias personas (turnos)**: se bloquea a los 3 minutos sin usarse. Lo explica
+     [Equipos compartidos](https://manual-facturador.nube-tec.com/loble/caja-principal/equipos-compartidos).
+4. Pulsa **Conectar**.
+
+Listo: en la PC, arriba, sube el número de equipos conectados.
+
+Si no aparece tu caja principal en la lista:
+Revisa que el equipo esté en el **mismo wifi** que la PC, y no con datos móviles. Si todavía no sale, abre **Opciones
+avanzadas** y escribe la dirección de la PC.
+
+## Ver los equipos conectados
+
+En la PC, en **Ajustes › Red › Opciones avanzadas**, baja hasta **Equipos conectados**. Ahí está cada equipo, qué hace y
+cuándo se vio por última vez. También puedes cambiar si lo usa **una sola persona** o **varias personas (turnos)**.
+
+## Desconectar un equipo
+
+En la tablet o el celular, abre el menú (los tres puntos de arriba) y pulsa **Cerrar sesión**, o **Cambiar de persona** si es
+un equipo compartido. Marca **Desconectar de la caja principal** y confirma. Para volver a conectarlo hace falta un código
+nuevo.
+
+---
+
+# Entrar con PIN
+URL: https://manual-facturador.nube-tec.com/loble/caja-principal/entrar-con-pin
+
+El PIN es una clave de **4 a 6 números** para entrar rápido en los equipos del local, sin correo ni contraseña. Cada persona
+tiene el suyo.
+
+| Cómo trabaja el local | Dónde se usa el PIN |
+|---|---|
+| **Solo en el local** | En todas las tablets y celulares |
+| **Mixto** | En los [equipos compartidos](https://manual-facturador.nube-tec.com/loble/caja-principal/equipos-compartidos), desde la segunda vez que la persona entra |
+
+## Poner un PIN a cada persona
+
+Lo hace el administrador en la PC, con la caja principal encendida.
+
+1. Ve a **Ajustes › Usuarios** y confirma con **tu PIN** de administrador.
+2. Busca a la persona. Debajo de su nombre dice **Con PIN** o **Sin PIN**.
+3. Pulsa los tres puntos y elige **Poner PIN**.
+
+   
+
+4. Escribe el PIN dos veces y pulsa **Guardar**.
+
+   
+
+Con los mismos pasos **cambias** un PIN olvidado. El PIN nuevo reemplaza al anterior.
+
+Usa un PIN distinto para cada persona:
+Lo que se vende queda a nombre de quien entró. Si dos personas comparten un PIN, no sabrás quién hizo cada venta.
+
+## Entrar en «Solo en el local»
+
+1. En **¿Quién entra?**, pulsa tu nombre. La última persona que entró sale primera.
+
+   
+
+2. Escribe tu PIN y pulsa **Entrar**.
+
+   
+
+Si alguien no sale en la lista, revisa en **Ajustes › Usuarios** que esté activo y que tenga PIN.
+
+## Si te equivocas
+
+Después de **5 PIN equivocados**, esa persona queda bloqueada **5 minutos**. Los demás pueden seguir entrando. Si olvidó su PIN,
+el administrador le pone uno nuevo en la PC.
+
+## Cuando alguien deja de trabajar contigo
+
+En **Ajustes › Usuarios**, en los tres puntos de la persona:
+
+- **Cerrar sesiones** la saca de los equipos donde entró con su PIN.
+- **Desactivar** hace que ya no pueda entrar con la caja principal.
+
+Desactiva también su usuario en el **Panel de administración**, para que tampoco entre con su cuenta de la nube.
+
+---
+
+# Equipos compartidos por turnos
+URL: https://manual-facturador.nube-tec.com/loble/caja-principal/equipos-compartidos
+
+Una tablet en la barra o la caja de dos turnos la usan varias personas. Cada una entra con su nombre, y lo que vende queda
+**a su nombre**.
+
+## Marcar un equipo como compartido
+
+Al conectarlo, en **¿Quién usa este equipo?**, elige **Varias personas (turnos)**.
+
+Si ya está conectado, cámbialo en la PC: mira
+[Ver los equipos conectados](https://manual-facturador.nube-tec.com/loble/caja-principal/conectar-tablets-y-celulares#ver-los-equipos-conectados).
+
+## Entrar
+
+Después de **3 minutos sin usarse**, el equipo se bloquea solo y muestra **¿Quién usa este equipo?** La pantalla de **Cocina**
+no se bloquea.
+
+1. Pulsa tu nombre.
+2. Escribe tu **contraseña o tu PIN** y pulsa **Iniciar Sesión**.
+
+Si tu nombre no está, pulsa **Otra persona** y entra con tu usuario.
+
+En **Solo en el local** la lista se llama **¿Quién entra?** y todos entran con su PIN.
+
+### «Primera vez aquí»
+
+En **Mixto**, la lista también trae a las personas del local que **todavía no usaron ese equipo**, con el texto **Primera vez
+aquí**.
+
+- **La primera vez** escribes tu **contraseña de la nube**.
+- **Desde la siguiente** te basta tu **PIN**, también sin internet (hasta 30 días después de tu última entrada).
+
+Para salir en la lista tienes que [tener PIN](https://manual-facturador.nube-tec.com/loble/caja-principal/entrar-con-pin).
+
+A veces pide la contraseña otra vez:
+Si entraste con tu usuario en otro equipo, tu sesión de este se cerró. Escribe la contraseña una vez y vuelve a servir el PIN.
+
+## Cambiar de persona
+
+Al terminar tu turno, no esperes los 3 minutos:
+
+1. Abre el menú (los tres puntos de arriba) y pulsa **Cambiar de persona**.
+
+   
+
+2. Confirma con **Cambiar de persona**.
+
+   
+
+Tu sesión se cierra y sale la lista para quien sigue. **Lo que dejaste por subir no se pierde**: sigue siendo tuyo y sube a tu
+nombre.
+
+Deja sin marcar «Desconectar de la caja principal»:
+Si la marcas, el equipo vuelve a trabajar directo con la nube y hace falta un código nuevo para conectarlo.
+
+---
+
+# «Mixto» o «Solo en el local»
+URL: https://manual-facturador.nube-tec.com/loble/caja-principal/mixto-o-solo-en-el-local
+
+En la PC, en **Ajustes › Red**, debajo de **Caja principal de la red local**, está **Si esta PC se apaga**. Ahí eliges
+cómo trabaja el local.
+
+## Cuál te conviene
+
+| | Mixto (recomendado) | Solo en el local |
+|---|---|---|
+| **Cómo entra cada persona** | Con su cuenta de la nube | Con su nombre y su **PIN** |
+| **Si la PC se apaga** | Los equipos siguen con la nube y al volver todo se junta | Cada equipo guarda lo que haces y se lo envía a la PC cuando vuelve |
+| **Fuera del wifi del local** | Se puede trabajar con datos móviles | No se puede: sale «Estás fuera del local» |
+| **Quién habla con la nube** | Todos los equipos | Solo la PC |
+| **La PC entra con** | Un administrador | Un **administrador**, obligatorio |
+
+Elige **Mixto** si no estás seguro. **Solo en el local** es para el dueño que quiere que nadie venda ni vea datos fuera
+del negocio.
+
+## Pasar a «Solo en el local»
+
+La PC tiene que entrar con un administrador:
+En «Solo en el local», la nube solo deja pasar a los administradores: así se asegura de que nadie más entre desde fuera.
+Si la PC entró con otro tipo de usuario, sale en rojo **«La nube no lo aplica: esta PC debe entrar con un
+administrador.»** Cierra la sesión de la PC y entra con una cuenta de administrador.
+
+1. Pon un [PIN a cada persona](https://manual-facturador.nube-tec.com/loble/caja-principal/entrar-con-pin) que trabaja en el local. Quien no tenga PIN no podrá entrar.
+2. En la PC, en **Ajustes › Red**, elige **Solo en el local**.
+3. Lee los avisos: Loble dice si hay comprobantes de otras cajas sin subir y quién todavía no tiene PIN.
+4. Escribe el **PIN del administrador**.
+5. Pulsa **Trabajar solo en el local**.
+
+El texto de esa ventana dice que por ahora solo cobra la PC. Una tablet o celular de **Caja** también puede cobrar, con las
+condiciones de [más abajo](#cobrar-en-una-caja-que-entra-con-pin).
+
+En menos de un minuto cada tablet y celular cierra su sesión de la nube y muestra **¿Quién entra?**
+
+### Qué cambia para el equipo
+
+- Cada persona entra con su PIN. Lo explica [Entrar con PIN](https://manual-facturador.nube-tec.com/loble/caja-principal/entrar-con-pin).
+- Con la PC apagada y en el wifi del local se sigue trabajando: arriba dice **Guardando en este equipo**.
+- Con datos móviles sale **Estás fuera del local** y no se puede trabajar.
+- La nube rechaza a quien no es administrador, en Loble y en el navegador, con el texto «Este local trabaja solo desde la
+  caja principal. Pide al administrador que abra el trabajo con la nube.».
+- Lo que un equipo ya vendió sin internet sí llega a la nube.
+
+Si la PC se malogra o se va la luz, el administrador puede abrir el trabajo con la nube por unas horas: mira
+[Trabajar con la nube en un corte de luz](https://manual-facturador.nube-tec.com/loble/caja-principal/trabajar-con-la-nube).
+
+### Cobrar en una caja que entra con PIN
+
+Una tablet o celular con el rol **Caja** también cobra en «Solo en el local». Usa la **serie propia** de esa persona, y la
+PC sube la venta a la nube a su nombre. Para eso:
+
+- la **serie propia por usuario** tiene que estar activa en el Panel de administración;
+- la PC necesita internet la primera vez que esa persona entra con su PIN.
+
+Si falta algo, al pulsar **Cobrar** Loble lo dice: «Para cobrar, la caja principal tiene que traer tu serie…».
+
+## Volver a «Mixto»
+
+1. En **Ajustes › Red**, elige **Mixto (recomendado)**.
+2. Confirma con **Volver a Mixto**.
+
+En menos de un minuto cada equipo cierra la sesión con PIN y pide la cuenta de la nube. **Nada se pierde**: lo que
+alguien vendió con su PIN sube cuando entra con su cuenta.
+
+---
+
+# Preparar la PC
+URL: https://manual-facturador.nube-tec.com/loble/caja-principal/preparar-la-pc
+
+Se hace **una sola vez** y toma unos minutos. Necesitas internet.
+
+1. En la PC, entra a Loble con un usuario **administrador**.
+2. Ve a **Ajustes › Red** y pulsa **Usar esta PC como caja principal**.
+
+   
+
+3. **Paso 1.** Pulsa **Preparar esta PC**. Loble hace el resto solo y queda listo para abrirse con Windows.
+
+   
+
+4. **Paso 2.** Espera mientras Loble trae tus usuarios, productos y mesas. Si tarda más de un minuto, pulsa **Reintentar**.
+5. **Paso 3.** Elige **tu PIN de administrador**, de 4 a 6 números, y pulsa **Guardar PIN**. Con él confirmas las acciones
+   importantes y cierras Loble en esta PC.
+
+   
+
+6. **Paso 4.** Elige la carpeta de los **respaldos**. Mejor una memoria USB o un disco externo: si la PC se malogra, la copia
+   se salva.
+7. **Paso 5.** Aparecen un **código de 6 dígitos** y un **QR** para conectar el primer equipo. Pulsa **Terminar** cuando
+   acabes.
+
+   
+
+Sigue con [Conectar tablets y celulares](https://manual-facturador.nube-tec.com/loble/caja-principal/conectar-tablets-y-celulares).
+
+Si sale el aviso «Windows puede impedir que las tablets se conecten a esta PC»:
+Vuelve a instalar Loble y deja marcada la opción del **firewall**. Si no lo arreglas, las tablets no van a encontrar la PC.
+
+## Cómo saber si está funcionando
+
+Arriba a la derecha, la PC muestra **Caja principal** y cuántos equipos tiene conectados.
+
+- **Verde**: está atendiendo.
+- **Rojo, «Caja principal · detenida»**: no atiende a nadie. Pulsa el aviso para ir a **Ajustes › Red** y luego **Ver
+  estado y conectar tablets**.
+
+## Para que no se detenga
+
+- Deja la PC **enchufada y encendida** mientras atiendes.
+- Conéctala al router **con cable** si puedes.
+- No cierres Loble: si lo cierras, los demás equipos se quedan sin caja principal.
+- Entra con una cuenta de administrador que **nadie más use en otro equipo**. Si alguien entra con esa cuenta en un celular,
+  la PC pedirá la contraseña otra vez.
+
+## Dejar de usar la caja principal
+
+En **Ajustes › Red**, apaga **Caja principal de la red local** y pulsa **Guardar configuración**. La PC vuelve a trabajar
+directo con la nube. Antes, revisa que arriba diga **Todo guardado en la nube**.
+
+---
+
+# Si algo falla
+URL: https://manual-facturador.nube-tec.com/loble/caja-principal/si-algo-falla
+
+La línea de arriba de cada tablet o celular te dice cómo está trabajando.
+
+| Lo que ves | Qué pasa | Qué haces |
+|---|---|---|
+| Ningún aviso | Trabaja con la caja principal | Nada |
+| **Trabajando con la nube** | La PC no responde y el equipo siguió con la nube | Enciende la PC. Los equipos vuelven solos |
+| **Guardando en este equipo** | No hay PC ni nube; lo que haces se guarda en el equipo | Enciende la PC. Lo guardado se envía solo |
+| **La caja principal no tiene internet** | El local sigue por el wifi; lo pendiente sube cuando vuelve el internet | Nada. Si demora, revisa el router |
+| **Estás fuera del local** | El local trabaja en [«Solo en el local»](https://manual-facturador.nube-tec.com/loble/caja-principal/mixto-o-solo-en-el-local) y el equipo no está en su wifi | Vuelve al wifi, o mira [Trabajar con la nube](https://manual-facturador.nube-tec.com/loble/caja-principal/trabajar-con-la-nube) |
+
+## Se cayó el internet
+
+No hagas nada. Todo sigue por el wifi del local, los comprobantes salen con su número y se suben solos cuando vuelve.
+
+## Se apagó la PC
+
+- En **Mixto** y con internet, en 1 o 2 minutos los equipos pasan a la nube.
+- En **Solo en el local**, o sin internet, cada equipo guarda lo que haces.
+
+Enciende la PC, abre Loble y revisa que arriba diga **Caja principal** en verde.
+
+Si dos personas tocaron la misma mesa con la PC apagada:
+Puede quedar solo lo último que se guardó. Compara esa mesa con su comanda antes de cobrar. También revísala si arriba sale
+**Revisa el pedido de una mesa**.
+
+## Una mesa, un ambiente o un pedido nuevo no aparece
+
+Lo que creas en Loble aparece enseguida en todos los equipos. Lo que llega de la tienda en línea o del Panel de administración
+puede tardar un minuto.
+
+Si pasa el minuto y no sale:
+
+1. Revisa que la PC tenga internet y que arriba diga **Caja principal** en verde.
+2. Revisa que la PC y los equipos tengan la **última versión de Loble**. Con la 1.0.1+33 hay que cerrar y abrir Loble en la
+   PC para ver lo nuevo.
+
+## Un equipo no encuentra la caja principal
+
+1. Revisa que la PC esté encendida y que arriba diga **Caja principal** en verde.
+2. Revisa que el equipo esté en el **mismo wifi** que la PC, y no en el wifi de los clientes ni con datos móviles.
+3. Si cambiaste de router, espera un minuto y medio: los equipos ya conectados la vuelven a encontrar solos.
+4. Si la PC muestra un aviso del **firewall de Windows**, vuelve a instalar Loble con esa opción marcada.
+
+## El código no funciona
+
+Vence a los 5 minutos y sirve para un solo equipo. En la PC, pulsa **Generar otro código**.
+
+## La caja no deja cobrar
+
+| Mensaje | Qué haces |
+|---|---|
+| «Las mesas se cobran solo en la caja principal» | Cobra la mesa en la PC |
+| «Cobra en la caja principal» | Ese equipo es de Mozo, Cocina o Recepción, y no cobra. Cobra en la PC o en un equipo de Caja |
+| «Para cobrar en varias cajas, activa la serie propia por usuario en el Panel de administración» | Pide al administrador que la active. Cada cajero emite con su propia serie |
+| «Para cobrar, la caja principal tiene que traer tu serie…» | Revisa que la PC tenga internet y vuelve a entrar con tu PIN |
+| «Stock insuficiente…» | Otra caja ya vendió esas unidades. Revisa el stock del producto |
+
+## «Hay comprobantes de otras cajas sin subir»
+
+Una caja quedó apagada con ventas pendientes. Enciéndela con internet, o pide a la persona que vendió que entre con su usuario
+en otra caja conectada o en la PC: Loble recupera sus ventas y las sube con su mismo número.
+
+---
+
+# Trabajar con la nube en un corte de luz
+URL: https://manual-facturador.nube-tec.com/loble/caja-principal/trabajar-con-la-nube
+
+Se fue la luz o la PC se malogró, y el local está en **Solo en el local**. El administrador puede dejar que cada persona
+entre con su cuenta de la nube desde su celular, con datos móviles, **hasta por 12 horas**.
+
+En «Mixto» no hace falta:
+En **Mixto** los equipos pasan solos a la nube cuando la PC se apaga. Esta página es para **Solo en el local**.
+
+## Abrirlo desde el celular del administrador
+
+Es lo que harás casi siempre, porque la PC ya está apagada.
+
+1. En tu celular, con datos móviles, Loble muestra **Estás fuera del local**. Pulsa **Entrar con la nube**.
+
+   
+
+2. Escribe tu usuario y tu contraseña de **administrador** y pulsa **Entrar**. Si el campo dice **PIN**, pulsa antes **Usar
+   contraseña**.
+
+   
+
+3. Sale la pregunta «¿Abrir el trabajo con la nube para todos?». Pulsa **Abrir**.
+
+   
+
+4. Cuando diga «Listo: cada persona ya puede entrar con su cuenta.», avisa a tu equipo.
+
+## Cómo entra cada persona
+
+1. En **Estás fuera del local**, pulsa **Entrar con la nube**.
+2. Escribe **su** usuario y **su** contraseña de la nube (no el PIN).
+3. Trabaja como siempre. La línea de arriba dice **Trabajando con la nube**.
+
+Si el administrador todavía no lo abrió, sale «Este local trabaja solo desde la caja principal. Pide al administrador que
+abra el trabajo con la nube.».
+
+## Abrirlo desde la PC, antes de que se apague
+
+Si sabes que habrá un corte, ábrelo antes. En la PC, en **Ajustes › Red**, en la fila **Trabajar con la nube**, pulsa
+**Abrir por 12 horas**.
+
+La fila pasa a decir hasta qué hora está abierto, con el botón **Cerrar**.
+
+## Cómo se cierra
+
+- **Solo, 5 minutos después** de que la PC vuelve a encender. Si la fila sigue diciendo que está abierto, sal de **Red** y
+  vuelve a entrar para verla al día.
+- **A las 12 horas**, si la PC no volvió.
+- **Cuando quieras**, con el botón **Cerrar** de la PC.
+
+Nunca se abre solo. Al cerrarse, quien estaba con la nube vuelve a la pantalla de entrada con un aviso, y las ventas que
+tenía guardadas en el equipo siguen ahí y suben solas. De vuelta en el wifi del local, se entra otra vez con el PIN.
+
+Que el dueño tenga su propia cuenta:
+Si el administrador entra en su celular con la misma cuenta de la PC, la PC le pedirá entrar de nuevo cuando vuelva.
+Usa una cuenta de administrador para la PC y otra para el dueño.
+
+---
+
 # Abrir y cerrar la caja
 URL: https://manual-facturador.nube-tec.com/loble/caja/abrir-y-cerrar-caja
 
@@ -19339,6 +19808,128 @@ los reciben.
 - Si el ticket sale cortado, revisa que el papel elegido (80 o 58 mm) sea el de tu impresora.
 - **No se pudo imprimir. La venta ya quedó registrada.**: la venta está bien; reimprime desde **Ventas** cuando
   la impresora vuelva.
+
+---
+
+# Croquis de mesas
+URL: https://manual-facturador.nube-tec.com/loble/mesas-y-pedidos/croquis-de-mesas
+
+El croquis es el plano de tu salón: cada mesa en su lugar real y con su estado a la vista. Así el mozo ubica la mesa sin
+buscar el número.
+
+Lo arma el **administrador** y necesita **internet**. Es más cómodo en una PC o en una tablet.
+
+## 1. Crea el ambiente
+
+Si ya tienes tus ambientes y mesas, pasa al paso 2.
+
+1. Ve a **Ajustes › Restaurante** y abre **Mesas y ambientes**.
+2. En la pestaña **Ambientes**, pulsa **Nuevo ambiente**.
+3. Escribe el nombre y la cantidad de mesas, y pulsa **Guardar**.
+
+Cada ambiente cambia solo sus mesas. Si bajas la cantidad se quitan las últimas, y tienen que estar **libres**.
+
+## 2. Ubica las mesas
+
+1. Abre la pestaña **Croquis** y elige el ambiente.
+2. **Arrastra** cada mesa a su lugar.
+3. Pulsa una mesa para cambiarla: **Cuadrada**, **Redonda** o **Rectangular**, y su **Ancho** y **Alto**. Con **Girar** la
+   pones a lo largo.
+4. En **Tamaño del salón**, ajusta las **Columnas** y **Filas** a la forma de tu local.
+5. Pulsa **Guardar croquis**.
+
+- **Ordenar en filas** acomoda todas las mesas de una vez; sirve para empezar.
+- **Deshacer** quita el último cambio, mientras no hayas guardado.
+- Las mesas que no pusiste quedan en **Sin ubicar**, y en la pantalla Mesas salen debajo del plano.
+
+## 3. Agrega la caja, la cocina o la puerta
+
+Pulsa **Agregar elemento**, elige uno y arrástralo a su sitio. Sirven de guía para ubicarse y no se pueden pulsar en la
+pantalla Mesas. Con **Texto** le cambias el nombre, por ejemplo «Caja 2».
+
+## Ver el croquis o la lista
+
+En **Mesas**, pulsa **Ver en lista** o **Ver croquis**. Cada persona elige lo que prefiere y queda guardado en ese equipo. Lo
+que ve quien no eligió nada lo decide el administrador en el croquis, en **En la pantalla Mesas**.
+
+En el celular, el cambio es el ícono junto al buscador, y el plano se recorre con el dedo.
+
+En los demás equipos:
+Las mesas y los ambientes nuevos aparecen solos. El tamaño del salón y la caja, la cocina o la puerta se ven cuando ese equipo
+**vuelve a abrir Loble**.
+
+---
+
+# Mesas adicionales
+URL: https://manual-facturador.nube-tec.com/loble/mesas-y-pedidos/mesas-adicionales
+
+Llegó más gente y pusiste una mesa extra al lado de la 2. Con una **mesa adicional** la atiendes con su propia cuenta, sin
+cambiar las mesas de tu salón.
+
+1. Abre la mesa de al lado, por ejemplo la **Mesa 2**.
+2. Pulsa el ícono **Agregar mesa al lado**, arriba.
+
+   
+
+3. Confirma con **Agregar**.
+
+   
+
+La mesa nueva se llama **2A** y sale junto a las demás con el aviso **Adicional**. Si necesitas otra, será la **2B**.
+
+Úsala como cualquier mesa: abres, envías la comanda y cobras.
+
+## Qué debes saber
+
+- **Se quita sola** cuando se libera. No tienes que borrarla.
+- **No cambia tu croquis** ni la cantidad de mesas del ambiente. En la vista de croquis sale debajo del plano.
+- La puede agregar cualquiera que abra mesas.
+- Necesita **internet**. Sin conexión sale «Para agregar una mesa hace falta internet».
+- Aparece sola en los demás equipos, también con la [caja principal](https://manual-facturador.nube-tec.com/loble/caja-principal/como-funciona).
+
+---
+
+# Pedidos para llevar y delivery
+URL: https://manual-facturador.nube-tec.com/loble/mesas-y-pedidos/para-llevar-y-delivery
+
+En **Mesas** hay dos secciones aparte: **Para Llevar** y **Delivery**. Cada pedido tiene su número, su cliente y su cuenta,
+sin ocupar una mesa.
+
+Si no las ves, el administrador las activa en **Ajustes › Restaurante › Mesas y ambientes**.
+
+## Tomar un pedido
+
+1. En **Mesas**, elige **Para Llevar** o **Delivery** y pulsa **Nuevo pedido**.
+2. Escribe los datos del cliente.
+   - **Para llevar**: solo el nombre, y es opcional.
+
+     
+
+   - **Delivery**: nombre, teléfono y dirección. La referencia es opcional.
+
+     
+
+3. Pulsa **Tomar pedido**.
+4. Agrega los productos y pulsa **Enviar comanda**, como en una mesa.
+
+Los pedidos que te llegan por teléfono o por WhatsApp se toman igual.
+
+En la lista, cada pedido muestra el cliente, la dirección, el total y si está **Pendiente**.
+
+## Cobrar y entregar
+
+1. Abre el pedido y pulsa **Finalizar** para cobrarlo.
+2. Cuando lo entregues, pulsa **Entregado** y confirma. El pedido sale de la lista.
+
+**Entregado** se activa solo después de cobrar. Antes dice «Cóbralo para marcarlo entregado».
+
+## Quitar un pedido creado por error
+
+Si el pedido **no tiene productos**, ábrelo, pulsa **Quitar pedido** y confirma.
+
+Necesita internet:
+Los pedidos para llevar y delivery se crean en la nube y aparecen solos en los demás equipos, también con la
+[caja principal](https://manual-facturador.nube-tec.com/loble/caja-principal/como-funciona).
 
 ---
 

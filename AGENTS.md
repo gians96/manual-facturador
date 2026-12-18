@@ -85,7 +85,7 @@ manual viejo.
   por ruta de archivo: los `.md` relativos solo se resuelven dentro del mismo apartado. `onBrokenLinks: "throw"` los
   comprueba igual.
 - **En `loble/` nunca se escribe `Pro-8` ni `Facturador`**: se dice «la nube» / «guardado en la nube» y «Panel de
-  administración», como en la app.
+  administración», como en la app. La caja de la PC del local se llama «caja principal».
 - **Cada página nueva lleva `description` y `keywords` en su front matter**: son la base de conocimiento del agente de
   soporte por WhatsApp (ver §2b). Las preguntas abiertas para el dueño van en comentarios MDX
   `{/* PREGUNTA PARA EL DUEÑO: … */}`: no se publican ni pasan al archivo del agente.
@@ -113,6 +113,7 @@ manual viejo.
   | Pantalla o flujo del panel del tenant | `docs/modulos/` (o `docs/guias-adicionales/` si es una guía paso a paso), **con capturas reales** (§5) |
   | Configuración (Configuración → Avanzado, etc.) | `docs/modulos/configuracion-y-mas/` |
   | Panel system / administración | `docs/multi-empresa/panel-admin/` |
+  | Pantalla o flujo de Loble (PC, tablet, celular) | `loble/`, **con capturas reales** (§5) |
   | App de facturación (móvil) | `docs/app-facturacion/` y, si es contrato, `docs/devs/api/` |
   | Tarea programada, servicio, despliegue | `docs/devs/` y `servicios-operativos.md` |
 
