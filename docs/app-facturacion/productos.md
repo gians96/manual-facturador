@@ -5,7 +5,7 @@ sidebar_position: 14
 # Productos
 
 :::caution App antigua
-Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](/loble).
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual.nube-tec.com/loble).
 :::
 
 En este artículo te ayudaremos a crear productos desde la **App Factúralo.** Sigue estos pasos para realizarlo:

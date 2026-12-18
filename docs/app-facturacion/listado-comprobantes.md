@@ -5,7 +5,7 @@ sidebar_position: 9
 # Lista de comprobantes
 
 :::caution App antigua
-Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](/loble).
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual.nube-tec.com/loble).
 :::
 
 En este artículo te ayudaremos a observar tu listado de comprobantes electrónicos desde la **App Factúralo.** Sigue estos pasos para realizarlo:

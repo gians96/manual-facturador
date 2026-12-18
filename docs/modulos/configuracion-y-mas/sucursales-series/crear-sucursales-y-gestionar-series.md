@@ -114,7 +114,7 @@ propias**.
 
 *Datos de ejemplo.*
 
-Más detalle en el manual de Loble: [Numeración y series sin internet](/loble/sin-internet/numeracion-y-series).
+Más detalle en el manual de Loble: [Numeración y series sin internet](https://manual.nube-tec.com/loble/sin-internet/numeracion-y-series).
 
 ## Series que acepta SUNAT
 

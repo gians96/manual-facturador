@@ -5,7 +5,7 @@ sidebar_position : 1
 # Iniciar Sesión
 
 :::caution Versión antigua
-Para vender desde el celular, la tablet o la computadora te recomendamos **Loble**, que trabaja también sin internet: [manual de Loble](/loble).
+Para vender desde el celular, la tablet o la computadora te recomendamos **Loble**, que trabaja también sin internet: [manual de Loble](https://manual.nube-tec.com/loble).
 :::
 
 El **Sistema VendeYa.pe** es una plataforma de venta rápida diseñada específicamente para negocios que requieren un flujo de caja ágil y continuo. Esta solución está orientada a rubros con flujo de caja rápida, permitiendo que las ventas se realicen de manera eficiente y sin interrupciones, mientras cumple con los requisitos de facturación electrónica de SUNAT en Perú.

@@ -4,7 +4,8 @@
 //   static/llms.txt       índice: título, URL y descripción de cada página (formato llms.txt)
 //   static/llms-full.txt  el texto completo de cada página, limpio de MDX, en un solo archivo
 //
-// Reúne los tres apartados: Facturador (docs/), Loble (loble/) y Pagos y planes (pagos/).
+// Reúne el manual del panel de administración (docs/). Loble y Pagos y planes tienen su propio
+// llms-full.txt en el manual de NubeTec (repositorio manual-nubetec).
 // Lee los metadatos que Docusaurus genera en `.docusaurus/` (permalink exacto, título,
 // descripción, borrador), así que se corre DESPUÉS de `bun run build`:
 //
@@ -23,8 +24,6 @@ const GENERATED = path.join(ROOT, '.docusaurus', 'docusaurus-plugin-content-docs
 
 const SECTIONS = [
   {plugin: 'default', title: 'Facturador', summary: 'Sistema de facturación electrónica: módulos, configuración, SUNAT y guías.'},
-  {plugin: 'loble', title: 'Loble (punto de venta)', summary: 'App de punto de venta para Windows y Android: caja, ventas, sin internet, impresión y tipos de negocio.'},
-  {plugin: 'pagos', title: 'Pagos y planes', summary: 'Cómo pagar el plan en NubeTec, estado de cuenta, vencimiento, suspensión, reactivación, convenio y planes.'},
 ];
 
 const EXCLUDED_SOURCES = [/^@site\/docs\/devs\//];
@@ -100,7 +99,7 @@ function main() {
   const index = [
     '# Manual de NubeTec',
     '',
-    '> Manual oficial para clientes: el Facturador (sistema de facturación electrónica), Loble (el punto de venta) y los pagos y planes de NubeTec. En textos para el cliente, el servidor se llama «la nube» y la web de gestión, «Panel de administración».',
+    '> Manual oficial para clientes del Facturador (sistema de facturación electrónica, el «Panel de administración» en la web). Loble (el punto de venta) y los pagos y planes de NubeTec están en otro manual: https://manual.nube-tec.com/llms-full.txt',
     '',
   ];
   const full = [

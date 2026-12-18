@@ -51,7 +51,9 @@ El agente de soporte por WhatsApp lee el manual desde dos archivos que arma `scr
 | `static/llms.txt` | Índice: título, URL y `description` de cada página pública, por apartado |
 | `static/llms-full.txt` | El texto completo de cada página, sin front matter, MDX, imágenes, capturas pendientes ni comentarios internos, con los enlaces en URL absoluta |
 
-Reúne los tres apartados (Facturador, Loble, Pagos y planes). Deja fuera los borradores (`draft: true`), las páginas
+Reúne el manual del Facturador (`docs/`). **Loble y Pagos y planes están en otro repositorio**, `manual-nubetec`
+(`~/proyectos/manual-nubetec`, sitio `https://manual.nube-tec.com`), con su propio `llms-full.txt`: el agente de soporte
+lee **los dos** archivos. Deja fuera los borradores (`draft: true`), las páginas
 no listadas, los archivos `_*`, `docs/devs/` y las páginas generadas de la API.
 
 **Toda vez que cambie una página** (nueva, editada, movida o borrada) se regenera y se commitea junto con el cambio:
@@ -72,20 +74,9 @@ manual viejo.
   - Frontmatter por doc: `sidebar_position` (lo más usado), `title`, `description`, opcional `slug`/`sidebar_label`. También se ordena por **prefijo numérico** en el nombre (`01-…`, `04-…`).
   - Muchas páginas no tienen frontmatter y empiezan con `# Título` (orden por prefijo del archivo).
 - **Imágenes:** cada carpeta suele tener `img/` con capturas. Assets globales van a `static/img/`.
-- **Tres apartados, un solo sitio y un solo buscador.** Además de `docs/` (el Facturador) hay dos instancias
-  más del plugin de docs, cada una con su pestaña en la barra superior y su barra lateral autogenerada:
-
-  | Apartado | Carpeta | Ruta | Barra lateral |
-  |---|---|---|---|
-  | Facturador | `docs/` | `/` | `sidebars.ts` |
-  | Loble (punto de venta) | `loble/` | `/loble` | `sidebars-loble.ts` |
-  | Pagos y planes (NubeTec) | `pagos/` | `/pagos` | `sidebars-pagos.ts` |
-
-  Un enlace de un apartado a otro va por **ruta absoluta** (`/pagos/como-pagar`, `/primeros-pasos/crea-tu-cuenta`), no
-  por ruta de archivo: los `.md` relativos solo se resuelven dentro del mismo apartado. `onBrokenLinks: "throw"` los
-  comprueba igual.
-- **En `loble/` nunca se escribe `Pro-8` ni `Facturador`**: se dice «la nube» / «guardado en la nube» y «Panel de
-  administración», como en la app. La caja de la PC del local se llama «caja principal».
+- **Loble y Pagos y planes viven en `manual-nubetec`** (desde el 2026-12-18): aquí la pestaña de cada uno es un enlace a
+  `https://manual.nube-tec.com/loble` y `/pagos`, y un enlace desde `docs/` hacia ellos va en URL absoluta. Las carpetas
+  `loble/` y `pagos/` que quedan en esta rama ya no se compilan y se borran al fusionar.
 - **Cada página nueva lleva `description` y `keywords` en su front matter**: son la base de conocimiento del agente de
   soporte por WhatsApp (ver §2b). Las preguntas abiertas para el dueño van en comentarios MDX
   `{/* PREGUNTA PARA EL DUEÑO: … */}`: no se publican ni pasan al archivo del agente.
@@ -113,36 +104,15 @@ manual viejo.
   | Pantalla o flujo del panel del tenant | `docs/modulos/` (o `docs/guias-adicionales/` si es una guía paso a paso), **con capturas reales** (§5) |
   | Configuración (Configuración → Avanzado, etc.) | `docs/modulos/configuracion-y-mas/` |
   | Panel system / administración | `docs/multi-empresa/panel-admin/` |
-  | Pantalla o flujo de Loble (PC, tablet, celular) | `loble/`, **con capturas reales** (§5) |
+  | Pantalla o flujo de Loble (PC, tablet, celular) | Repositorio `manual-nubetec` (`loble/`) |
   | App de facturación (móvil) | `docs/app-facturacion/` y, si es contrato, `docs/devs/api/` |
   | Tarea programada, servicio, despliegue | `docs/devs/` y `servicios-operativos.md` |
 
   Si una página ya habla del tema, se actualiza esa: no se crea otra al lado. Al cerrar, las páginas tocadas se listan en el registro de `03-trabajo-realizado` de pro-8.
 
-  **Qué sección tocar cuando cambia cada repo del ecosistema** (y después, siempre, `bun run build:llms`, §2b):
-
-  | Cambia en… | Qué cambió | Sección del manual |
-  |---|---|---|
-  | `vendemaster_app` (Loble) | Instalación, descargas, actualización OTA | `loble/primeros-pasos/` |
-  | `vendemaster_app` | Ingreso, sesión, «usar este equipo», ingreso sin internet | `loble/primeros-pasos/ingresar.md` |
-  | `vendemaster_app` | Caja (abrir, cerrar, reporte) | `loble/caja/` |
-  | `vendemaster_app` | Carrito, cobro, comprobantes, crédito, deudas, cotizaciones | `loble/vender/` |
-  | `vendemaster_app` | Cola sin internet, sincronización, 30 días, series y numeración | `loble/sin-internet/` (y `AGENTS.md` §12 del kit si cambia la regla) |
-  | `vendemaster_app` | Funciones de un giro (mesas, hotel, farmacia, grifo, ferretería, market, gimnasio) | `loble/giros/funciones-por-giro.md` |
-  | `vendemaster_app` | Impresora, ticket, gaveta | `loble/impresion/` |
-  | `vendemaster_app` | Aviso de pago, campana, «Mi plan y pagos», «Servicio suspendido» | `loble/mi-plan/` |
-  | `vendemaster_app` | Un mensaje de error o un problema nuevo de soporte | `loble/problemas-comunes.md` y `loble/preguntas-frecuentes.md` |
-  | `nubetec-app` (web de cobros) | Registro, «Crear empresa», prueba gratis, «Primeros pasos» | `pagos/empezar/` y `docs/primeros-pasos/01-crea-tu-cuenta.md` |
-  | `nubetec-app` | «Mis empresas» (botones, avisos, pago automático) | `pagos/empezar/mis-empresas.md`, `pagos/como-pagar/pago-automatico.md` |
-  | `nubetec-app` | Página de pago (`PayPanel`): pestañas, textos, pasos de cada medio | `pagos/como-pagar/` |
-  | `nubetec-app` | Estado de cuenta público, cambio de plan, periodo mensual/anual | `pagos/tu-cuenta/estado-de-cuenta.md`, `pagos/planes/` |
-  | `nubetec-api` | Medios de pago (Yape automático, código, tarjeta, depósito, efectivo), topes y aprobación | `pagos/como-pagar/` y `pagos/preguntas-frecuentes-pagos.md` |
-  | `nubetec-api` | Cobranza: recordatorios, plazo, suspensión, reactivación, prueba gratis | `pagos/tu-cuenta/vencimiento-y-suspension.md`, `pagos/empezar/cuenta-y-prueba-gratis.md` |
-  | `nubetec-api` | Convenio de deuda | `pagos/tu-cuenta/convenio-en-cuotas.md` |
-  | `nubetec-api` | Planes, precios, pago anual, cambio de precio con aviso | `pagos/planes/` (la lista nueva va en `precios-clientes-nuevos.md`, borrador hasta que el dueño la confirme) |
-  | `pro-8` | Pantallas, flujos y configuración del Facturador | `docs/` (tabla de arriba) |
-  | `pro-8` | Aviso de cobro, «Mi plan», bloqueo en el panel | `docs/guias-adicionales/Otros/aviso-de-cobro-y-mis-pagos.md` y `pagos/tu-cuenta/vencimiento-y-suspension.md` |
-  | `pro-8` | API que usa Loble (`api/offline`, licencia, series) | `loble/` si el cliente lo nota; contrato en `docs/devs/api/` |
+  **Loble (`vendemaster_app`), la web y la API de cobros (`nubetec-app`, `nubetec-api`) se documentan en `manual-nubetec`**:
+  su `AGENTS.md` trae la tabla de qué sección tocar. Aquí, lo de `pro-8` (pantallas, flujos, configuración, aviso de cobro y
+  «Mi plan» en el panel, API) y después, siempre, `bun run build:llms` (§2b).
 
 ## 5. Capturas de pantalla: siempre reales
 
