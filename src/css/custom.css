@@ -709,3 +709,13 @@ html.embed-mode article img {
   cursor: default;
 }
 
+
+/* Capturas de pantalla angostas (ventanas de pago) lado a lado; en el celular, una debajo de otra. */
+.capturas-pago {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  align-items: start;
+  max-width: 860px;
+}
+.capturas-pago p { margin: 0; }

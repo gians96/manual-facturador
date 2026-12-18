@@ -42,10 +42,14 @@ Elige cómo confirmarlo:
 En la página, el botón **¿Dónde está?** te muestra en qué parte de la constancia está cada dato.
 :::
 
-:::note Captura pendiente
-Pantalla: página de pago con Yape (QR), paso 2.
-Debe verse: el QR, el número y las opciones «Código de seguridad» y «Número de operación».
-:::
+<div className="capturas-pago">
+
+![Pagar con Yape: QR o número, «Paga exactamente», y el paso 2 con «Código de seguridad» y sus 3 casillas](./img/pagar-yape-codigo.png)
+
+![Pagar con Yape desde Plin u otro banco: «Número de operación» y la captura del pago opcional](./img/pagar-yape-operacion.png)
+
+</div>
+*Datos de ejemplo: empresa, números y cuentas de prueba.*
 
 ### Si el yape llega antes de que escribas el código
 

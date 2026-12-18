@@ -7,6 +7,9 @@ keywords: [depósito, transferencia, cuenta bancaria, cci, voucher, número de o
 
 # Pagar por depósito o transferencia
 
+<img src={require("./img/pagar-deposito.png").default} alt="Pagar por depósito: las cuentas con su CCI, el voucher y el número de operación" width="420" />
+*Datos de ejemplo: empresa, números y cuentas de prueba.*
+
 <VideoTutorial id="" titulo="Cómo pagar tu plan por depósito o transferencia" />
 
 1. En la página de pago ([cómo llegar](./elegir-medio-de-pago.md)) elige **Depósito**.

@@ -7,6 +7,9 @@ keywords: [cómo pagar, medios de pago, página de pago, pagar sin iniciar sesi�
 
 # Elegir cómo pagar
 
+<img src={require("./img/pagar-celular.png").default} alt="La ventana Pagar en el celular: el monto, ¿Cómo vas a pagar? con Yape / Plin y Depósito" width="300" />
+*Datos de ejemplo: empresa, números y cuentas de prueba.*
+
 <VideoTutorial id="" titulo="Cómo pagar tu plan: elige tu medio de pago" />
 
 ## Dónde se abre la página de pago

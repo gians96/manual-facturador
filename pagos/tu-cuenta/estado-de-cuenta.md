@@ -32,10 +32,8 @@ Si no hay nada pendiente puedes **Pagar por adelantado**.
 
 Si el plan va a cambiar de precio, también lo verás aquí: **«Desde tu renovación del … pagarás S/ … (hoy S/ …).»**
 
-:::note Captura pendiente
-Pantalla: estado de cuenta público de una empresa de prueba.
-Debe verse: el plazo «Tienes que pagar … hasta el …», Próximo pago, Por pagar con su botón y el historial.
-:::
+![Estado de cuenta: plan, forma de pago mensual o anual, próximo pago, lo que hay por pagar con su botón Pagar e historial de pagos](./img/estado-de-cuenta.png)
+*Datos de ejemplo: empresa, números y cuentas de prueba.*
 
 ## Si el enlace no funciona
 

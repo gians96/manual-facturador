@@ -20540,6 +20540,8 @@ en **Mis empresas**.
 # Pagar por depósito o transferencia
 URL: https://manual-facturador.nube-tec.com/pagos/como-pagar/deposito
 
+*Datos de ejemplo: empresa, números y cuentas de prueba.*
+
 1. En la página de pago ([cómo llegar](https://manual-facturador.nube-tec.com/pagos/como-pagar/elegir-medio-de-pago)) elige **Depósito**.
 2. Deposita o transfiere **el monto exacto** a una de las cuentas que aparecen. Cada cuenta muestra el banco, el
    titular, la moneda, el número de **Cuenta** y el **CCI (desde otro banco)**, con botón para copiarlos.
@@ -20573,6 +20575,8 @@ Entrega el efectivo solo a tu proveedor y pide tu recibo. Si tienes dudas, escr�
 
 # Elegir cómo pagar
 URL: https://manual-facturador.nube-tec.com/pagos/como-pagar/elegir-medio-de-pago
+
+*Datos de ejemplo: empresa, números y cuentas de prueba.*
 
 ## Dónde se abre la página de pago
 
@@ -20650,6 +20654,8 @@ En la misma tarjeta de tu empresa:
 # Pagar con Plin
 URL: https://manual-facturador.nube-tec.com/pagos/como-pagar/plin
 
+*Datos de ejemplo: empresa, números y cuentas de prueba.*
+
 1. En la página de pago ([cómo llegar](https://manual-facturador.nube-tec.com/pagos/como-pagar/elegir-medio-de-pago)) elige **Yape / Plin** y luego **Plin**.
 2. **Paga con Plin a este número**: escanea el QR o paga al número que aparece. **Paga exactamente** el monto.
 3. **Avísanos que ya pagaste**: escribe el **Número de operación** de tu constancia y, si quieres, sube la
@@ -20718,6 +20724,8 @@ Elige cómo confirmarlo:
 
 ¿Dónde está el código?:
 En la página, el botón **¿Dónde está?** te muestra en qué parte de la constancia está cada dato.
+
+*Datos de ejemplo: empresa, números y cuentas de prueba.*
 
 ### Si el yape llega antes de que escribas el código
 
@@ -20828,6 +20836,10 @@ cuánto pagas y cuándo vence cada empresa.
 Si quieres **pagar el año completo**, cuando tu plan lo ofrece aparece **¿Cómo quieres pagar?** con las
 opciones mensual y anual, y cuánto ahorras.
 
+En el celular se ve igual, una empresa debajo de otra:
+
+*Datos de ejemplo: empresa, números y cuentas de prueba.*
+
 ## Mensajes posibles
 
 | Mensaje | Qué hacer |
@@ -20885,6 +20897,10 @@ tienes?** y la web te muestra solo los planes que te sirven, con el **Recomendad
 | **Restaurante y hotel** | **S/ 100** | Restaurante con mesas y hotel (con o sin restaurante, mismo precio) | 5 | 5,000 | 1 |
 
 Todos tienen **7 días de prueba gratis**, sin tarjeta.
+
+Si eliges **Restaurante**, primero te pregunta **Con mesas** o **Sin mesas**:
+
+En la web el plan de S/ 100 lleva el nombre de tu negocio: **Restaurante con mesas** o **Hotel**.
 
 ## Qué emite cada plan
 
@@ -21153,6 +21169,8 @@ necesitas hacer nada más.»** y el cobro muestra **En revisión**.
 Si no hay nada pendiente puedes **Pagar por adelantado**.
 
 Si el plan va a cambiar de precio, también lo verás aquí: **«Desde tu renovación del … pagarás S/ … (hoy S/ …).»**
+
+*Datos de ejemplo: empresa, números y cuentas de prueba.*
 
 ## Si el enlace no funciona
 

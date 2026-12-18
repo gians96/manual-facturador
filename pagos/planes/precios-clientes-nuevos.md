@@ -11,6 +11,8 @@ página se actualiza a mano: la web los lee de la API y el manual no. */}
 
 # Planes y precios
 
+![Planes para Punto de venta: Emprendedor S/ 50 y Estándar S/ 75 (Recomendado)](./img/planes-punto-de-venta.png)
+
 :::info Si ya eres cliente
 **Mantienes tu plan y tu precio.** Estos planes son para empresas que se crean desde ahora.
 :::
@@ -26,6 +28,12 @@ tienes?** y la web te muestra solo los planes que te sirven, con el **Recomendad
 | **Restaurante y hotel** | **S/ 100** | Restaurante con mesas y hotel (con o sin restaurante, mismo precio) | 5 | 5,000 | 1 |
 
 Todos tienen **7 días de prueba gratis**, sin tarjeta.
+
+Si eliges **Restaurante**, primero te pregunta **Con mesas** o **Sin mesas**:
+
+![Planes para restaurante con mesas: Restaurante pequeño S/ 75 y Restaurante con mesas S/ 100](./img/planes-restaurante.png)
+
+En la web el plan de S/ 100 lleva el nombre de tu negocio: **Restaurante con mesas** o **Hotel**.
 
 ## Qué emite cada plan
 

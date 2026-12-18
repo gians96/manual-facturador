@@ -13,6 +13,8 @@ Loble se descarga desde la página **Descargas** de NubeTec: [app.nube-tec.com/d
 La página reconoce tu equipo y te ofrece primero la descarga que le corresponde; más abajo están las dos
 opciones, **Windows** y **Android**, con el tamaño del archivo.
 
+![Página Descargas: Descarga Loble, con el botón Descargar para Windows y la versión](./img/descargas.png)
+
 :::tip Antes de instalar
 Ten a mano la **dirección de tu sistema**, tu **usuario** y tu **contraseña**: los vas a necesitar para
 [ingresar](./ingresar.md). La primera vez que entras necesitas internet.

@@ -7,6 +7,9 @@ keywords: [plin, pagar con plin, qr plin, captura, número de operación, ya pag
 
 # Pagar con Plin
 
+<img src={require("./img/pagar-plin.png").default} alt="Pagar con Plin: el número de Plin, el monto exacto, la captura del pago y el número de operación" width="420" />
+*Datos de ejemplo: empresa, números y cuentas de prueba.*
+
 <VideoTutorial id="" titulo="Cómo pagar tu plan con Plin" />
 
 1. En la página de pago ([cómo llegar](./elegir-medio-de-pago.md)) elige **Yape / Plin** y luego **Plin**.

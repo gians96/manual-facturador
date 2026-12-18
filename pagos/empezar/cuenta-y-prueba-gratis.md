@@ -7,6 +7,8 @@ keywords: [crear cuenta, registro, prueba gratis, crear empresa, activar mi acce
 
 # Tu cuenta y la prueba gratis
 
+![Crea tu cuenta: nombre y apellido, correo, celular opcional y contraseña](./img/crear-cuenta.png)
+
 <VideoTutorial id="" titulo="Cómo crear tu cuenta y tu empresa en NubeTec" />
 
 ## Crear tu cuenta y tu empresa

@@ -43,10 +43,12 @@ cuánto pagas y cuándo vence cada empresa.
 Si quieres **pagar el año completo**, cuando tu plan lo ofrece aparece **¿Cómo quieres pagar?** con las
 opciones mensual y anual, y cuánto ahorras.
 
-:::note Captura pendiente
-Pantalla: Mis empresas en NubeTec, con una empresa de prueba.
-Debe verse: el resumen «Total por pagar», la tarjeta con plan, próximo pago y los botones Pagar, Cambiar plan e Historial.
-:::
+![Mis empresas: total por pagar y la tarjeta de cada empresa con su plan, su próximo pago y los botones Pagar, Cambiar plan, Ampliar e Historial](./img/mis-empresas.png)
+
+En el celular se ve igual, una empresa debajo de otra:
+
+<img src={require("./img/mis-empresas-celular.png").default} alt="Mis empresas en el celular" width="300" />
+*Datos de ejemplo: empresa, números y cuentas de prueba.*
 
 ## Mensajes posibles
 
