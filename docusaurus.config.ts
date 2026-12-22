@@ -254,6 +254,9 @@ const config: Config = {
 
   // Pregúntale al manual: API de NubeTec (con /api). Sin DOCS_CHAT_URL al compilar, el botón no aparece.
   customFields: {
+    // Versión de los archivos de video y portadas: cambia en cada build para que Cloudflare
+    // (que guarda /videos/ 30 días) no siga sirviendo el MP4 viejo cuando se regraba con el mismo nombre.
+    assetVersion: Date.now().toString(36),
     docsChatUrl: process.env.DOCS_CHAT_URL ?? "",
   },
 

@@ -1,5 +1,6 @@
 import React, {type ReactNode, useEffect, useState} from 'react';
 import useBaseUrl from '@docusaurus/useBaseUrl';
+import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {PlayCircle} from 'lucide-react';
 
 /**
@@ -38,9 +39,12 @@ function usePhone(): boolean {
 
 export default function VideoTutorial({id, src, poster, vertical, titulo}: Props): ReactNode {
   const videoId = (id ?? '').trim();
-  const file = useBaseUrl((src ?? '').trim());
-  const cover = useBaseUrl((poster ?? '').trim());
-  const tall = useBaseUrl((vertical ?? '').trim());
+  const {siteConfig} = useDocusaurusContext();
+  const ver = String(siteConfig.customFields?.assetVersion ?? '');
+  const bust = (u: string) => (u && ver ? `${u}?v=${ver}` : u);
+  const file = bust(useBaseUrl((src ?? '').trim()));
+  const cover = bust(useBaseUrl((poster ?? '').trim()));
+  const tall = bust(useBaseUrl((vertical ?? '').trim()));
   const phone = usePhone();
   if ((src ?? '').trim()) {
     const useTall = phone && !!(vertical ?? '').trim();
