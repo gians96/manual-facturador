@@ -1,4 +1,4 @@
-import React, {type ReactNode} from 'react';
+import React, {type ReactNode, useEffect, useState} from 'react';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import {PlayCircle} from 'lucide-react';
 
@@ -7,6 +7,8 @@ import {PlayCircle} from 'lucide-react';
  *
  * - Con `src` (un MP4 en `static/videos/`, por ejemplo `/videos/pagar-con-yape.mp4`) lo muestra con
  *   el reproductor del navegador; `poster` es la imagen de portada (opcional, en la misma carpeta).
+ * - `vertical` (opcional) es la versión 9:16 del mismo video (`/videos/vertical/…`): en un celular (menos de
+ *   600 px) se reproduce esa, y debajo queda el enlace para abrirla o compartirla.
  * - Con `id` (el id de YouTube) incrusta el video de YouTube.
  * - Sin ninguno muestra «Video próximamente», para que la página ya tenga su lugar.
  *
@@ -18,21 +20,54 @@ type Props = {
   id?: string;
   src?: string;
   poster?: string;
+  vertical?: string;
   titulo: string;
 };
 
-export default function VideoTutorial({id, src, poster, titulo}: Props): ReactNode {
+function usePhone(): boolean {
+  const [phone, setPhone] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 599px)');
+    const on = () => setPhone(mq.matches);
+    on();
+    mq.addEventListener('change', on);
+    return () => mq.removeEventListener('change', on);
+  }, []);
+  return phone;
+}
+
+export default function VideoTutorial({id, src, poster, vertical, titulo}: Props): ReactNode {
   const videoId = (id ?? '').trim();
   const file = useBaseUrl((src ?? '').trim());
   const cover = useBaseUrl((poster ?? '').trim());
+  const tall = useBaseUrl((vertical ?? '').trim());
+  const phone = usePhone();
   if ((src ?? '').trim()) {
+    const useTall = phone && !!(vertical ?? '').trim();
+    const shown = useTall ? tall : file;
     return (
       <figure className="video-tutorial">
-        <video className="video-tutorial__video" controls preload="metadata" playsInline poster={poster ? cover : undefined}>
-          <source src={file} type="video/mp4" />
-          Tu navegador no puede mostrar este video. <a href={file}>Descárgalo aquí</a>.
+        <video
+          key={shown}
+          className={useTall ? 'video-tutorial__video video-tutorial__video--vertical' : 'video-tutorial__video'}
+          controls
+          preload="metadata"
+          playsInline
+          poster={poster && !useTall ? cover : undefined}>
+          <source src={shown} type="video/mp4" />
+          Tu navegador no puede mostrar este video. <a href={shown}>Descárgalo aquí</a>.
         </video>
-        <figcaption className="video-tutorial__caption">{titulo}</figcaption>
+        <figcaption className="video-tutorial__caption">
+          {titulo}
+          {(vertical ?? '').trim() ? (
+            <>
+              {' · '}
+              <a href={useTall ? file : tall} target="_blank" rel="noopener">
+                {useTall ? 'Ver en horizontal' : 'Versión para celular'}
+              </a>
+            </>
+          ) : null}
+        </figcaption>
       </figure>
     );
   }

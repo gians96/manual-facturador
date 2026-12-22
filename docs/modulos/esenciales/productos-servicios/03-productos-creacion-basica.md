@@ -2,7 +2,7 @@
 
 En esta área te mostraremos cómo crear productos de una manera sencilla. Sigue estos pasos para realizarlo:
 
-<VideoTutorial src="/videos/crear-producto.mp4" poster="/videos/crear-producto.jpg" titulo="Cómo crear un producto" />
+<VideoTutorial src="/videos/crear-producto.mp4" poster="/videos/crear-producto.jpg" vertical="/videos/vertical/crear-producto.mp4" titulo="Cómo crear un producto" />
 
 ## Crear producto
 

@@ -168,3 +168,37 @@ sección «Cuenta de prueba del manual en nubetec-app local (2026-12-18)».
   crédito y el reporte se grabaron en una empresa local en SUNAT demo (las de giro están en modo interno y no emiten).
 - Sin verificar: el despliegue, y que la pantalla de la nota de crédito sea igual en producción (se grabó con el
   servidor local).
+
+## Videos con zoom, pasos y versión vertical (2026-12-21)
+
+Pedido del dueño (2026-12-21): mejorar cómo se ven las transiciones de las acciones para que el cliente las siga.
+Se rehicieron los siete videos con un estándar nuevo, escrito en `interno/videos-pendientes.md`: portada y cierre,
+zoom suave a cada acción, cursor con onda en el clic, barra de subtítulo abajo con «Paso n de N», fundidos cortos y
+una versión vertical 9:16 para el celular.
+
+**Qué cambió**
+
+- Los cuatro videos del panel (producto, nota de crédito, reporte de ventas y usuarios), rehechos con el estándar nuevo (16:9 en `static/videos/`, 9:16 en
+  `static/videos/vertical/`), y su portada, que ahora es la del título.
+- `VideoTutorial` acepta `vertical`: en una pantalla de menos de 600 px reproduce esa versión (sin portada, que es
+  16:9) y debajo deja el enlace «Ver en horizontal» o «Versión para celular». CSS `.video-tutorial__video--vertical`
+  (9:16, alto máximo de 80 % de la pantalla).
+- `interno/videos-pendientes.md`: el estándar de grabación.
+
+**Cómo se verificó**
+
+- Cada video se revisó con una hoja de cuadros (ocho cuadros del 16:9 y cuatro del 9:16): textos, pasos, zoom y
+  que no se vea ninguna llave. En «Usuarios» se vio el token de la API de un usuario de prueba en la ventana de
+  edición y se volvió a grabar difuminado.
+- `bun run build` sin errores. La página de Yape, servida desde `build`, en 390×844 reproduce
+  `videos/vertical/pagar-con-yape.mp4` (1080×1920, 34,3 s) y en 1366×768 el 16:9 (1920×1080), con su enlace a la otra
+  versión.
+
+**Qué quedó sin verificar**
+
+- Las otras páginas con video se comprobaron solo por el build, no abiertas una por una.
+- Tablet (768 px) y modo oscuro: el reproductor es el del navegador; no se miraron.
+- Los videos de Loble siguen pendientes: hace falta la app instalada y control de la pantalla.
+
+Datos de prueba en la empresa demo local: una boleta más (BB01-5), su nota de crédito (BC01-3) y un producto «Galleta
+de chocolate 6 unid.» repetido.

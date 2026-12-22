@@ -7,6 +7,26 @@ Cada página de tarea tiene un `<VideoTutorial id="" titulo="…" />`. Mientras 
 «Video próximamente». Al subir el video a YouTube, se pega su id (lo que va después de `v=` en la URL) en esa
 página y se marca aquí como hecho.
 
+**Cómo se graban (estándar desde el 2026-12-21):** guiones de Playwright con el Edge instalado, sobre datos de prueba
+en local, grabados a 2560×1440 y montados después (Python con PIL y ffmpeg). Cada video lleva:
+
+1. **Portada** de 2 s con el título y el logo de NubeTec, y **cierre** de 2 s: «¿Dudas? Pregúntale al manual o
+   escríbenos por WhatsApp». Pasan a la imagen con un fundido.
+2. **Zoom suave** (1,6 a 2,2×, entrada y salida de 0,7 s) hacia donde ocurre cada acción, y vuelta a la vista completa
+   después del clic y al empezar cada paso.
+3. **Cursor resaltado** que se mueve con suavidad y una **onda** en cada clic; después de cada acción, una pausa de 1 a
+   1,5 s para que se vea el resultado.
+4. **Subtítulo en una barra fija abajo**, fuera de la pantalla grabada, con «Paso n de N» y un texto corto. Al cambiar,
+   el texto sale y entra con un fundido de 0,4 s.
+5. **Fundido corto** (medio segundo como máximo) al cambiar de página, en vez de un corte.
+6. Dos salidas: **16:9** (1920×1080) para el manual y **9:16** (1080×1920) para el celular y WhatsApp, recortada con el
+   mismo zoom. La vertical va en `static/videos/vertical/<nombre>.mp4` y se pasa en `vertical="…"`: en una pantalla de
+   menos de 600 px el manual reproduce esa, y debajo del video queda el enlace a la otra.
+
+H.264 sin sonido, de 2 a 3 MB por video. La portada (`poster`) es la del título. Sin voz por ahora. Lo que podría verse
+y es una llave (el token de la API de un usuario) se difumina en el guion. El grabador y los guiones quedaron fuera del
+repositorio (usan direcciones y cuentas de prueba locales); para rehacer un video hay que volver a escribir su guion.
+
 **Reglas para grabar**
 
 - Datos de prueba, nunca de un cliente: empresa demo, RUC de prueba, montos de ejemplo.

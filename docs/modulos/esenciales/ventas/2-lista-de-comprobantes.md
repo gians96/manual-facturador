@@ -131,7 +131,7 @@ Tu cliente también puede descargarlo él mismo, junto con el XML y el PDF, desd
 
 ## Emitir una nota de crédito
 
-<VideoTutorial src="/videos/nota-de-credito.mp4" poster="/videos/nota-de-credito.jpg" titulo="Cómo emitir una nota de crédito" />
+<VideoTutorial src="/videos/nota-de-credito.mp4" poster="/videos/nota-de-credito.jpg" vertical="/videos/vertical/nota-de-credito.mp4" titulo="Cómo emitir una nota de crédito" />
 
 1. En la lista, abre las opciones (**⋯**) del comprobante y elige **Nota**.
 2. La nota ya trae el comprobante afectado, el cliente y los productos.

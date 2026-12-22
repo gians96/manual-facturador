@@ -728,3 +728,11 @@ html.embed-mode article img {
   border-radius: 12px;
   background: #000;
 }
+/* En el celular se reproduce la versión 9:16: alta, pero sin pasar de la pantalla. */
+.video-tutorial__video--vertical {
+  aspect-ratio: 9 / 16;
+  max-height: 80vh;
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+}
