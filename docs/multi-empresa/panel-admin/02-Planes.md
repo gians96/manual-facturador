@@ -1,30 +1,52 @@
 # Planes
 
-Como reseller usted puede crear diferentes tipos de planes según conveniencia, podrá limitar el número de comprobantes o de usuarios por cada plan. Para esto seguimos los siguientes pasos:
+Como reseller puedes crear los planes que vendes y ponerle a cada uno su precio y sus límites: usuarios, comprobantes,
+sucursales, ventas al mes y mensajes de WhatsApp.
 
-Primero ingresamos a **Planes**.
+Entra a **Planes**. Cada plan se ve como una tarjeta con su precio y sus características. Para crear uno pulsa **Nuevo**,
+arriba a la derecha.
 
-1. Si desea crear un nuevo plan para un cliente lo que debe de hacer es dirigirse al módulo de planes.
-2. Estando una vez dentro del módulo de planes, en la parte superior derecha hacer click en el botón **Nuevo**.
+![Lista de planes](img/planes-lista.png)
 
-![alt text](img/crear_planes_1.png)
+## Crear un plan
 
-## Crear un nuevo plan
+El formulario tiene tres partes.
 
-Le aparecerá una ventana en donde podrá editar su nuevo plan,en las siguientes secciones:
+![Formulario «Nuevo plan»](img/planes-formulario.png)
 
-1. **Nombre:** Coloque el nombre de su preferencia.
-2. **Precio:** Asignar el precio que corresponda.
-3. **Límite de Usuarios:** Coloque cantidad; en caso que desee la opción ilimitada, solo tiene que seleccionarlo.
-4. **Límite de Documentos:** coloque cantidad; en caso que desee la opción ilimitada, solo tiene que seleccionarlo.
-5. **Limite de ventas mensual:** coloque cantidad; en caso que desee la opción ilimitada, solo tiene que seleccionarlo.
+### Datos del plan
 
-Por último presione **GUARDAR**.
+- **Nombre**, por ejemplo «Emprendedor».
+- **Precio al mes (S/)**.
+- **Días de prueba:** marca **Con prueba** y escribe los días gratis antes del primer cobro. Sin la marca, el plan no
+  tiene prueba.
 
-![Alt text](img/crear_planes_2.png)
+### Límites
 
-## Plan creado
+Escribe el tope de cada uno o marca **Ilimitado** para no poner tope.
 
-Y podrá observar que el nuevo **plan** se ha creado.
+- **Usuarios**.
+- **Comprobantes.** Con **Cuenta también las notas de venta**, las notas de venta suman al tope.
+- **Sucursales**.
+- **Ventas al mes (S/).** Suma solo comprobantes electrónicos; con **Cuenta también las notas de venta** suma ambos.
+- **Mensajes de WhatsApp por ciclo:** se reinicia en cada ciclo de facturación.
 
-![Alt text](img/crear_planes_3.png)
+### Giro de negocio (opcional)
+
+Elige el giro para que las empresas de este plan nazcan con sus módulos: punto de venta, market, ferretería,
+restaurante, farmacia, grifo, hotel, gimnasio, **Completo** (todos los módulos, sin giro) o **NRUS**. Al crear la
+empresa todavía se puede cambiar.
+
+:::note Plan NRUS
+Con **NRUS** (Nuevo RUS) la empresa emite solo boleta de venta electrónica y nota de venta (no factura), con **una
+sucursal** y hasta **S/ 8,000 al mes**: el formulario fija esos límites. Para enviar boletas a SUNAT en producción la
+empresa necesita su propio certificado digital (o un OSE/PSE); se carga al crear la empresa, en «Entorno del sistema».
+:::
+
+Pulsa **Guardar** y el plan aparece en la lista.
+
+## Planes administrados desde la plataforma de cobro
+
+Si tu instalación está conectada a una plataforma de cobro, esta puede cambiar el precio, los límites o eliminar un plan
+que ninguna empresa usa, siempre que le hayas dado ese permiso. Los cambios de límites rigen al instante para todas las
+empresas del plan. Ver [Integración con la plataforma de cobro](./11-Integracion-plataforma.md).
