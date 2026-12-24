@@ -114,6 +114,20 @@ manual viejo.
   su `AGENTS.md` trae la tabla de qué sección tocar. Aquí, lo de `pro-8` (pantallas, flujos, configuración, aviso de cobro y
   «Mi plan» en el panel, API) y después, siempre, `bun run build:llms` (§2b).
 
+## 4b. Qué cambió en pro-8 desde la última revisión
+
+El manual va a la par del código sin que nadie lo pida (§4). Para saber qué falta, en WSL:
+
+```bash
+git -C ~/proyectos/pro-8 log --no-merges $(awk '$1=="pro-8"{print $3}' interno/revisado-hasta.txt)..origin/gians96 \
+  -- "resources/**/*.vue" "resources/**/*.blade.php" "modules/**/*.vue" "modules/**/*.blade.php"
+```
+
+Son los commits que tocaron pantallas después de la marca `interno/revisado-hasta.txt` (`pro-8 origin/gians96
+<commit>`). Cada uno se documenta según la tabla de §4, con capturas reales y su video si la tarea lo tiene (estándar
+en `interno/videos-pendientes.md`); al terminar, la marca pasa al último commit revisado en el mismo commit del
+manual. En el equipo del dueño hay un script que hace esto al iniciar cada sesión.
+
 ## 5. Capturas de pantalla: siempre reales
 
 Una captura le dice al usuario «así se ve». Si no se ve así, le hace perder tiempo y desconfiar del
