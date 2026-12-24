@@ -67,6 +67,22 @@ function getIconForItem(item) {
 
     if (item.label.includes('Errores Sunat')) return <CircleX size={18} />;
 
+    // Apartados Loble y Pagos y planes
+    if (item.label === 'Primeros pasos') return <Sparkles size={18} />;
+    if (item.label === 'Caja') return <BadgeDollarSign size={18} />;
+    if (item.label === 'Vender') return <ShoppingCart size={18} />;
+    if (item.label.includes('Sin internet')) return <RotateCw size={18} />;
+    if (item.label === 'Tipos de negocio') return <Building size={18} />;
+    if (item.label === 'Impresión') return <Monitor size={18} />;
+    if (item.label === 'Mi plan y pagos') return <KeyRound size={18} />;
+    if (item.label === 'Empezar') return <UserRoundPlus size={18} />;
+    if (item.label === 'Cómo pagar') return <CreditCard size={18} />;
+    if (item.label.includes('Tu cuenta')) return <ClipboardPen size={18} />;
+    if (item.label === 'Planes') return <Tags size={18} />;
+    // Apartado Loble
+    if (item.label === 'Caja principal del local') return <Monitor size={18} />;
+    if (item.label === 'Mesas y pedidos') return <UtensilsCrossed size={18} />;
+
 
   }
   return null;

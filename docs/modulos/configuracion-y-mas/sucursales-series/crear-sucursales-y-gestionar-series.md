@@ -92,6 +92,30 @@ Al crear una empresa, su primer establecimiento ya trae estas series:
 
 Antes la guía de remisión no traía serie y no se podía emitir hasta registrarla a mano. Las empresas que ya existían recibieron con la actualización las series de guía que les faltaban, en cada establecimiento que no tenía ninguna de ese tipo (con el siguiente código libre: `TT02` para el segundo establecimiento, por ejemplo). Las que ya tenías no cambian. Retención, percepción y liquidación de compra se crean desde **Series** cuando las necesites.
 
+## Serie propia de cada usuario
+
+Si tu empresa trabaja con varias cajas o vende sin internet desde Loble, soporte puede encenderte la **serie propia
+de cada usuario**. Con ella:
+
+- **Cada usuario tiene su propia serie** para cada comprobante (por ejemplo `FF02`, `BB02` y `NV02` para un usuario y
+  `FF03`, `BB03` y `NV03` para otro). El sistema la crea solo la primera vez que ese usuario entra desde Loble.
+- **Solo su dueño emite con ella**, en Loble y también en la web. Las series que ya tenías siguen compartidas.
+- **Un usuario, un equipo.** Si el usuario entra en otro equipo, el anterior se cierra y la numeración sigue donde
+  iba.
+- **Con internet el número lo pone el sistema; sin internet lo pone Loble y es el definitivo.** Al volver la conexión
+  el sistema lo respeta y no lo cambia, por eso el ticket impreso sin internet ya es el comprobante real.
+- Las **guías de remisión** y las **retenciones** se emiten solo con internet.
+
+Para ver las series de un usuario entra a **Configuración y más › Usuarios**, pulsa **Editar** en el usuario y abre
+**Config. Documentos**. Arriba verás el **Equipo activo en Loble** (el último equipo donde entró) y sus **Series
+propias**.
+
+![Editar usuario, pestaña Config. Documentos: equipo activo en Loble, series propias y la serie de cada tipo de comprobante](img/serie-propia-usuario.png)
+
+*Datos de ejemplo.*
+
+Más detalle en el manual de Loble: [Numeración y series sin internet](https://manual.nube-tec.com/loble/sin-internet/numeracion-y-series).
+
 ## Series que acepta SUNAT
 
 Cada comprobante electrónico se emite con una serie de su tipo y con el formato que acepta SUNAT:

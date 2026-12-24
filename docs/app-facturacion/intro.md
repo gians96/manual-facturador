@@ -9,6 +9,10 @@ import DocsCards from '/src/components/global/DocsCards';
 
 # Manual de la Aplicación Móvil Facturador
 
+:::caution App antigua
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual.nube-tec.com/loble).
+:::
+
 <head>
   <title>App Móvil de Facturación Facturador - Facturalo Perú</title>
   <meta

@@ -2,6 +2,9 @@
 node_modules
 **/node_modules
 
+# Notas internas del equipo: no van a la imagen
+interno
+
 # Artefactos de build — se regeneran en la etapa de build
 build
 .docusaurus

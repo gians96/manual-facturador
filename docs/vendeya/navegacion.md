@@ -3,6 +3,10 @@ sidebar_position : 2
 ---
 # Navegación por la Interfaz
 
+:::caution Versión antigua
+Para vender desde el celular, la tablet o la computadora te recomendamos **Loble**, que trabaja también sin internet: [manual de Loble](https://manual.nube-tec.com/loble).
+:::
+
 La interfaz de VendeYa.pe está diseñada para ser intuitiva y fácil de usar, especialmente en entornos de venta rápida. A continuación, se describen los principales elementos de la interfaz:
 
 ### Pantalla Principal de Productos

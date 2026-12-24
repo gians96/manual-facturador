@@ -4,6 +4,10 @@ sidebar_position: 16
 
 # GRE Transportista
 
+:::caution App antigua
+Esta es la app Android anterior y ya no recibe novedades. Para vender desde el celular, la tablet o la computadora usa **Loble**: [manual de Loble](https://manual.nube-tec.com/loble).
+:::
+
 En esta guía te mostraremos cómo completar la **Guía de Remisión Transportista** en la **App Factúralo**. Sigue los pasos a continuación:
 
 ![img](img/guia_trasportista_0.jpeg)

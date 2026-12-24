@@ -2,6 +2,8 @@
 
 En este artículo te mostraremos como revisar los detalles de los siguientes documentos: Factura electrónica, Boleta de venta electrónica, Nota de crédito, Nota de débito, Nota de venta. Sigue estos pasos para realizarlo:
 
+<VideoTutorial src="/videos/reporte-de-ventas.mp4" poster="/videos/reporte-de-ventas.jpg" vertical="/videos/vertical/reporte-de-ventas.mp4" titulo="Cómo ver el reporte de ventas" />
+
 Ingresa al módulo de **Reportes** y luego en la subcategoría **Ventas**, selecciona **Documentos.**
 
 ![Alt text](img/Ventas_documentos_01.jpg)

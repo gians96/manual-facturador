@@ -4,6 +4,8 @@ En esta área te ayudaremos a crear la solicitud de orden de compra. Sigue estos
 
 Ingresa al módulo de **Compras** y luego selecciona la subcategoría **Órdenes de compra.**
 
+<VideoTutorial src="/videos/orden-compra.mp4" poster="/videos/orden-compra.jpg" vertical="/videos/vertical/orden-compra.mp4" titulo="Cómo hacer una orden de compra" />
+
 ## Crear orden de compra
 
 Selecciona el botón **Nuevo** que está en la parte superior derecha de la página.
@@ -77,14 +79,15 @@ El PDF de la orden muestra, por cada producto, el **V.UNIT** (valor unitario sin
 
 ![PDF de la orden de compra con las columnas V.UNIT sin IGV y P.UNIT con IGV, y los totales con OP. GRAVADAS e IGV](img/ordenes-de-compra-pdf.png)
 
-Finalmente para observar la **lista de órdenes de compra**, nos ubicamos nuevamente en listado.
+Finalmente, en **Compras › Ord. de compra** ves la **lista de órdenes de compra**, cada una con su fecha de emisión y vencimiento, proveedor, número, estado y totales, y la descargas en **PDF**.
 
-![Alt text](img/6_ordenes.png)
+![Listado de órdenes de compra](img/oc-listado.png)
 
-Contaremos con las siguientes opciones o botones de acción:
+Con el botón **⋮** de cada fila puedes:
 
-- **Editar:** Permite editar la orden de compra.
-- **Anular:** Permite anular la orden de compra.
-- **Opciones:** Permite descargar en formato A4.
-- **Generar Compra:** Cuando la orden de compra se confirma, se procederá a generar la compra, asimismo se creará un comprobante de pago.
+- **Editar** la orden, mientras no se haya convertido en compra ni esté anulada.
+- **Generar compra:** cuando llega la mercadería, crea la compra con los mismos productos, precios y proveedor. También solo mientras no se haya convertido en compra ni esté anulada.
+- **Anular** la orden, con la misma condición.
+- **Opciones:** imprimirla o descargarla otra vez.
+
 Para aprender a crear una nueva compra, te invitamos a leer el siguiente **[artículo](./01-nueva-compra.md)**.

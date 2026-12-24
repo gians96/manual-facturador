@@ -8,6 +8,10 @@ import DocsCards from '/src/components/global/DocsCards';
 
 # VendeYa.pe - Vende fácil, rápido y con facturación electrónica ⚡
 
+:::caution Versión antigua
+Para vender desde el celular, la tablet o la computadora te recomendamos **Loble**, que trabaja también sin internet: [manual de Loble](https://manual.nube-tec.com/loble).
+:::
+
 <head>
   <title>VendeYa.pe</title>
   <meta

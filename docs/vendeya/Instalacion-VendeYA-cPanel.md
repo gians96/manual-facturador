@@ -1,5 +1,9 @@
 # VendeYA en cPanel
 
+:::caution Versión antigua
+Para vender desde el celular, la tablet o la computadora te recomendamos **Loble**, que trabaja también sin internet: [manual de Loble](https://manual.nube-tec.com/loble).
+:::
+
 ## Requisitos Previos
 
 - ✅ **[Compilado VendeYa](https://git.buho.la/vendeya/compilado)** disponible

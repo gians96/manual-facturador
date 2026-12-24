@@ -4,6 +4,10 @@ En esta área te ayudaremos a configurar la información principal, banners y ta
 
 Sigue estos pasos para realizarlo:
 
+:::tip Tienda en línea nueva
+Si tu empresa ya tiene su tienda en línea nueva, su apariencia (plantilla, colores, portada, promociones) se elige en [Diseño de la tienda](./07-Diseno-de-la-tienda.md).
+:::
+
 ## Configuración
 
 Ingresa al módulo de **Configuracion y mas** y luego selecciona la subcategoría **Configuraciones Globales**. Ubicara la seccion de **Empresa** y seleccione la opcion de **Tienda Virtual/Restaurante**

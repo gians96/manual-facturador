@@ -1,0 +1,2 @@
+# repo rama commit-revisado (lo lee .workspace/check-manual.sh)
+pro-8 origin/gians96 5242fcc6e940642e86803e07a10883f1a6d03f07

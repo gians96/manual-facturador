@@ -33,6 +33,10 @@ dicen los títulos de esta pantalla y el listado de clientes.
 - **Emitir credencial**: se le pone un nombre y se marcan solo los permisos que la plataforma vaya a
   usar (los que pueden bloquear o cambiar planes y precios llevan el aviso *Disruptivo*). El valor se
   muestra **una sola vez**: se copia y se pega en la plataforma.
+- Los permisos sobre planes van por separado, para dar solo lo que la plataforma use: **cambiar el plan** de una
+  empresa, **cambiar el precio** de lista de un plan, **cambiar los límites** de un plan (usuarios, comprobantes,
+  sucursales y ventas; rige al instante para todas sus empresas) y **eliminar planes** que ninguna empresa usa (no se
+  puede deshacer).
 - **Eliminar empresas** es el permiso más delicado y viene apagado: deja que la plataforma borre una
   empresa que ella misma creó, que esté **bloqueada** y que **nunca haya vendido**. En cualquier otro
   caso el sistema se niega, y antes de borrar guarda un respaldo de su base.

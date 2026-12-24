@@ -30,8 +30,13 @@ RUN bun install --frozen-lockfile
 
 # 2) Resto del proyecto y build de producción
 #    (onBrokenLinks: "throw" hará fallar el build si hay enlaces rotos)
+#    y el archivo del agente de soporte (llms.txt y llms-full.txt), regenerado
+#    en cada despliegue desde las páginas públicas del build.
 COPY . .
-RUN npm run build
+# Pregúntale al manual: dirección de la API de NubeTec con /api (en Dokploy, «Build Args»). Vacía = sin botón.
+ARG DOCS_CHAT_URL=""
+ENV DOCS_CHAT_URL=$DOCS_CHAT_URL
+RUN npm run build && node scripts/llms.mjs
 
 ##############################################
 # Etapa 2 — Servir con nginx (imagen final liviana; 1.30.7 corrige CVE-2026-123007/123633)
