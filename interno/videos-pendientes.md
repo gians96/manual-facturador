@@ -273,4 +273,4 @@ Formato: **[segundos] lo que se ve** — lo que se dice.
 | Reporte de ventas | `modulos/Complementarios/reportes/r-ventas/09-Ventas-Documentos.md` | Grabado (2026-12-21) |
 | Usuarios y series | `modulos/configuracion-y-mas/usuarios/agregar-usuarios-a-mi-sistema.md` | Grabado (2026-12-21) |
 | Cómo hacer una orden de compra | `modulos/esenciales/compras/03-Ordenes-de-compra.md` | Grabado (2026-12-24): proveedor desde SUNAT, crédito a 30 días, «Precio incluye IGV» |
-| Diseño de la tienda | `modulos/Complementarios/tienda-virtual/` | Pendiente |
+| Diseño de la tienda | `modulos/Complementarios/tienda-virtual/07-Diseno-de-la-tienda.md` | Pendiente: la vista previa necesita la tienda en línea corriendo en local |
