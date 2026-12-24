@@ -263,3 +263,14 @@ Formato: **[segundos] lo que se ve** — lo que se dice.
 - **[10–35] Subir: pagas la diferencia por los días que faltan** — «Si subes, pagas hoy solo la diferencia por los días que faltan.»
 - **[35–55] Bajar: rige desde tu próxima fecha** — «Si bajas, sigues con tu plan hasta tu próxima fecha.»
 - **[55–80] ¿Cómo quieres pagar? Mensual o anual y cuánto ahorras** — «Y si tu plan lo ofrece, paga el año y ahorra.»
+
+## Panel de administración (este manual)
+
+| Video | Página | Estado |
+|---|---|---|
+| Cómo crear un producto | `modulos/esenciales/productos-servicios/03-productos-creacion-basica.md` | Grabado (2026-12-21) |
+| Cómo emitir una nota de crédito | `modulos/esenciales/ventas/2-lista-de-comprobantes.md` | Grabado (2026-12-21) |
+| Reporte de ventas | `modulos/Complementarios/reportes/r-ventas/09-Ventas-Documentos.md` | Grabado (2026-12-21) |
+| Usuarios y series | `modulos/configuracion-y-mas/usuarios/agregar-usuarios-a-mi-sistema.md` | Grabado (2026-12-21) |
+| Cómo hacer una orden de compra | `modulos/esenciales/compras/03-Ordenes-de-compra.md` | Grabado (2026-12-24): proveedor desde SUNAT, crédito a 30 días, «Precio incluye IGV» |
+| Diseño de la tienda | `modulos/Complementarios/tienda-virtual/` | Pendiente |

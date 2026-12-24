@@ -1,6 +1,6 @@
 # Manual de NubeTec
 
-> Manual oficial para clientes: el Facturador (sistema de facturación electrónica), Loble (el punto de venta) y los pagos y planes de NubeTec. En textos para el cliente, el servidor se llama «la nube» y la web de gestión, «Panel de administración».
+> Manual oficial para clientes del Facturador (sistema de facturación electrónica, el «Panel de administración» en la web). Loble (el punto de venta) y los pagos y planes de NubeTec están en otro manual: https://manual.nube-tec.com/llms-full.txt
 
 ## Facturador
 
@@ -172,7 +172,7 @@ Sistema de facturación electrónica: módulos, configuración, SUNAT y guías.
 - [¿Cómo elegir un cliente por defecto?](https://manual-facturador.nube-tec.com/modulos/esenciales/clientes/cliente-por-defecto): En este apartado aprenderás a configurar un cliente por defecto para agilizar la creación de comprobantes en el módulo de Ventas. De esta manera, al generar un Nuevo Comprobante, el cliente configurado se cargará automáticamente.
 - [Nueva compra](https://manual-facturador.nube-tec.com/modulos/esenciales/compras/nueva-compra): En esta artículo te ayudaremos a ingresar las compras realizadas. Sigue estos pasos para realizarlo:
 - [Lista de compras](https://manual-facturador.nube-tec.com/modulos/esenciales/compras/Lista-de-compras-Acciones): En este artículo podrás conocer cómo gestionar la lista de compras y otras funciones importantes. Sigue estos pasos para realizarlo:
-- [Órdenes de compra](https://manual-facturador.nube-tec.com/modulos/esenciales/compras/Ordenes-de-compra): En esta área te ayudaremos a crear la solicitud de orden de compra. Sigue estos pasos:
+- [Órdenes de compra](https://manual-facturador.nube-tec.com/modulos/esenciales/compras/Ordenes-de-compra): La orden de compra es el pedido que le envías a tu proveedor antes de comprar. Cuando llega la mercadería, la conviertes en compra sin volver a escribir nada.
 - [Gastos diversos](https://manual-facturador.nube-tec.com/modulos/esenciales/compras/Gastos-diversos): En esta área te ayudaremos a ingresar tus gastos diversos. Sigue estos pasos para realizarlo:
 - [Proveedores: Creación individual](https://manual-facturador.nube-tec.com/modulos/esenciales/compras/Proveedores-creacion-individual): En esta área te ayudaremos a crear proveedores de manera individual. Sigue estos pasos para realizarlo:
 - [Proveedores: Importación masiva](https://manual-facturador.nube-tec.com/modulos/esenciales/compras/Proveedores-importacion-masiva): En esta área te ayudaremos a crear proveedores de manera masiva. Sigue estos pasos para realizarlo:
