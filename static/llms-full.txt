@@ -1,6 +1,6 @@
 # Manual de NubeTec — texto completo
 
-Generado el 2026-12-24 desde https://manual-facturador.nube-tec.com. Cada página empieza con «# Título» y su URL.
+Generado el 2026-12-25 desde https://manual-facturador.nube-tec.com. Cada página empieza con «# Título» y su URL.
 
 === Facturador ===
 
@@ -7768,15 +7768,36 @@ mostrarlos. Si ya habías publicado antes, **Descartar** vuelve a lo publicado.
 # Inventarios
 URL: https://manual-facturador.nube-tec.com/modulos/configuracion-y-mas/configuracion-globales/Avanzado/inventarios
 
-En este artículo te enseñaremos a realizar configuraciones previas acerca de Inventarios. Sigue estos pasos para realizarlo:
+Aquí eliges cómo cuida tu sistema el stock al vender.
 
-Ingresa al módulo de **Configuración y más**, y luego en **Inventarios** selecciona la subcategoría **Inventarios**.
+Entra a **Configuración y más** y, en **Inventarios**, elige la subcategoría **Inventarios**.
 
-Las siguientes configuraciónes:
+| Opción | Qué hace |
+|---|---|
+| **Venta con restricción de stock** | Encendida, no deja vender más de lo que hay. Apagada, se puede vender sin stock y queda en negativo |
+| **Generar automáticamente código interno del producto** | Pone el código interno al crear el producto |
+| **Revisión de inventario** | Activa la revisión del inventario con escaneo o registro manual, en el módulo Inventario |
+| **Regularizar stock** | Vuelve a calcular el stock de todos los productos con los movimientos del kardex. Úsalo si el stock que ves no cuadra |
 
-* **Venta con restricción de stock:** Valida el stock de los productos al finalizar la transacción, no te deja vender los productos que cuenten con stock mínimo.
-* **Generar automáticamente código interno del producto:** Al seleccionar genera el código interno de manera automática .
-* **Revisión de inventario:** Revisión del inventario del sistema con el escaneado/registrado de forma manual - Disponible en módulo Inventario.
+## Venta con restricción de stock
+
+**Enciéndela** si cuidas tu inventario: farmacia, ferretería, market. **Déjala apagada** si vendes servicios o platos, o si no
+cuentas cada unidad.
+
+### Varios vendedores a la vez
+
+- Con la restricción encendida, si dos personas venden la última unidad al mismo tiempo, **se la lleva la primera que emite**. La otra
+  ve **«El producto … no tiene suficiente stock!»** y no se emite nada.
+- En el **punto de venta del Panel**, el sistema comprueba el stock al agregar el producto y otra vez al emitir. El número en
+  pantalla no se mueve solo: vuelve a buscar el producto para verlo al día.
+- En **Loble**, el stock de los demás equipos se actualiza en segundos con la restricción encendida, y cada 5 minutos como máximo si
+  está apagada. Los precios y los productos nuevos llegan siempre al momento. Ver
+  [El stock con varias cajas](https://manual.nube-tec.com/loble/vender/el-stock-con-varias-cajas).
+
+### Ventas hechas sin internet
+
+Una venta que Loble hizo sin internet **siempre se registra** al volver la conexión, aunque ya no haya stock: el cliente ya se
+llevó el producto. El stock queda en negativo y lo corriges en el módulo **Inventario**.
 
 ---
 
@@ -9866,50 +9887,76 @@ Para que la importación sea exitosa, los productos detallados en la factura XML
 # Órdenes de compra
 URL: https://manual-facturador.nube-tec.com/modulos/esenciales/compras/Ordenes-de-compra
 
-# Órdenes de compra
+En esta área te ayudaremos a crear la solicitud de orden de compra. Sigue estos pasos:
 
-La orden de compra es el pedido que le envías a tu proveedor antes de comprar. Cuando llega la mercadería, la conviertes en compra sin volver a escribir nada.
+Ingresa al módulo de **Compras** y luego selecciona la subcategoría **Órdenes de compra.**
 
-Entra a **Compras › Ord. de compra** y pulsa **Crear**.
-## 1. Proveedor, forma de pago y adjunto
+## Crear orden de compra
 
+Selecciona el botón **Nuevo** que está en la parte superior derecha de la página.
 
+Se encontrará el formulario de la solicitud de orden compra y se completarán los siguientes datos.
 
-- **Proveedor:** escribe su **RUC, DNI o nombre**. Si ya lo tienes registrado, aparece en la lista. Si es nuevo y escribiste su RUC o DNI completo, la lista te ofrece **Registrar proveedor · SUNAT** con su razón social y su estado: un clic y queda creado. Con el ícono de la persona lo registras a mano.
-- **Fec. Emisión** y **Fec. Vencimiento:** la emisión es hoy. El vencimiento se calcula solo según la forma de pago: con **Factura a 30 días** (o 60, 90…) queda a esos días desde la emisión. Puedes cambiar ambas.
-- **Forma de pago:** efectivo, tarjeta, transferencia o crédito a días.
-- **Adjunto (opcional):** la cotización del proveedor u otro archivo (PDF o imagen) que quieras guardar con la orden.
+## Orden de Compra  
 
-## 2. Agregar los productos
+### 1. Datos del proveedor  
 
-Pulsa **+ Agregar Producto**.
+- **Proveedor:** Escribe el **RUC**, el **DNI** o parte del **nombre** del proveedor. `[1]`
+  - Con un nombre o parte del número, busca entre tus proveedores.
+  - Con un RUC (11 dígitos) o DNI (8) que todavía no es tu proveedor, lo consulta en SUNAT o RENIEC y ofrece **Registrar proveedor** con su razón social, estado y condición. Al elegirlo queda registrado (con dirección y ubigeo) y seleccionado en la orden. Si el contribuyente no está ACTIVO, no se puede registrar.
+  - Si el RUC no es válido (los dígitos no cuadran) o la consulta no responde, aparece **Registrar proveedor a mano**, que abre el formulario de nuevo proveedor.
 
+  
 
+- **Fec Emisión:** Es la fecha en la que se expide un documento. `[2]`  
+- **Fec Vencimiento:** Es la fecha en la que vence el pago al proveedor. Se calcula sola a partir de la fecha de emisión y la forma de pago, y puedes cambiarla. `[3]`  
+- **Forma de pago:** Selecciona cómo le pagarás al proveedor. Si es a crédito («Factura a 30 días», «Factura a 60 días», «Factura a 90 días»), el vencimiento pasa a ser la fecha de emisión más esos días; la fecha de emisión no cambia. Sin días de crédito (por ejemplo «Efectivo»), el vencimiento queda a 15 días de la emisión. `[4]`  
+- **Moneda:** Selecciona el tipo de moneda en dólares americanos o Soles. `[5]`  
+- **Tipo de cambio:** Es el tipo de cambio del día, extraído de SUNAT. `[6]`  
+- **Adjunto (opcional):** Pulsa **Adjuntar archivo** para guardar junto con la orden la cotización o proforma del proveedor. Acepta un solo archivo, PDF o imagen (JPG, PNG, WEBP, GIF o SVG); el **?** al lado del título lo recuerda. Una vez subido, en su lugar aparece el nombre del archivo, y puedes quitarlo para elegir otro. `[7]`  
 
-1. **Producto/Servicio:** búscalo por nombre o código. Si no existe, el **+** junto al título lo crea.
-2. **Cantidad** y **Precio Unitario:** al elegir el producto se pone su último precio de compra; cámbialo por el que te da el proveedor.
-3. **Precio incluye IGV:** déjala marcada si el precio que escribiste ya trae el IGV. Si el proveedor te dio el precio **sin IGV**, desmárcala. A la derecha ves siempre el **valor sin IGV**, el **IGV (18 %)** y el **precio con IGV**, para que compruebes la cuenta antes de agregarlo.
-4. **Almacén de destino:** dónde entrará la mercadería.
-5. Pulsa **Agregar**. El diálogo queda abierto y limpio para el siguiente producto, y recuerda lo que elegiste a mano en «Precio incluye IGV» para los siguientes productos de esa orden. Cuando termines, pulsa **Cerrar**.
+Otros plazos de crédito:
+Si necesitas otro plazo (por ejemplo 45 días), créalo en **Configuración y más → Métodos de pago - ingreso / gastos** con el **Número de días** que corresponda. Aparecerá en **Forma de pago** y calculará el vencimiento de la misma manera.
 
-## 3. Revisar y generar
+### 2. Agregar producto  
 
+Posteriormente, selecciona el botón **Agregar producto** para encontrar el formulario de **Agregar producto o servicio.** `[8]`
 
+Se deben añadir los siguientes campos:
 
-Cada línea muestra el valor y el precio unitario sin y con IGV, el subtotal, el IGV y el total. Abajo están las operaciones gravadas, el IGV y el **Total compras**.
+- **Producto/Servicio:** Selecciona el producto creado previamente,si no está creado, seleccione [+Nuevo]. Al pasar el cursor por un producto de la lista verás su **Precio de compra** (y si incluye IGV) y su **Precio de venta**; la orden usa el de compra.
+- **Cantidad:** Ingresa la cantidad de producto/servicio.
+- **Afectación Igv:** Toma la afectación de compra del producto. Para cambiarla, marca **Editar**. Este campo solo aparece si la empresa tiene más de una afectación activa (**Configuración y más → Listado de afectación por producto**); con una sola, el diálogo no lo muestra y se usa esa.
+- **Precio unitario:** El precio de una unidad, tal como viene en la factura del proveedor. Se llena con el **precio de compra** del producto (no con el de venta). Si el producto no tiene precio de compra registrado, el campo queda vacío y no se puede agregar hasta escribirlo: una línea en 0.00 no suma nada a la orden.
 
-Pulsa **Generar**. Aparece la orden registrada (por ejemplo **OC-1**) con las opciones de imprimirla, ir al listado o hacer otra.
+  
+- **Precio incluye IGV:** Indica si el precio que escribiste ya trae el IGV. Arranca como está configurado el producto.
+  - **Marcado:** el precio ya incluye el IGV. Por ejemplo, 10.00 se registra como 8.47 + 1.53 de IGV = 10.00.
+  - **Desmarcado:** el precio es sin IGV y la orden se lo suma. Por ejemplo, 10.00 se registra como 10.00 + 1.80 de IGV = 11.80.
 
-## 4. El listado
+  En la misma franja verás el desglose de una unidad (valor sin IGV, IGV y precio con IGV) para comprobarlo antes de agregar. Si cambias la casilla, los siguientes productos de la misma orden arrancan igual, porque una factura suele venir toda con IGV o toda sin IGV. La casilla no aparece en productos exonerados o inafectos.
+- **Almacén destino:** Es la ubicación del producto/servicio.
 
+Después selecciona el botón **Agregar**, donde visualizará la descripción de la orden de compra.
 
+Cada línea de la tabla muestra el **V. unit.** (valor unitario sin IGV), el **P. unit.** (precio unitario con IGV), el **Subtotal** sin IGV, el **IGV** y el **Total** de la línea. Las columnas **Descuento** y **Cargo** aparecen solo si alguna línea los tiene. Debajo, el resumen suma las operaciones gravadas (y las exoneradas o inafectas, si hay), el **IGV** y el **Total compras**.
 
-En **Compras › Ord. de compra** ves cada orden con su fecha de emisión y vencimiento, proveedor, número, estado y totales, y la descargas en **PDF**. Con el botón **⋮** de cada fila puedes:
+Asimismo, completados estos pasos, proceda a seleccionar el botón **Generar** y se creará la orden de compra.
 
-- **Editar** la orden mientras no se haya convertido en compra.
+Por consiguiente, aparecerá una ventana de la orden de compra registrada, donde tendrá la opción de **imprimir** en formato A4, **ir al listado** o crear una nueva **Orden de compra**.
+
+El PDF de la orden muestra, por cada producto, el **V.UNIT** (valor unitario sin IGV) y el **P.UNIT** (precio unitario con IGV). Abajo van los totales por tipo de operación (gravadas, exoneradas, inafectas), el **IGV** y el **TOTAL A PAGAR**. La forma de pago sale en **T. Pago**.
+
+Finalmente, en **Compras › Ord. de compra** ves la **lista de órdenes de compra**, cada una con su fecha de emisión y vencimiento, proveedor, número, estado y totales, y la descargas en **PDF**.
+
+Con el botón **⋮** de cada fila puedes:
+
+- **Editar** la orden, mientras no se haya convertido en compra ni esté anulada.
+- **Generar compra:** cuando llega la mercadería, crea la compra con los mismos productos, precios y proveedor. También solo mientras no se haya convertido en compra ni esté anulada.
+- **Anular** la orden, con la misma condición.
 - **Opciones:** imprimirla o descargarla otra vez.
-- **Anular** la orden.
-- **Generar compra:** cuando llega la mercadería, crea la compra con los mismos productos, precios y proveedor. Para el resto del registro de la compra lee [Nueva compra](https://manual-facturador.nube-tec.com/modulos/esenciales/compras/nueva-compra).
+
+Para aprender a crear una nueva compra, te invitamos a leer el siguiente **[artículo](https://manual-facturador.nube-tec.com/modulos/esenciales/compras/nueva-compra)**.
 
 ---
 
