@@ -16208,47 +16208,52 @@ Finalmente presione en el botón **GUARDAR**.
 # Actualización
 URL: https://manual-facturador.nube-tec.com/multi-empresa/panel-admin/Actualizacion
 
-Para tener la última versión del facturador con nuevos módulos y corrección de fixtures, se debe realizar el proceso de actualización. Recuerda realizar este proceso de manera periódica, siguiendo estos pasos:
-
-Puedes cerrar la página sin miedo:
-La actualización la ejecuta el servidor, no el navegador. Si recargas o cierras la pestaña y
-vuelves, **la barra sigue donde iba**. Y mientras una está en curso no se puede lanzar otra
-encima: el botón se bloquea.
-
-Durante el proceso el sitio puede quedar unos segundos sin responder, porque se reinician los
-servicios. Es normal y necesario: sin ese reinicio el código nuevo no llega a aplicarse.
+Desde aquí pones tu sistema en la última versión: primero ves qué cambios van a entrar y después
+los aplicas. Hazlo de manera periódica, en un momento de poca venta.
 
 Antes de la primera vez hay que preparar el servidor:
-El botón no funciona en una instalación recién hecha: hacen falta dos cosas, una sola vez.
+Hacen falta dos cosas, una sola vez:
 
 1. **El ejecutor**, que es quien recoge lo que encargas desde el panel.
-2. **Las credenciales de git para `root`**, que es el usuario que ejecuta la actualización —no
-   el tuyo. Que a ti te funcione un `git pull` a mano no significa que funcione desde aquí.
+2. **Las credenciales de git para `root`**, que es el usuario que consulta y actualiza, no el
+   tuyo. Que a ti te funcione un `git pull` a mano no significa que funcione desde aquí.
 
-El botón **Ayuda** de esta pantalla abre un panel lateral con los comandos exactos, ya con la
-ruta de tu instalación, y con pestañas para **Local** y **Producción**. El detalle técnico
-está en [Servicios operativos](https://manual-facturador.nube-tec.com/devs/operacion/servicios-operativos).
+El botón **Ayuda** de esta pantalla trae los comandos exactos, ya con la ruta de tu instalación.
+El detalle técnico está en [Servicios operativos](https://manual-facturador.nube-tec.com/devs/operacion/servicios-operativos).
 
-No hace falta hacer `git pull` a mano antes:
-El proceso descarga los cambios por sí mismo. Hacerlo antes solo significa teclear el token
-dos veces.
+## 1. Mira qué va a entrar
 
-Se hace una copia antes de empezar:
-El proceso guarda un respaldo completo de la base de datos antes de tocar nada, por si hubiera
-que volver atrás. Se conservan los últimos; los antiguos se borran solos para no llenar el
-disco.
+Pulsa **Ver qué va a entrar**. El servidor consulta el repositorio, en menos de un minuto, y muestra
+la lista de cambios pendientes. **No aplica nada.**
 
-## Secciones actualización
+- Si dice **El servidor está al día**, no hay nada que actualizar.
+- Si avisa de **cambios en las bases de datos**, la actualización puede tardar más.
+- Si avisa de **archivos editados en el servidor**, resuélvelo antes: la actualización se detendría.
 
-Iniciamos entrando a nuestro sistema Administrador donde visualizaremos el módulo de Actualización.
+## 2. Actualiza
 
-Están disponibles las siguientes funcionalidades:
+Pulsa **Iniciar actualización** y confirma. Verás el paso en el que va y la **salida en vivo**.
 
-1. Pulsa **Iniciar actualización**. Verás una **barra de progreso** con el paso en el que va
-   (descarga, dependencias, migraciones, reinicio de servicios…).
-2. Antes de decidir, **Ver qué va a entrar** lista los cambios pendientes.
+- Antes de tocar nada se guarda una **copia completa de la base de datos**. Se conservan las últimas.
+- **Puedes cerrar la página.** La actualización la ejecuta el servidor: al volver, sigue donde iba.
+- Al final se reinician los servicios y el sistema puede dejar de responder unos segundos. Es normal.
 
-3. En la sección **Changelog** se observará los cambios y mejoras realizadas en cada actualización.
+## 3. Revisa la salida
+
+Al terminar, la salida queda guardada en la misma pantalla, con el resultado: **Completada** o
+**Falló**. Si hay varias, elige cuál ver. **Copiar** sirve para enviarla a soporte.
+
+Actualizaciones hechas por consola:
+Las que se lanzan desde la consola del servidor no aparecen en esta lista.
+
+## Si algo falla
+
+| Mensaje | Qué hacer |
+|---|---|
+| **El ejecutor del servidor no responde** | Abre **Ayuda → Si algo falla** y comprueba el servicio |
+| **El servidor no pudo entrar al repositorio** | Faltan las credenciales de `root` o el token venció: **Ayuda → Preparar**, paso 2 |
+| **El servidor no pudo conectarse al repositorio** | Revisa la salida a internet del servidor y vuelve a consultar |
+| **Falló** | Lee las últimas líneas de la salida: ahí está el motivo |
 
 ---
 
