@@ -31,10 +31,20 @@ Escribe el tope de cada uno o marca **Ilimitado** para no poner tope.
 - **Ventas al mes (S/).** Suma solo comprobantes electrónicos; con **Cuenta también las notas de venta** suma ambos.
 - **Mensajes de WhatsApp por ciclo:** se reinicia en cada ciclo de facturación.
 
+### Qué pasa al llegar al tope de usuarios o sucursales
+
+- **Las empresas que se crean desde la plataforma de cobro** nacen con el tope encendido: no pueden crear ni reactivar otro
+  usuario, ni abrir otra sucursal, hasta ampliar su plan. El aviso dice cuánto incluye y trae el botón **Ampliar mi plan**.
+- **Las que creas tú en este panel** nacen sin tope. Para ponérselo, enciende **Limitar Usuarios** en la lista de clientes.
+- Cuentan todos los usuarios **activos**, también mozos y cajeros. Desactivar a uno libera su lugar.
+- Lo que la empresa compró aparte se suma al tope de su plan.
+
+Tu cliente lo ve así: [Si llegas al límite de usuarios](../../modulos/configuracion-y-mas/usuarios/agregar-usuarios-a-mi-sistema.md#si-llegas-al-límite-de-usuarios-de-tu-plan).
+
 ### Giro de negocio (opcional)
 
 Elige el giro para que las empresas de este plan nazcan con sus módulos: punto de venta, market, ferretería,
-restaurante, farmacia, grifo, hotel, gimnasio, **Completo** (todos los módulos, sin giro) o **NRUS**. Al crear la
+restaurante, farmacia, grifo, hotel, gimnasio, encomiendas, **Completo** (todos los módulos, sin giro) o **NRUS**. Al crear la
 empresa todavía se puede cambiar.
 
 :::note Plan NRUS

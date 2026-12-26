@@ -1,6 +1,6 @@
 # Manual de NubeTec — texto completo
 
-Generado el 2026-12-25 desde https://manual-facturador.nube-tec.com. Cada página empieza con «# Título» y su URL.
+Generado el 2026-12-26 desde https://manual-facturador.nube-tec.com. Cada página empieza con «# Título» y su URL.
 
 === Facturador ===
 
@@ -9237,7 +9237,7 @@ Ingresa al módulo de **Configuración y más** luego selecciona la subcategorí
 
 ## Nuevo establecimiento
 
-En la parte superior derecha selecciona el botón **Nuevo**.
+En la parte superior derecha selecciona el botón **Nuevo**. Si al guardar sale **Llegaste al límite de tu plan**, tu plan ya usa todas las sucursales que incluye: [cómo ampliarlo](https://manual-facturador.nube-tec.com/modulos/configuracion-y-mas/usuarios/agregar-usuarios-a-mi-sistema#si-llegas-al-límite-de-usuarios-de-tu-plan).
 
 Aparecerá el formulario para llenar los datos del **Nuevo Establecimiento**.
 
@@ -9409,6 +9409,14 @@ importante:
 Una vez que creas un usuario, el correo de acceso ya no se puede cambiar. Si el usuario no ha hecho ningún tipo de movimiento, como compras o ventas, puedes eliminarlo. Pero, si ya tiene movimientos registrados, no te preocupes, ¡se puede inhabilitar!
 
 Inhabilitar a un usuario es súper útil cuando ya no necesita acceder al sistema, pero no puedes eliminarlo porque tiene historial de transacciones. Así, el usuario no podrá acceder ni hacer nada, pero sus datos (como ventas o compras) seguirán guardados. Si más adelante necesita volver a acceder, lo puedes habilitar otra vez sin problemas.
+
+## Si llegas al límite de usuarios de tu plan
+
+Al guardar puede salir **Llegaste al límite de tu plan**: tu plan ya usa todos los usuarios que incluye. Con las sucursales pasa igual.
+
+- **Ampliar mi plan** abre tu cuenta para sumar los que te falten. Si no ves el botón, pídele la ampliación a tu proveedor.
+- ¿Alguien ya no trabaja contigo? **Inhabilítalo**: deja de contar y puedes crear a otro. Sus ventas se conservan.
+- Cuentan todos los usuarios habilitados, también los mozos y cajeros que entran con PIN.
 
 ---
 
@@ -15468,14 +15476,24 @@ Todos traen ventas, compras, inventario, finanzas, contabilidad, reportes y conf
 | **Farmacia** | El módulo Farmacia y los [nombres de farmacia](https://manual-facturador.nube-tec.com/modulos/rubros/farmacia/Configuraci%C3%B3n-Previa) en los productos |
 | **Grifo** | Placas en la venta, la categoría **Combustibles** y la unidad Galón |
 | **Hotel** | El módulo Hoteles |
+| **Ferretería** | Venta por metros, kilos, cajas y cientos |
+| **Encomiendas** | Órdenes, viajes y entregas de paquetes entre agencias, desde la app |
 | **Gimnasio** | La categoría **Membresías** y el menú [Gimnasio](https://manual-facturador.nube-tec.com/modulos/rubros/gimnasio/empezar): socios, ingresos, planes y avisos por WhatsApp |
 
-Con **Restaurante** u **Hotel** aparece además:
+### Si el cliente tiene más de un negocio
 
-- **Incluye restaurante** (solo con Hotel): para el hotel que tiene restaurante propio. Suma el módulo Restaurante, sus mesas y el administrador del restaurante, igual que el giro Restaurante.
+Un market que también es botica, o una bodega con comida para llevar, van en **un solo sistema**. Al elegir el giro principal salen debajo las casillas **Incluye…** con los que se le pueden sumar: marque los que tenga y la cuenta nace con las funciones de todos.
+
+- Market, ferretería, restaurante, farmacia, grifo y gimnasio se juntan entre sí. A **Punto de venta** se le suma cualquiera de ellos.
+- A **Hotel** solo se le suma restaurante.
+- **Encomiendas** va sola.
+
+Según el giro aparece además:
+
+- **Incluye restaurante**: suma el módulo Restaurante, sus mesas y el administrador del restaurante, igual que el giro Restaurante. Sirve para el hotel con restaurante propio o el market que vende comida.
 - **Sujeto al IGV - Ley 31556**: la sucursal nace con el [IGV reducido](https://manual-facturador.nube-tec.com/guias-adicionales/Facturacion/Activar-el-IGV-para-turisticos). Márquelo solo si la empresa cumple los requisitos de SUNAT; se puede cambiar después en la sucursal.
 
-**Completo** marca todos los módulos y **NRUS**, los de ese régimen; ninguno de los dos activa un giro. Para cambiar el giro más adelante, edite al cliente y elija otro (o marque o desmarque **Incluye restaurante**): se enciende lo nuevo y se apaga lo que ya no usa.
+**Completo** marca todos los módulos y **NRUS**, los de ese régimen; ninguno de los dos activa un giro. Para cambiar el giro más adelante, edite al cliente y elija otro (o marque o desmarque las casillas **Incluye…**): se enciende lo nuevo y se apaga lo que ya no usa.
 
 ## Módulos
 
@@ -16006,10 +16024,20 @@ Escribe el tope de cada uno o marca **Ilimitado** para no poner tope.
 - **Ventas al mes (S/).** Suma solo comprobantes electrónicos; con **Cuenta también las notas de venta** suma ambos.
 - **Mensajes de WhatsApp por ciclo:** se reinicia en cada ciclo de facturación.
 
+### Qué pasa al llegar al tope de usuarios o sucursales
+
+- **Las empresas que se crean desde la plataforma de cobro** nacen con el tope encendido: no pueden crear ni reactivar otro
+  usuario, ni abrir otra sucursal, hasta ampliar su plan. El aviso dice cuánto incluye y trae el botón **Ampliar mi plan**.
+- **Las que creas tú en este panel** nacen sin tope. Para ponérselo, enciende **Limitar Usuarios** en la lista de clientes.
+- Cuentan todos los usuarios **activos**, también mozos y cajeros. Desactivar a uno libera su lugar.
+- Lo que la empresa compró aparte se suma al tope de su plan.
+
+Tu cliente lo ve así: [Si llegas al límite de usuarios](https://manual-facturador.nube-tec.com/modulos/configuracion-y-mas/usuarios/agregar-usuarios-a-mi-sistema#si-llegas-al-límite-de-usuarios-de-tu-plan).
+
 ### Giro de negocio (opcional)
 
 Elige el giro para que las empresas de este plan nazcan con sus módulos: punto de venta, market, ferretería,
-restaurante, farmacia, grifo, hotel, gimnasio, **Completo** (todos los módulos, sin giro) o **NRUS**. Al crear la
+restaurante, farmacia, grifo, hotel, gimnasio, encomiendas, **Completo** (todos los módulos, sin giro) o **NRUS**. Al crear la
 empresa todavía se puede cambiar.
 
 Plan NRUS:

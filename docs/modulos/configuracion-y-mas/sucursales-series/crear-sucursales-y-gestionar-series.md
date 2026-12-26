@@ -13,7 +13,7 @@ Ingresa al módulo de **Configuración y más** luego selecciona la subcategorí
 
 ## Nuevo establecimiento
 
-En la parte superior derecha selecciona el botón **Nuevo**.
+En la parte superior derecha selecciona el botón **Nuevo**. Si al guardar sale **Llegaste al límite de tu plan**, tu plan ya usa todas las sucursales que incluye: [cómo ampliarlo](../usuarios/agregar-usuarios-a-mi-sistema.md#si-llegas-al-límite-de-usuarios-de-tu-plan).
 
 ![alt text](img/sucursales_y_series_2.png)
 

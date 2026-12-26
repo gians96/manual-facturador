@@ -83,3 +83,13 @@ Una vez que creas un usuario, el correo de acceso ya no se puede cambiar. Si el 
 Inhabilitar a un usuario es súper útil cuando ya no necesita acceder al sistema, pero no puedes eliminarlo porque tiene historial de transacciones. Así, el usuario no podrá acceder ni hacer nada, pero sus datos (como ventas o compras) seguirán guardados. Si más adelante necesita volver a acceder, lo puedes habilitar otra vez sin problemas.
 
 :::
+
+## Si llegas al límite de usuarios de tu plan
+
+Al guardar puede salir **Llegaste al límite de tu plan**: tu plan ya usa todos los usuarios que incluye. Con las sucursales pasa igual.
+
+![Aviso «Llegaste al límite de tu plan» con los botones «Ahora no» y «Ampliar mi plan»](img/limite-del-plan.png)
+
+- **Ampliar mi plan** abre tu cuenta para sumar los que te falten. Si no ves el botón, pídele la ampliación a tu proveedor.
+- ¿Alguien ya no trabaja contigo? **Inhabilítalo**: deja de contar y puedes crear a otro. Sus ventas se conservan.
+- Cuentan todos los usuarios habilitados, también los mozos y cajeros que entran con PIN.

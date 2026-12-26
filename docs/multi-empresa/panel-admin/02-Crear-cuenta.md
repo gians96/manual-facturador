@@ -35,14 +35,26 @@ Todos traen ventas, compras, inventario, finanzas, contabilidad, reportes y conf
 | **Farmacia** | El módulo Farmacia y los [nombres de farmacia](../../modulos/rubros/farmacia/Configuración-Previa.md) en los productos |
 | **Grifo** | Placas en la venta, la categoría **Combustibles** y la unidad Galón |
 | **Hotel** | El módulo Hoteles |
+| **Ferretería** | Venta por metros, kilos, cajas y cientos |
+| **Encomiendas** | Órdenes, viajes y entregas de paquetes entre agencias, desde la app |
 | **Gimnasio** | La categoría **Membresías** y el menú [Gimnasio](../../modulos/rubros/gimnasio/01-empezar.md): socios, ingresos, planes y avisos por WhatsApp |
 
-Con **Restaurante** u **Hotel** aparece además:
+### Si el cliente tiene más de un negocio
 
-- **Incluye restaurante** (solo con Hotel): para el hotel que tiene restaurante propio. Suma el módulo Restaurante, sus mesas y el administrador del restaurante, igual que el giro Restaurante.
+Un market que también es botica, o una bodega con comida para llevar, van en **un solo sistema**. Al elegir el giro principal salen debajo las casillas **Incluye…** con los que se le pueden sumar: marque los que tenga y la cuenta nace con las funciones de todos.
+
+![Market elegido, con «Incluye restaurante» y «Incluye farmacia» marcados](img/crear-cuenta-varios-negocios.png)
+
+- Market, ferretería, restaurante, farmacia, grifo y gimnasio se juntan entre sí. A **Punto de venta** se le suma cualquiera de ellos.
+- A **Hotel** solo se le suma restaurante.
+- **Encomiendas** va sola.
+
+Según el giro aparece además:
+
+- **Incluye restaurante**: suma el módulo Restaurante, sus mesas y el administrador del restaurante, igual que el giro Restaurante. Sirve para el hotel con restaurante propio o el market que vende comida.
 - **Sujeto al IGV - Ley 31556**: la sucursal nace con el [IGV reducido](../../guias-adicionales/Facturacion/Activar-el-IGV-para-turisticos.md). Márquelo solo si la empresa cumple los requisitos de SUNAT; se puede cambiar después en la sucursal.
 
-**Completo** marca todos los módulos y **NRUS**, los de ese régimen; ninguno de los dos activa un giro. Para cambiar el giro más adelante, edite al cliente y elija otro (o marque o desmarque **Incluye restaurante**): se enciende lo nuevo y se apaga lo que ya no usa.
+**Completo** marca todos los módulos y **NRUS**, los de ese régimen; ninguno de los dos activa un giro. Para cambiar el giro más adelante, edite al cliente y elija otro (o marque o desmarque las casillas **Incluye…**): se enciende lo nuevo y se apaga lo que ya no usa.
 
 ## Módulos
 
