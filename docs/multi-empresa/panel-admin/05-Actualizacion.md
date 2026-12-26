@@ -27,11 +27,25 @@ la lista de cambios pendientes. **No aplica nada.**
 
 ## 2. Actualiza
 
-Pulsa **Iniciar actualización** y confirma. Verás el paso en el que va y la **salida en vivo**.
+Pulsa **Iniciar actualización**. Antes de empezar eliges si se guarda una **copia de la base de
+datos**. La casilla ya viene como conviene:
+
+![Confirmación con la casilla de la copia](img/actualizacion-3.jpg)
+
+| La actualización… | La casilla viene | Por qué |
+|---|---|---|
+| Solo cambia código | **Desmarcada** | No toca tus datos y sin copia termina antes |
+| Cambia las bases de datos | **Marcada** | Si algo falla, la copia permite volver a ese momento |
+| Todavía no la consultaste, o la anterior falló | **Marcada** | No se sabe si cambiará las bases |
+
+Puedes cambiarla. Si la quitas cuando está recomendada, la pantalla te avisa y te dice de cuándo es tu
+última copia completa: lo vendido después de esa hora no está en ella.
+
+Pulsa **Actualizar**. Verás el paso en el que va y la **salida en vivo**.
 
 ![Actualización en curso, con la salida en vivo](img/actualizacion-2.jpg)
 
-- Antes de tocar nada se guarda una **copia completa de la base de datos**. Se conservan las últimas.
+- Si la casilla venía desmarcada y al descargar aparece un cambio en las bases, **la copia se hace igual**.
 - **Puedes cerrar la página.** La actualización la ejecuta el servidor: al volver, sigue donde iba.
 - Al final se reinician los servicios y el sistema puede dejar de responder unos segundos. Es normal.
 
