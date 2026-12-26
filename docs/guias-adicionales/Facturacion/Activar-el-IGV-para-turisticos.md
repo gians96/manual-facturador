@@ -30,7 +30,9 @@ La tasa cambia cada año. El sistema aplica sola la que corresponde, sin que cam
 Manda la **fecha de emisión** del comprobante, no el día en que lo registras: una boleta con fecha 31 de diciembre de 2026 sale al 10.5% aunque la hagas el 2 de enero, y una con fecha de 2027 sale al 15%.
 
 :::tip En la app
-La app toma la tasa al iniciar sesión. Si la tenías abierta antes del cambio de año, actualiza los datos de la empresa desde **Ajustes** o cierra sesión y vuelve a entrar para que tome la tasa nueva.
+Desde la versión **1.0.1+38**, la app cambia sola la tasa: manda la fecha del comprobante, con internet y sin internet.
+
+Con una versión anterior, actualízala antes del **1 de enero de 2027**. Si un equipo no se actualizó a tiempo, el sistema igual guarda la boleta, la factura o la nota de venta con la tasa correcta y el mismo total, pero el ticket que imprimió ese equipo muestra el IGV anterior.
 :::
 
 ## El aviso del cambio de tasa
