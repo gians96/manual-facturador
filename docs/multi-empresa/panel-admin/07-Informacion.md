@@ -12,7 +12,7 @@ La página tiene tres partes, de arriba abajo:
 1. **Cabecera:** la versión del sistema, de Laravel y de PHP. El botón **Actualizar** vuelve a leer
    el estado sin recargar la página.
 2. **Franja de estado:** cinco cifras que se ven siempre, estés en la sección que estés.
-3. **Secciones:** Resumen, Rendimiento, Almacenamiento, Consumo por tenant, y PHP y versión.
+3. **Secciones:** Resumen, Capacidad, Rendimiento, Almacenamiento, Consumo por tenant, y PHP y versión.
 
 :::tip Enlaza una sección directamente
 La sección abierta queda en la dirección de la página, por ejemplo
@@ -71,6 +71,35 @@ hay que mirar.
 :::
 
 El histórico se conserva **90 días**.
+
+## Capacidad
+
+**Cuántas empresas más caben en este servidor** y qué se acaba primero. Sirve para saber con tiempo
+cuándo hace falta uno más grande u otro.
+
+![Sección Capacidad: cuántas empresas más caben y la hora más cargada](img/informacion-capacidad.png)
+
+- **¿Cuántas empresas más caben?** Mira las horas más cargadas de los últimos 14 días, de 7 a. m. a
+  11 p. m., y calcula cuánto falta para llegar al tope. La raya de cada barra es ese tope: no es el
+  100 %, porque se deja margen para los momentos de más ventas.
+- **Puestos de atención:** cuántas peticiones atiende el sistema a la vez. Si es lo primero que se
+  acaba, se amplía con un ajuste, sin cambiar de servidor.
+- **Ahora:** el uso del último minuto.
+- **Hora más cargada** y **Hora con más ventas:** cuándo trabajó más el servidor y cuándo vendieron más
+  tus clientes. No siempre coinciden.
+- **La app y la web:** cuántas peticiones llegan de cada una y qué parte del trabajo se llevan.
+
+:::note Los primeros días el número es provisional
+Hasta juntar 48 horas de medición aparece la marca **Provisional**. Míralo de nuevo después de una
+semana normal de ventas.
+:::
+
+- **Es un estimado:** supone que las empresas nuevas trabajarán como las de hoy.
+- **Qué se guarda:** solo cantidades. Ni nombres de empresas, ni usuarios, ni direcciones. El detalle
+  por minuto se borra a los 7 días y el resumen por hora a los 90.
+- **Qué no se ve:** cuánto gasta la base de datos por separado. Se mide el servidor entero.
+- **Apagarlo:** con el interruptor **Medidor**, al final de la sección. Solo lo ve el **administrador
+  principal**.
 
 ## Rendimiento
 
